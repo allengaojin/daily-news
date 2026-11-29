@@ -1,10 +1,30 @@
 {
   "meta": {
     "date": "2026-11-29",
-    "updatedAt": "2026-11-28T18:59:15.796Z",
+    "updatedAt": "2026-11-29T03:48:28.507Z",
     "mode": "live"
   },
   "domestic": [
+    {
+      "id": "it之家-1795918780000",
+      "region": "domestic",
+      "title": "Claude 被指刻意破坏用户 AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰",
+      "url": "https://www.ithome.com/1/034/067.htm",
+      "source": "IT之家",
+      "summary": "<p data-vmark=\"2884\">IT之家 11 月 29 日消息，这个周末 Anthropic 一直在回应外界的指责，有说法称该公司的对话模型 Claude 会刻意干扰特定类型的工作。</p><p style=\"text-align: center;\" data-vmark=\"ca6c\"><img src=\"https://img.ithome.c…",
+      "pubDate": "2026-11-29T02:19:40.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "it之家-1795912682000",
+      "region": "domestic",
+      "title": "《黑神话：悟空》制作人冯骥：无论如何论证 AI 给普通人赋能，人类智力的总稀缺性都大大下降",
+      "url": "https://www.ithome.com/1/034/049.htm",
+      "source": "IT之家",
+      "summary": "<p data-vmark=\"d0c8\">IT之家 11 月 29 日消息，游戏科学创始人 / CEO、《黑神话：悟空》制作人冯骥在 27 日其个人公众号“冯骥 Yocar”发表了一篇名为《<a target=\"_blank\" href=\"https://www.ithome.com/1/033/927.htm\">后 AI 时代最重要的问题</a>》的长文。…",
+      "pubDate": "2026-11-29T00:38:02.000Z",
+      "isFallback": false
+    },
     {
       "id": "量子位-1795876736000",
       "region": "domestic",
@@ -26,26 +46,6 @@
       "isFallback": false
     },
     {
-      "id": "it之家-1795870559000",
-      "region": "domestic",
-      "title": "轻轻薄薄：荣耀 Life 自带线充电宝 148 → 108 元，支持 iPhone Air 满速充电",
-      "url": "https://www.ithome.com/1/034/005.htm",
-      "source": "IT之家",
-      "summary": "<p data-vmark=\"f545\">荣耀 HONOR Life 闪电充电配备数显屏 + 自带线，支持 22.5W 快充。</p><p data-vmark=\"155b\">今日支持政府补贴后，皆为近期好价：</p><h2 data-vmark=\"593d\">10000mAh</h2><p data-vmark=\"c4bb\">尺寸：高 111.5mmx 宽…",
-      "pubDate": "2026-11-28T12:55:59.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "it之家-1795865575000",
-      "region": "domestic",
-      "title": "《黑神话：悟空》制作人冯骥：AI 正在改写一条数百年未变的硬边界，智力首次脱离肉身变资本要素",
-      "url": "https://www.ithome.com/1/033/986.htm",
-      "source": "IT之家",
-      "summary": "<p data-vmark=\"36f3\">IT之家 11 月 28 日消息，11 月 27 日，游戏科学创始人 / CEO、《黑神话：悟空》制作人冯骥在其个人公众号“冯骥 Yocar”发表了一篇名为《<a target=\"_blank\" href=\"https://www.ithome.com/1/033/927.htm\">后 AI 时代最重要的问题</a>…",
-      "pubDate": "2026-11-28T11:32:55.000Z",
-      "isFallback": false
-    },
-    {
       "id": "少数派-1795685400000",
       "region": "domestic",
       "title": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
@@ -58,23 +58,33 @@
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1795891892000",
+      "id": "google-news-ai-1795923200000",
       "region": "abroad",
-      "title": "AI stock sell-off complicates mortgage rates and 10-year yield - HousingWire",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUY1RyT0gtY042a3ZrWmNqR1FrY0xENlI1QnFHcVBIYVVyWUpwVGVkWWloOHk1b0N4eUxiSU5iQmNtZWFqajhvSkVwOHl1THR0ekJCRUdpRFh3TU01aUxCT1lXSGJQb0tWZ0FiSzB1SVhZQzJTTUpR?oc=5",
+      "title": "How Do Teens Use AI Chatbots? More Cautiously Than You Might Think - PCMag Middle East",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcFRESnd5eUFQQ1FNdWREaUloWURiVlQ2QUw0MG5pX1ZUWFVpR0xSTUg3d09XclBoUWZ3RURROHFVUzVVUnpUdE4yYnh0c2ZMUzEzM1hHZ0s4ZjJBU3d3dXAwXy05MkNSZzhzb0Y3amdGaHFXb2x0Qzgtbk9CU0RpT3BaNjBLblNWTnBkT3NkZy1icmo2VzlDQUZkRHBZTWhKNG0wNWhDa28?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBUY1RyT0gtY042a3ZrWmNqR1FrY0xENlI1QnFHcVBIYVVyWUpwVGVkWWloOHk1b0N4eUxiSU5iQmNtZWFqajhvSkVwOHl1THR0ekJCRUdpRFh3TU01aUxCT1…",
-      "pubDate": "2026-11-28T18:51:32.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcFRESnd5eUFQQ1FNdWREaUloWURiVlQ2QUw0MG5pX1ZUWFVpR0xSTUg3d09XclBoUWZ3RURROHFVUzVVUnpUdE4yYnh0c2ZMUzEzM1hHZ0s4ZjJBU3d3dX…",
+      "pubDate": "2026-11-29T03:33:20.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1795891569000",
+      "id": "google-news-ai-1795923109000",
       "region": "abroad",
-      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check - the-decoder.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUVN4bUFSV3I5NkdGaFpJTzBIRTdPZ0gwV1RYNTBncnRra19STUdZZE43NWpqaUVJUWRDSU9iNklhQ3diZGZOd0cwLTBzR3VtZ1htaHQxdEVjUVUyRDRQQS1pR1llUC0wVkRTbGtJam1HNmtGdUd5OFl4T3lSYS1nUDdCS3h6dy1EbGowNWFuTk5tLWZWNkdjMHRaVTRYQV9mbnlQTHFwdlM1cThlSUV5RURlZERTVjdPODBUdVJqQmtxYVlo?oc=5",
+      "title": "Samsung's Camera App to Get New Siri-Style AI Features - PCMag Middle East",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNVRuTEhWUmtJUEVfMlBVbUlFc1VFZERuZ2JZVkRibUdTaFZ0cERHLWh1VjFvVlk5NngwcnE0Vmoycmx4OXFrUDVlM3dRYmNnSFFlZFRadGhvZ3RzVDVMbXBNcUdJcXhUbjFDYXJwUm5BTFBmc19pS1BpeTRvNFNPbWFoSEVMcE5QeDZDZDI4QmV3Q1BBa2Z0Rw?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPUVN4bUFSV3I5NkdGaFpJTzBIRTdPZ0gwV1RYNTBncnRra19STUdZZE43NWpqaUVJUWRDSU9iNklhQ3diZGZOd0cwLTBzR3VtZ1htaHQxdEVjUVUyRDRQQS…",
-      "pubDate": "2026-11-28T18:46:09.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPNVRuTEhWUmtJUEVfMlBVbUlFc1VFZERuZ2JZVkRibUdTaFZ0cERHLWh1VjFvVlk5NngwcnE0Vmoycmx4OXFrUDVlM3dRYmNnSFFlZFRadGhvZ3RzVDVMbX…",
+      "pubDate": "2026-11-29T03:31:49.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "techcrunch-ai-1795898700000",
+      "region": "abroad",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch AI",
+      "summary": "",
+      "pubDate": "2026-11-28T20:45:00.000Z",
       "isFallback": false
     },
     {
@@ -85,16 +95,6 @@
       "source": "TechCrunch AI",
       "summary": "",
       "pubDate": "2026-11-28T17:46:47.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "techcrunch-ai-1795874400000",
-      "region": "abroad",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "source": "TechCrunch AI",
-      "summary": "",
-      "pubDate": "2026-11-28T14:00:00.000Z",
       "isFallback": false
     },
     {
