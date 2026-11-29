@@ -1,48 +1,48 @@
 {
   "meta": {
-    "date": "2026-11-29",
-    "updatedAt": "2026-11-29T03:48:28.507Z",
+    "date": "2026-11-30",
+    "updatedAt": "2026-11-29T19:24:25.678Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1795918780000",
+      "id": "it之家-1795964607000",
       "region": "domestic",
-      "title": "Claude 被指刻意破坏用户 AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰",
-      "url": "https://www.ithome.com/1/034/067.htm",
+      "title": "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存",
+      "url": "https://www.ithome.com/1/034/243.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"2884\">IT之家 11 月 29 日消息，这个周末 Anthropic 一直在回应外界的指责，有说法称该公司的对话模型 Claude 会刻意干扰特定类型的工作。</p><p style=\"text-align: center;\" data-vmark=\"ca6c\"><img src=\"https://img.ithome.c…",
-      "pubDate": "2026-11-29T02:19:40.000Z",
+      "summary": "<p data-vmark=\"ab70\">IT之家 11 月 29 日消息，据科技媒体 Tom's Hardware 昨天报道，玩家 CKx 最近在 <span class=\"link-text-start-with-http\">itch.io</span> 平台上架了《RAM Altman》游戏。<strong>你将在游戏中扮演 OpenAI CEO 萨姆…",
+      "pubDate": "2026-11-29T15:03:27.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1795912682000",
+      "id": "it之家-1795962447000",
       "region": "domestic",
-      "title": "《黑神话：悟空》制作人冯骥：无论如何论证 AI 给普通人赋能，人类智力的总稀缺性都大大下降",
-      "url": "https://www.ithome.com/1/034/049.htm",
+      "title": "曝三星电机首次拒绝某全球科技巨头压价要求，MLCC 供应收紧成谈判筹码",
+      "url": "https://www.ithome.com/1/034/240.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"d0c8\">IT之家 11 月 29 日消息，游戏科学创始人 / CEO、《黑神话：悟空》制作人冯骥在 27 日其个人公众号“冯骥 Yocar”发表了一篇名为《<a target=\"_blank\" href=\"https://www.ithome.com/1/033/927.htm\">后 AI 时代最重要的问题</a>》的长文。…",
-      "pubDate": "2026-11-29T00:38:02.000Z",
+      "summary": "<p data-vmark=\"7472\">IT之家 11 月 29 日消息，据韩媒 Money Today 今天报道，三星电机拒绝某全球科技巨头提出的零部件降价要求。受人工智能行业需求旺盛影响，MLCC（IT之家注：多层陶瓷电容器）供应能力持续收紧。零部件供应商在与全球科技巨头的价格谈判中占据上风，<strong>这种局面十分罕见</strong>。</p>…",
+      "pubDate": "2026-11-29T14:27:27.000Z",
       "isFallback": false
     },
     {
-      "id": "量子位-1795876736000",
+      "id": "量子位-1795962447000",
       "region": "domestic",
-      "title": "200亿美元…史上最贵AI自媒体",
-      "url": "https://www.qbitai.com/2026/11/513577.html",
+      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+      "url": "https://www.qbitai.com/2026/11/513767.html",
       "source": "量子位",
       "summary": "",
-      "pubDate": "2026-11-28T14:38:56.000Z",
+      "pubDate": "2026-11-29T14:27:27.000Z",
       "isFallback": false
     },
     {
-      "id": "量子位-1795876155000",
+      "id": "量子位-1795962434000",
       "region": "domestic",
-      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-      "url": "https://www.qbitai.com/2026/11/513555.html",
+      "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+      "url": "https://www.qbitai.com/2026/11/513753.html",
       "source": "量子位",
       "summary": "",
-      "pubDate": "2026-11-28T14:29:15.000Z",
+      "pubDate": "2026-11-29T14:27:14.000Z",
       "isFallback": false
     },
     {
@@ -58,23 +58,33 @@
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1795923200000",
+      "id": "google-news-ai-1795980045000",
       "region": "abroad",
-      "title": "How Do Teens Use AI Chatbots? More Cautiously Than You Might Think - PCMag Middle East",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcFRESnd5eUFQQ1FNdWREaUloWURiVlQ2QUw0MG5pX1ZUWFVpR0xSTUg3d09XclBoUWZ3RURROHFVUzVVUnpUdE4yYnh0c2ZMUzEzM1hHZ0s4ZjJBU3d3dXAwXy05MkNSZzhzb0Y3amdGaHFXb2x0Qzgtbk9CU0RpT3BaNjBLblNWTnBkT3NkZy1icmo2VzlDQUZkRHBZTWhKNG0wNWhDa28?oc=5",
+      "title": "Danish tax agency's AI that flags up to 2% of staff faces a watchdog probe - PPC Land",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdThQY2tyVDNrYk5MMERETEdHOFpEMnZBZzdfX3ZxYWJFbTdZSHpQaU5mR1JnLTFScXJhcm1rSUg2bGxSaFdvSTktLTRxZ1hMRGZmc09pZFN6QVphRGtuQ2I3aWhaa2V3SU5YcGdRSlNsajBBUUlNakozb3UxLWhaNkt4ZGFHTm5rTVZGdFIxeTNZNHZa?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcFRESnd5eUFQQ1FNdWREaUloWURiVlQ2QUw0MG5pX1ZUWFVpR0xSTUg3d09XclBoUWZ3RURROHFVUzVVUnpUdE4yYnh0c2ZMUzEzM1hHZ0s4ZjJBU3d3dX…",
-      "pubDate": "2026-11-29T03:33:20.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPdThQY2tyVDNrYk5MMERETEdHOFpEMnZBZzdfX3ZxYWJFbTdZSHpQaU5mR1JnLTFScXJhcm1rSUg2bGxSaFdvSTktLTRxZ1hMRGZmc09pZFN6QVphRGtuQ2…",
+      "pubDate": "2026-11-29T19:20:45.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1795923109000",
+      "id": "google-news-ai-1795979446000",
       "region": "abroad",
-      "title": "Samsung's Camera App to Get New Siri-Style AI Features - PCMag Middle East",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNVRuTEhWUmtJUEVfMlBVbUlFc1VFZERuZ2JZVkRibUdTaFZ0cERHLWh1VjFvVlk5NngwcnE0Vmoycmx4OXFrUDVlM3dRYmNnSFFlZFRadGhvZ3RzVDVMbXBNcUdJcXhUbjFDYXJwUm5BTFBmc19pS1BpeTRvNFNPbWFoSEVMcE5QeDZDZDI4QmV3Q1BBa2Z0Rw?oc=5",
+      "title": "AI is a tool, not a substitute for human knowledge - eKathimerini.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU1oxUmNoRGwzYVphaVFCdklkWktoendPRDdTSWpDUGt5LXhNR1AzbUdTbzc3YzQ0NGkxRVlfRWhNUDQyd1lfRktWbkRBVzN3Zkt6cVkyS1h6Tko1dzNVbDBtb01sbkI2dWNOdmRISk11UDhLN3dBbHFjYmZSQWVtNHF4Y09MR191VVBESUhLM1pPd0xzaEd0cThkYw?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPNVRuTEhWUmtJUEVfMlBVbUlFc1VFZERuZ2JZVkRibUdTaFZ0cERHLWh1VjFvVlk5NngwcnE0Vmoycmx4OXFrUDVlM3dRYmNnSFFlZFRadGhvZ3RzVDVMbX…",
-      "pubDate": "2026-11-29T03:31:49.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPU1oxUmNoRGwzYVphaVFCdklkWktoendPRDdTSWpDUGt5LXhNR1AzbUdTbzc3YzQ0NGkxRVlfRWhNUDQyd1lfRktWbkRBVzN3Zkt6cVkyS1h6Tko1dzNVbD…",
+      "pubDate": "2026-11-29T19:10:46.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "techcrunch-ai-1795966560000",
+      "region": "abroad",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "TechCrunch AI",
+      "summary": "",
+      "pubDate": "2026-11-29T15:36:00.000Z",
       "isFallback": false
     },
     {
@@ -85,16 +95,6 @@
       "source": "TechCrunch AI",
       "summary": "",
       "pubDate": "2026-11-28T20:45:00.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "techcrunch-ai-1795888007000",
-      "region": "abroad",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "source": "TechCrunch AI",
-      "summary": "",
-      "pubDate": "2026-11-28T17:46:47.000Z",
       "isFallback": false
     },
     {
