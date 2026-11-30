@@ -1,28 +1,48 @@
 {
   "meta": {
     "date": "2026-11-30",
-    "updatedAt": "2026-11-29T19:24:25.678Z",
+    "updatedAt": "2026-11-30T04:18:01.455Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1795964607000",
+      "id": "it之家-1796012157000",
       "region": "domestic",
-      "title": "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存",
-      "url": "https://www.ithome.com/1/034/243.htm",
+      "title": "韩国“满分状元”作弊全过程曝光：微型摄像头拍题、生成式 AI 解题，衣服上还有微型显示屏看答案",
+      "url": "https://www.ithome.com/1/034/385.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"ab70\">IT之家 11 月 29 日消息，据科技媒体 Tom's Hardware 昨天报道，玩家 CKx 最近在 <span class=\"link-text-start-with-http\">itch.io</span> 平台上架了《RAM Altman》游戏。<strong>你将在游戏中扮演 OpenAI CEO 萨姆…",
-      "pubDate": "2026-11-29T15:03:27.000Z",
+      "summary": "<p data-vmark=\"cdfe\">IT之家 11 月 30 日消息，今年韩国税务师资格考试中，一个名叫韩元锡的考生，在税法概论、会计学概论和商法三门科目中，<strong>均取得了满分 100 分的成绩</strong>，而税法概论考生的平均分仅为 30.18 分。</p><p data-vmark=\"8880\" style=\"text-align:…",
+      "pubDate": "2026-11-30T04:15:57.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1795962447000",
+      "id": "it之家-1796008090000",
       "region": "domestic",
-      "title": "曝三星电机首次拒绝某全球科技巨头压价要求，MLCC 供应收紧成谈判筹码",
-      "url": "https://www.ithome.com/1/034/240.htm",
+      "title": "腾讯 AI 原生语音助手 Chatterfly 发布：首发上线四端，鸿蒙版稍后到来",
+      "url": "https://www.ithome.com/1/034/342.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"7472\">IT之家 11 月 29 日消息，据韩媒 Money Today 今天报道，三星电机拒绝某全球科技巨头提出的零部件降价要求。受人工智能行业需求旺盛影响，MLCC（IT之家注：多层陶瓷电容器）供应能力持续收紧。零部件供应商在与全球科技巨头的价格谈判中占据上风，<strong>这种局面十分罕见</strong>。</p>…",
-      "pubDate": "2026-11-29T14:27:27.000Z",
+      "summary": "<p data-vmark=\"4e84\">IT之家 11 月 30 日消息，腾讯 AI 原生语音助手 Chatterfly 今日正式发布，号称“能动口绝不动手”。</p><p data-vmark=\"7abe\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfil…",
+      "pubDate": "2026-11-30T03:08:10.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "量子位-1795999301000",
+      "region": "domestic",
+      "title": "3年20倍，自动驾驶卡车开始收「复利」",
+      "url": "https://www.qbitai.com/2026/11/513789.html",
+      "source": "量子位",
+      "summary": "",
+      "pubDate": "2026-11-30T00:41:41.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "少数派-1795994975000",
+      "region": "domestic",
+      "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+      "url": "https://sspai.com/post/119766",
+      "source": "少数派",
+      "summary": "<p>Anthropic 否认 Claude 故意破坏行为</p><p>OpenAI 反诉苹果窃密</p><p>SpaceX 与特斯拉接近达成合并</p><p>华为以特朗普命名总部走廊</p><p>Starlink 限速制约乌军无人机作战</p><p>多家电动自行车企业被约谈要求妥善处理退车</p><p>看看就行的简讯</p><p>少数派的近期动态</p><…",
+      "pubDate": "2026-11-29T23:29:35.000Z",
       "isFallback": false
     },
     {
@@ -34,67 +54,47 @@
       "summary": "",
       "pubDate": "2026-11-29T14:27:27.000Z",
       "isFallback": false
-    },
-    {
-      "id": "量子位-1795962434000",
-      "region": "domestic",
-      "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
-      "url": "https://www.qbitai.com/2026/11/513753.html",
-      "source": "量子位",
-      "summary": "",
-      "pubDate": "2026-11-29T14:27:14.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "少数派-1795685400000",
-      "region": "domestic",
-      "title": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
-      "url": "https://sspai.com/post/116773",
-      "source": "少数派",
-      "summary": "如果你在通过 API 调用你喜欢的大模型，希望它们能像 Kimi 等商业 AI 客户端那样用着顺手，那 Agora 就是为你而来的。相信我，Agora 不会让你失望。<a href=\"https://sspai.com/post/116773\" target=\"_blank\">查看全文</a>",
-      "pubDate": "2026-11-26T09:30:00.000Z",
-      "isFallback": false
     }
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1795980045000",
+      "id": "google-news-ai-1796011500000",
       "region": "abroad",
-      "title": "Danish tax agency's AI that flags up to 2% of staff faces a watchdog probe - PPC Land",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdThQY2tyVDNrYk5MMERETEdHOFpEMnZBZzdfX3ZxYWJFbTdZSHpQaU5mR1JnLTFScXJhcm1rSUg2bGxSaFdvSTktLTRxZ1hMRGZmc09pZFN6QVphRGtuQ2I3aWhaa2V3SU5YcGdRSlNsajBBUUlNakozb3UxLWhaNkt4ZGFHTm5rTVZGdFIxeTNZNHZa?oc=5",
+      "title": "Guangdong picks Shaoguan as its main AI computing hub, targeting over 800 EFLOPS by 2030 - Superpower Daily",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPXzdERzlnalZqVF9NamJVQzBINGZtSTM3dlJsUDJmQS1FQWgwZ3lmUHNURFdvWWJaeWFmNWl5all6RHF3SHFNYU9BMkpqVVlER1VVOUF5NjYzWTl0WmxhTWJPYVdLNUhsblBORGZIOFF2T3lKb3VxVzAwcHpEUlhZUXB6MmZkRzBRRVZ6R3kzMHlEMURPc2Y4RS1vM3JDMW9jWDRNWXF4cUViV2QzZXNhd0s5eTRYelE3Q1F3MWt3?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPdThQY2tyVDNrYk5MMERETEdHOFpEMnZBZzdfX3ZxYWJFbTdZSHpQaU5mR1JnLTFScXJhcm1rSUg2bGxSaFdvSTktLTRxZ1hMRGZmc09pZFN6QVphRGtuQ2…",
-      "pubDate": "2026-11-29T19:20:45.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPXzdERzlnalZqVF9NamJVQzBINGZtSTM3dlJsUDJmQS1FQWgwZ3lmUHNURFdvWWJaeWFmNWl5all6RHF3SHFNYU9BMkpqVVlER1VVOUF5NjYzWTl0WmxhTW…",
+      "pubDate": "2026-11-30T04:05:00.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1795979446000",
+      "id": "google-news-ai-1796010915000",
       "region": "abroad",
-      "title": "AI is a tool, not a substitute for human knowledge - eKathimerini.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU1oxUmNoRGwzYVphaVFCdklkWktoendPRDdTSWpDUGt5LXhNR1AzbUdTbzc3YzQ0NGkxRVlfRWhNUDQyd1lfRktWbkRBVzN3Zkt6cVkyS1h6Tko1dzNVbDBtb01sbkI2dWNOdmRISk11UDhLN3dBbHFjYmZSQWVtNHF4Y09MR191VVBESUhLM1pPd0xzaEd0cThkYw?oc=5",
+      "title": "AI foundation models are among the ‘fastest depreciating assets in human history’: Sakana AI - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QeGY5TzFxMTZCUnY4QTEwbG9rWVREV0NNQi1KTGZHSTZWRGk0Sm9TdjduMzZIdjRPeWtfUW10clZpQ3hyN19mUFhsR2dJM0FyNHZtWG9PSFhKR3FLV05veTJ2cGtOdWxfN3o1eS1n?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPU1oxUmNoRGwzYVphaVFCdklkWktoendPRDdTSWpDUGt5LXhNR1AzbUdTbzc3YzQ0NGkxRVlfRWhNUDQyd1lfRktWbkRBVzN3Zkt6cVkyS1h6Tko1dzNVbD…",
-      "pubDate": "2026-11-29T19:10:46.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1QeGY5TzFxMTZCUnY4QTEwbG9rWVREV0NNQi1KTGZHSTZWRGk0Sm9TdjduMzZIdjRPeWtfUW10clZpQ3hyN19mUFhsR2dJM0FyNHZtWG9PSFhKR3FLV05veT…",
+      "pubDate": "2026-11-30T03:55:15.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1795966560000",
+      "id": "techcrunch-ai-1795989297000",
       "region": "abroad",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-11-29T15:36:00.000Z",
+      "pubDate": "2026-11-29T21:54:57.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1795898700000",
+      "id": "techcrunch-ai-1795987771000",
       "region": "abroad",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-11-28T20:45:00.000Z",
+      "pubDate": "2026-11-29T21:29:31.000Z",
       "isFallback": false
     },
     {
