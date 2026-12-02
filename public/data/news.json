@@ -1,28 +1,28 @@
 {
   "meta": {
-    "date": "2026-12-02",
-    "updatedAt": "2026-12-02T09:07:09.197Z",
+    "date": "2026-12-03",
+    "updatedAt": "2026-12-02T18:17:43.603Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1796199531000",
+      "id": "it之家-1796231809000",
       "region": "domestic",
-      "title": "9 部门：到 2030 年建成一批“AI + 城市治理”标志性创新工程",
-      "url": "https://www.ithome.com/1/035/774.htm",
+      "title": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音",
+      "url": "https://www.ithome.com/1/036/051.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"b30d\">IT之家 12 月 2 日消息，住房城乡建设部等 9 部门今日发布《关于实施“人工智能 + 城市治理”行动的意见》（IT之家注：下称《意见》）。</p><p data-vmark=\"3814\">《意见》提出，<strong>到 2030 年，建成一批“人工智能 + 城市治理”标志性创新工程</strong>，打造一批…",
-      "pubDate": "2026-12-02T08:18:51.000Z",
+      "summary": "<p data-vmark=\"0000\">IT之家 12 月 3 日消息，谷歌正式推出 <strong>Gemini 4 Live</strong> 与 <strong>Gemini 4 Live Translate</strong>，两款模型基于前代产品迭代，大幅压低实时交互延迟，同时提升语音对话与实时翻译的自然度。</p><p style=\"text-a…",
+      "pubDate": "2026-12-02T17:16:49.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1796199011000",
+      "id": "it之家-1796226958000",
       "region": "domestic",
-      "title": "谷歌升级媒体工具，新增 AI 搜索流量分析功能",
-      "url": "https://www.ithome.com/1/035/766.htm",
+      "title": "男子与 Claude 聊天时扬言要炸毁 Anthropic 总部，FBI 跨国通知韩国警方出动",
+      "url": "https://www.ithome.com/1/036/048.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"e8a9\">IT之家 12 月 2 日消息，据科技媒体 TechCrunch 昨天报道，随着 AI 持续改变用户获取信息方式，网络媒体、出版商正面临越来越严重的流量下滑问题。谷歌近日宣布扩大媒体工具支持，将此前推出的“首选来源”更名为“收藏”，并扩展至谷歌搜索、AI 概览、AI 模式、Discover 等更多场景。</p><p …",
-      "pubDate": "2026-12-02T08:10:11.000Z",
+      "summary": "<p data-vmark=\"0118\">IT之家 12 月 2 日消息，据韩联社今日报道，当地时间 12 月 2 日，韩国警方出动警员前往京畿道南杨州市一名男子的公寓，并安排特警待命。</p><p data-vmark=\"27b6\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/n…",
+      "pubDate": "2026-12-02T15:55:58.000Z",
       "isFallback": false
     },
     {
@@ -58,53 +58,53 @@
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1796202351000",
+      "id": "google-news-ai-1796235186000",
       "region": "abroad",
-      "title": "How to Phase Out Chinese Information Technology Infrastructure Without Stalling American AI - War on the Rocks",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTlBWZUxBU2szMm5pNl8tOE1XWnFmZ2tFZzc0cE1temQ4NkhCLXB5U1E4a2RYX000aERIV0dJNTlObzhOSWxnZWdGVzRMekY0U2t5SS1sM1RmRkJydUxvSWJJcnNtRV80c0RuS0VKenAyU2lqZWlQaUMwMUdqVGVDTTM3N2R3LTgtb2FOV0h1M3lVdC1xZUhtT0hZWnF5bzVEVmQtSmp6aDNrWGsxc2Y4dEpsY1BvME1EdVFOajJRaTIxcy1jZXV0WE5R?oc=5",
+      "title": "Third Circuit skips redo of landmark AI copyright case - Courthouse News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM1h5ZHRNSVhmeV9jZG9YNFpYVU1RWGtjRzVqQ21wZkVaaGoyc1JlNUJVeWF1b25VYV91ZzRpOF9wRU9qOHowM19kWFFBSHVIeUNNcy0xLWx1ODJhdFhCMXJzMURJa19ZeFNXM2czQ1g0ZnpyZGRuODRweWRTSk9mQ1NZY1dmZ0VkeFVuYlpRbw?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPTlBWZUxBU2szMm5pNl8tOE1XWnFmZ2tFZzc0cE1temQ4NkhCLXB5U1E4a2RYX000aERIV0dJNTlObzhOSWxnZWdGVzRMekY0U2t5SS1sM1RmRkJydUxvSW…",
-      "pubDate": "2026-12-02T09:05:51.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNM1h5ZHRNSVhmeV9jZG9YNFpYVU1RWGtjRzVqQ21wZkVaaGoyc1JlNUJVeWF1b25VYV91ZzRpOF9wRU9qOHowM19kWFFBSHVIeUNNcy0xLWx1ODJhdFhCMX…",
+      "pubDate": "2026-12-02T18:13:06.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1796202145000",
+      "id": "google-news-ai-1796235000000",
       "region": "abroad",
-      "title": "the diginomica network data - business process debt is a barrier to AI - Diginomica",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY1pXeW1MOExzeTdkeFhFS3BaLW85THJXbHA1SkhramhmdEdDV3BUT0J5ODg2dUpUWGktSDZGejZzUzJGTWJ0ZmFnZEZVRWdfSTFiZ2tsX1g5UmVvNDJwd3kzWFRieTFGUFBtc1VaeVNKcDRPano0RTg0TUdhWE9xTFlDZVlwZw?oc=5",
+      "title": "Hawks, State Farm Arena add Abacus.ai as enterprise AI provider - Sports Business Journal",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdmwwSUU2aTgwVWhncnRiRENoSXlOemNMRHVHWDY2dExzbUFDc2d1VE9LQVhjM05jTF82bmpPOWFERzRVd2FXRVlVbU9uV01PWjJQaVY0eklUSXg3WXpySlRmVlFQbjZ3ZE9lVnU1WGlaXzFlSkNMbEZqZ2ttbGdfTEtrTFB3ZEhWekFyWkxiRUx6WmV0ZlNJc1gwODNWbHVfTkdvdGNPT3RlUXhfMllmMTlBaVdZeWV1YTRRQQ?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNY1pXeW1MOExzeTdkeFhFS3BaLW85THJXbHA1SkhramhmdEdDV3BUT0J5ODg2dUpUWGktSDZGejZzUzJGTWJ0ZmFnZEZVRWdfSTFiZ2tsX1g5UmVvNDJwd3…",
-      "pubDate": "2026-12-02T09:02:25.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQdmwwSUU2aTgwVWhncnRiRENoSXlOemNMRHVHWDY2dExzbUFDc2d1VE9LQVhjM05jTF82bmpPOWFERzRVd2FXRVlVbU9uV01PWjJQaVY0eklUSXg3WXpySl…",
+      "pubDate": "2026-12-02T18:10:00.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1796168758000",
+      "id": "techcrunch-ai-1796230920000",
       "region": "abroad",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-01T23:45:58.000Z",
+      "pubDate": "2026-12-02T17:02:00.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1796167516000",
+      "id": "techcrunch-ai-1796230523000",
       "region": "abroad",
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-01T23:25:16.000Z",
+      "pubDate": "2026-12-02T16:55:23.000Z",
       "isFallback": false
     },
     {
-      "id": "wired-ai-1796157765000",
+      "id": "wired-ai-1796230410000",
       "region": "abroad",
-      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
-      "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+      "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+      "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
       "source": "Wired AI",
-      "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
-      "pubDate": "2026-12-01T20:42:45.000Z",
+      "summary": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
+      "pubDate": "2026-12-02T16:53:30.000Z",
       "isFallback": false
     }
   ]
