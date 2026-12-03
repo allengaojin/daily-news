@@ -1,28 +1,28 @@
 {
   "meta": {
-    "date": "2026-12-03",
-    "updatedAt": "2026-12-03T13:33:54.793Z",
+    "date": "2026-12-04",
+    "updatedAt": "2026-12-03T22:09:28.615Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1796303061000",
+      "id": "it之家-1796309755000",
       "region": "domestic",
-      "title": "国内首起 AI 开发者涉黄获刑案二审宣判：罪名微调、刑期不变",
-      "url": "https://www.ithome.com/1/036/607.htm",
+      "title": "法国总统马克龙：欧洲必须参与 AI 竞争，不能只做中美技术的消费者",
+      "url": "https://www.ithome.com/1/036/638.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"fa30\">IT之家 12 月 3 日消息，据新京报报道，12 月 3 日上午，国内首起 AI 服务提供者涉黄获刑案在上海市第一中级人民法院二审当庭宣判。<strong>法院终审判决两名被告人犯制作、传播淫秽物品牟利罪，分别获刑四年、一年半</strong>。</p><p data-vmark=\"d161\">IT之家附前情回顾如…",
-      "pubDate": "2026-12-03T13:04:21.000Z",
+      "summary": "<p data-vmark=\"605c\">IT之家 12 月 3 日消息，据彭博社报道，法国总统马克龙今日在法国巴黎大皇宫出席第二届 Adopt AI 峰会。他在讲话中表示，为应对中美竞争，欧洲必须打造自己的人工智能。</p><p style=\"text-align: center;\" data-vmark=\"9b40\"><img src=\"https://…",
+      "pubDate": "2026-12-03T14:55:55.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1796302297000",
+      "id": "it之家-1796309370000",
       "region": "domestic",
-      "title": "全新智己 LS9 内饰官图公布：30 英寸 6K 全景座舱屏，12 月 10 日亮相",
-      "url": "https://www.ithome.com/1/036/604.htm",
+      "title": "299 美元：Meta 正式推出 Muse Charm AI 随身设备",
+      "url": "https://www.ithome.com/1/036/635.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"01e4\">IT之家 12 月 3 日消息，智己汽车今日公布全新智己 LS9 内饰官图，新车将于 12 月 10 日亮相。</p><p data-vmark=\"f4f4\">据其介绍，该车搭载高通骁龙 8797 旗舰芯片，配备 30 英寸 6K 全景智慧座舱屏，千问大模型全面加持更聪明的 IM Claw 龙虾智能体。</p><p …",
-      "pubDate": "2026-12-03T12:51:37.000Z",
+      "summary": "<p data-vmark=\"afb0\">IT之家 12 月 3 日消息，Meta 今日正式推出 Muse Charm，<strong>售价 299 美元</strong><span class=\"exch-money-value\">（IT之家注：现汇率约合 1,996 元人民币）</span>，仅在美国发售。这款产品定位为 AI 随身设备，可以让你的 AI…",
+      "pubDate": "2026-12-03T14:49:30.000Z",
       "isFallback": false
     },
     {
@@ -58,53 +58,53 @@
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1796304749000",
+      "id": "google-news-ai-1796335519000",
       "region": "abroad",
-      "title": "Your AI Roadmap Needs a Workforce Roadmap - CPA Practice Advisor",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1lTTjBKSXJwRFBaUHptRGc0anpRVV9rQ0tTLUExVl9nRWpqZzhTWTl0al85T0RLQ2hxSnYzRHJqSGVUd1YwUFlNTXNUVXA1dGZmWE5sWkU1Vjh0YlU2dDc2Sm5ILU1zN3FfUEpOWF9fOHFwZFJUS0Qtd1JqaDE2SkItdFBTZUVjQUkzV3QyU0VoNGxuN3ZudF96NA?oc=5",
+      "title": "Can “Beginner’s Mind” Help AI with Creativity? - Nautilus | Science Connected",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IdENkcS1IazlxR2YtWkxSUlI2d0x1YTNyaDg5UV9yenMybHhKVDBTT0dOQy1pbTlfdmllaDZaTG9IR3JWdnZOdVBkWkN3VDJzNmZ5NXd5VEdpdmdCM2R5LXB5cVh1cGV5VUtrMmt5WHhld3RGdEU2aA?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1lTTjBKSXJwRFBaUHptRGc0anpRVV9rQ0tTLUExVl9nRWpqZzhTWTl0al85T0RLQ2hxSnYzRHJqSGVUd1YwUFlNTXNUVXA1dGZmWE5sWkU1Vjh0YlU2dD…",
-      "pubDate": "2026-12-03T13:32:29.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1IdENkcS1IazlxR2YtWkxSUlI2d0x1YTNyaDg5UV9yenMybHhKVDBTT0dOQy1pbTlfdmllaDZaTG9IR3JWdnZOdVBkWkN3VDJzNmZ5NXd5VEdpdmdCM2R5LX…",
+      "pubDate": "2026-12-03T22:05:19.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1796304669000",
+      "id": "google-news-ai-1796335255000",
       "region": "abroad",
-      "title": "To Win at AI in 2027, Rebuild How Work Gets Done - www.inc.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTZYQ0t5N2dBcnlPaVdaUzZGOW5kSnFJNDlPU3pueEZ4ZHhJRkw5MGFCdFNJLW9kMU1fSnhaZzN5OTUtWGVSa1d4V0xsaERQbGZ3Vk1KQnpLNlB3My1HbVhpc0dXVDhkLU9uMkVyU3RmRFU5WmxjWVZMM3BkRE0zY2lsWG5ZbERBS1dsYjcyU2pRVjVDcHc?oc=5",
+      "title": "CU Members Are Embracing AI—But Increasingly Don't Trust It With Their Money - CU Today",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVDRlbFJiVzZYZlYzRzZyZmxvT0tnUG9VMm1Dd0g0WjRyOGNVdXhjSEJ1WFVRdk9YS2otbnRMcGNWTUxBYkxPaDVMaXdHZlQzdWtGVGJpUl9JeDRRdGduRGRNOVptem1HUTlfT29kX3NGWURETWxRMEhZNGF3UXdsVlBJUU1FVEw3Y3loVXprWHQzMExORGNoeWNOSjV6ZnRZVy1XaXJPb2lPRzlLTDYyUFZDOA?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTZYQ0t5N2dBcnlPaVdaUzZGOW5kSnFJNDlPU3pueEZ4ZHhJRkw5MGFCdFNJLW9kMU1fSnhaZzN5OTUtWGVSa1d4V0xsaERQbGZ3Vk1KQnpLNlB3My1HbV…",
-      "pubDate": "2026-12-03T13:31:09.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQVDRlbFJiVzZYZlYzRzZyZmxvT0tnUG9VMm1Dd0g0WjRyOGNVdXhjSEJ1WFVRdk9YS2otbnRMcGNWTUxBYkxPaDVMaXdHZlQzdWtGVGJpUl9JeDRRdGduRG…",
+      "pubDate": "2026-12-03T22:00:55.000Z",
       "isFallback": false
     },
     {
-      "id": "wired-ai-1796292000000",
+      "id": "techcrunch-ai-1796327995000",
       "region": "abroad",
-      "title": "The Jensen Huang Scandal Has Only Gotten Worse",
-      "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
-      "source": "Wired AI",
-      "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
-      "pubDate": "2026-12-03T10:00:00.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "techcrunch-ai-1796263836000",
-      "region": "abroad",
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-03T02:10:36.000Z",
+      "pubDate": "2026-12-03T19:59:55.000Z",
       "isFallback": false
     },
     {
-      "id": "wired-ai-1796256000000",
+      "id": "techcrunch-ai-1796327531000",
       "region": "abroad",
-      "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
-      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
-      "source": "Wired AI",
-      "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
-      "pubDate": "2026-12-03T00:00:00.000Z",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "source": "TechCrunch AI",
+      "summary": "",
+      "pubDate": "2026-12-03T19:52:11.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "mit-tech-review-ai-1796306400000",
+      "region": "abroad",
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "source": "MIT Tech Review AI",
+      "summary": "",
+      "pubDate": "2026-12-03T14:00:00.000Z",
       "isFallback": false
     }
   ]
