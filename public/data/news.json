@@ -1,28 +1,28 @@
 {
   "meta": {
     "date": "2026-12-05",
-    "updatedAt": "2026-12-04T19:46:39.190Z",
+    "updatedAt": "2026-12-05T04:29:43.390Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1796398675000",
+      "id": "it之家-1796438306000",
       "region": "domestic",
-      "title": "AI 陪伴机器人走向实体化：中国工厂竞逐“情感陪伴”新市场",
-      "url": "https://www.ithome.com/1/037/311.htm",
+      "title": "“我没写一行代码”：微软纳德拉亲测 AI 开发，成功打造“梦想 Win11 待办应用”",
+      "url": "https://www.ithome.com/1/037/370.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"b656\">IT之家 12 月 4 日消息，据彭博社今日报道，人工智能正被引入机器人伴侣领域。越来越多用户不再只把这类产品视为满足亲密需求的对象，而是将其当作可以聊天、陪伴和分享情绪的角色。</p><p data-vmark=\"b1c4\" style=\"text-align: center;\"><img src=\"https:/…",
-      "pubDate": "2026-12-04T15:37:55.000Z",
+      "summary": "<p data-vmark=\"b9aa\">IT之家 12 月 5 日消息，科技媒体 Windows Latest 昨日（12 月 4 日）发布博文，报道称在接受记者乔安娜 · 斯特恩（Joanna Stern）采访时，<strong>微软首席执行官萨蒂亚 · 纳德拉（Satya Nadella）表示已“氛围编程”（vibe-code）一款原生 Windows…",
+      "pubDate": "2026-12-05T02:38:26.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1796393300000",
+      "id": "it之家-1796434258000",
       "region": "domestic",
-      "title": "谷歌更新 Gemini Interactions API：会话中动态更新指令，兼顾提示缓存有效性",
-      "url": "https://www.ithome.com/1/037/286.htm",
+      "title": "比尔 · 盖茨警告美国国会：AI 或使大规模生物恐怖袭击成为可能",
+      "url": "https://www.ithome.com/1/037/359.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"8720\">IT之家 12 月 4 日消息，谷歌宣布已在 Gemini Interactions API 中推出会话中途修改系统指令和工具列表的功能，目前暂处于预览阶段。</p><p data-vmark=\"3990\">开发者可以在智能体运行过程中的任意一轮添加新的系统指令，或动态调整模型可调用的工具，无需重新处理此前的完整对话…",
-      "pubDate": "2026-12-04T14:08:20.000Z",
+      "summary": "<p data-vmark=\"3cb5\">IT之家 12 月 5 日消息，据《商业内幕》报道，比尔 · 盖茨向美国第 120 届国会的连任议员和新任议员提出建议。</p><p data-vmark=\"3e55\">当地时间 3 日，盖茨发布了致国会的公开信，建议新一届国会在履职后的前 100 天推动一项“跨党派 AI 议程”。</p><p data-vmark…",
+      "pubDate": "2026-12-05T01:30:58.000Z",
       "isFallback": false
     },
     {
@@ -58,43 +58,43 @@
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1796413260000",
+      "id": "google-news-ai-1796444616000",
       "region": "abroad",
-      "title": "Post-quantum encryption upgrades could fall to cloud AI agents - SiliconANGLE",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOUwyUktfMDFqUnQ4X3pSYzNua3lXdFdNR1lrbDhsbmlGNWhYamlvcXpnYWRpRDZ1TENJTDJrY0t0MEsySXFONDY2OXBralZvaG5nZVZzMUJfenluR2ZXUk1PaHBVdnVnQWk4TXVJa3BITkpnd29YbHk1NFYwNDFoWnBTWGZDR2hjTUpxa0tsM0p5Z1pjeFhHUElOanRaX0lnbnlTdHdCR1NYMjlC?oc=5",
+      "title": "Bucks County, Pa. man pleads guilty to using AI to create child sexual abuse images - 6abc Philadelphia",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaEdqZzFGVmlSVFViazBlV3d3VWwtWDFMWmNpSXpOVkczcEpUSUNhaFN6QnlnOUktUFkyYUZ3LVRoZ0paTDlfZDZwelEwN2FfZEN5UE95amhxVkFFMUd4NjB6MWljNFRWSmZIMTZpOHlxS1NJQmVabUFBZ1NCc1Btd3BMaTdfTldOeG1pZEtlTDZvbEVPMmNzNUl3WjhhaUh1Q3lEcVRXeEhDX2PSAbABQVVfeXFMUExhWEcycVNMTzFJeG9rTzVjMGFtOUpja2lCQ20tM0RnWW10dUdGczFodktIVk1IUTNxZGtaUTlGVGZRVl9uYXZPRWZqdXp6UW9aVmZiN2ROeTdkUDQ4ZS03bjdzd2Y2LWZWUmdHRWItQXJxNlFzTnM3d0Q5Nm5jVTVidDFCWXlRMHZxVkxFN0E1XzN4YzVJaElSNEVSa2FsdGNyWlhaSVFaaklDY18tTFg?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOOUwyUktfMDFqUnQ4X3pSYzNua3lXdFdNR1lrbDhsbmlGNWhYamlvcXpnYWRpRDZ1TENJTDJrY0t0MEsySXFONDY2OXBralZvaG5nZVZzMUJfenluR2ZXUk…",
-      "pubDate": "2026-12-04T19:41:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaEdqZzFGVmlSVFViazBlV3d3VWwtWDFMWmNpSXpOVkczcEpUSUNhaFN6QnlnOUktUFkyYUZ3LVRoZ0paTDlfZDZwelEwN2FfZEN5UE95amhxVkFFMUd4Nj…",
+      "pubDate": "2026-12-05T04:23:36.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1796413252000",
+      "id": "google-news-ai-1796440440000",
       "region": "abroad",
-      "title": "This AI system could speed up medicine, energy and security research - Northeastern Global News",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVl9jaXFyYkNESV9WaHZwdlNHVHNqbk53MGFPVVg0NUk5QWZtclN2YmRUY3VtRnpCYlpON1MzRTNmSHE3TE9nYk8yOXoxdnEzYnRDSHJNYjFLNHhxTmlWbWFITTBTdHdGckNMX3V6b3RzR0E0ZF9lVjdjYVZic0VoVGl3Yw?oc=5",
+      "title": "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdVBJMUVPdU9EQ1NrendqcHlqT1h3ek11SmZ4Y1p3WjU4SnBMQlpwLThCS2VkQ3pFNGFEMjRHa2Fzb1Y4ajEyczNkWEllMlZGWjBibUV4SThLYURzb1ZWc0tWbkszeW9aVVVKOGRoQndTaFZBVl9GUlVFYjlsRF9CcVFBTjNLWkJyeFVYek83U2xzRjBDdnhrR3lXQlA4c3Q4Mnc?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNVl9jaXFyYkNESV9WaHZwdlNHVHNqbk53MGFPVVg0NUk5QWZtclN2YmRUY3VtRnpCYlpON1MzRTNmSHE3TE9nYk8yOXoxdnEzYnRDSHJNYjFLNHhxTmlWbW…",
-      "pubDate": "2026-12-04T19:40:52.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQdVBJMUVPdU9EQ1NrendqcHlqT1h3ek11SmZ4Y1p3WjU4SnBMQlpwLThCS2VkQ3pFNGFEMjRHa2Fzb1Y4ajEyczNkWEllMlZGWjBibUV4SThLYURzb1ZWc0…",
+      "pubDate": "2026-12-05T03:14:00.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1796410335000",
+      "id": "techcrunch-ai-1796434148000",
       "region": "abroad",
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-04T18:52:15.000Z",
+      "pubDate": "2026-12-05T01:29:08.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1796389200000",
+      "id": "techcrunch-ai-1796429687000",
       "region": "abroad",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-04T13:00:00.000Z",
+      "pubDate": "2026-12-05T00:14:47.000Z",
       "isFallback": false
     },
     {
