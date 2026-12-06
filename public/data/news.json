@@ -1,48 +1,48 @@
 {
   "meta": {
-    "date": "2026-12-06",
-    "updatedAt": "2026-12-06T04:01:42.122Z",
+    "date": "2026-12-07",
+    "updatedAt": "2026-12-06T19:22:10.968Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1796526209000",
+      "id": "it之家-1796571857000",
       "region": "domestic",
-      "title": "字节跳动朱文佳：未来国产卡可能会为大规模 AI 训练提供关键支撑",
-      "url": "https://www.ithome.com/1/037/614.htm",
+      "title": "古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店",
+      "url": "https://www.ithome.com/1/037/793.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"0f8d\">IT之家 12 月 6 日消息，<a href=\"https://www.ithome.com/1/036/244.htm\" target=\"_blank\">2026 字节跳动奖学金颁奖典礼于 12 月 3 日在北京举行</a>，字节跳动大模型后训练相关负责人朱文佳在现场做了分享。</p><p data-vmark=…",
-      "pubDate": "2026-12-06T03:03:29.000Z",
+      "summary": "<p data-vmark=\"3bd5\">IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，爆料称苹果公司正在进行关于为人工智能助手打造应用商店的内部讨论。其中一种设想是，当用户下载某个 iPhone 应用时，相关的智能助手也会自动安装到用户设备上 —— 就像现在的 iMessage 扩展功能一样。</p><p d…",
+      "pubDate": "2026-12-06T15:44:17.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1796522775000",
+      "id": "it之家-1796571560000",
       "region": "domestic",
-      "title": "咪咕音乐公布自主研发中国特色音乐大模型“咕得国风音乐模型”：支持东方乐曲生成、精细化编辑",
-      "url": "https://www.ithome.com/1/037/607.htm",
+      "title": "古尔曼：苹果 2027 年初将优先更新平价产品线，iPhone 18、MacBook Air、MacBook Neo 等在列",
+      "url": "https://www.ithome.com/1/037/792.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"8e4a\" style=\"text-align: left;\">IT之家 12 月 6 日消息，咪咕音乐宣布正式发布自主研发的“咕得国风音乐模型（MGC Music）”，号称是“首个立足中华传统音乐体系、具备强可控生成能力的中国特色音乐大模型”。</p><p data-vmark=\"ef81\" style=\"text-align…",
-      "pubDate": "2026-12-06T02:06:15.000Z",
+      "summary": "<p data-vmark=\"e3a0\">IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今天在最新一期《Power On》通讯中透露，苹果预计将在 2027 年第一季度优先更新平价产品线，为广大消费者带来 iPhone 18、MacBook Air、MacBook Neo 等新品。</p><p style=\"text-align: center;…",
+      "pubDate": "2026-12-06T15:39:20.000Z",
       "isFallback": false
     },
     {
-      "id": "量子位-1796462579000",
+      "id": "量子位-1796530404000",
       "region": "domestic",
-      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-      "url": "https://www.qbitai.com/2026/12/515552.html",
+      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "url": "https://www.qbitai.com/2026/12/515599.html",
       "source": "量子位",
       "summary": "",
-      "pubDate": "2026-12-05T09:22:59.000Z",
+      "pubDate": "2026-12-06T04:13:24.000Z",
       "isFallback": false
     },
     {
-      "id": "量子位-1796462374000",
+      "id": "量子位-1796529702000",
       "region": "domestic",
-      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-      "url": "https://www.qbitai.com/2026/12/515539.html",
+      "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+      "url": "https://www.qbitai.com/2026/12/515585.html",
       "source": "量子位",
       "summary": "",
-      "pubDate": "2026-12-05T09:19:34.000Z",
+      "pubDate": "2026-12-06T04:01:42.000Z",
       "isFallback": false
     },
     {
@@ -58,23 +58,43 @@
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1796528459000",
+      "id": "google-news-ai-1796584280000",
       "region": "abroad",
-      "title": "Meta Muse AI Revives Shelved Smartwatches: 3 Key Facts - shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeHo2LUZLeVBpcTdPZnJRZWtSVmczeHJHMWs2R2lBUkpTbnE0TjllSjJiMEZiT01BSFZfRklQT3dPSDZlU0JhU1JEV1FsYmkzTUR5M183cWJPWWdDZVdFYlA3cjVDdDV6YXNtRlRVZFRoNndvcXpSMms1a2VUbnhPMlBjbi1wM3NtWmUwdjBpOU9VYllrYzBZNV80OG8?oc=5",
+      "title": "Human babies are better than AI at learning language - The Conversation",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTTZsTnRVV05WY1cwRHNrd2FCY2RLZ3duSWZGYkxwSjdWbDM3cVlEUUR3cHp5NVBNd18yY3pDdS1DTWpJZFhRVEF4cEFuSjFhWFBaQXI4bzM0ZjUxckxyZ0tTa1F4WTIxMTU3RjlydkNUWmpWaE1wTjNQQmZ3NENNUm9McTRvb0dXc0RuWEJBcUg?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOeHo2LUZLeVBpcTdPZnJRZWtSVmczeHJHMWs2R2lBUkpTbnE0TjllSjJiMEZiT01BSFZfRklQT3dPSDZlU0JhU1JEV1FsYmkzTUR5M183cWJPWWdDZVdFYl…",
-      "pubDate": "2026-12-06T03:40:59.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQTTZsTnRVV05WY1cwRHNrd2FCY2RLZ3duSWZGYkxwSjdWbDM3cVlEUUR3cHp5NVBNd18yY3pDdS1DTWpJZFhRVEF4cEFuSjFhWFBaQXI4bzM0ZjUxckxyZ0…",
+      "pubDate": "2026-12-06T19:11:20.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1796528160000",
+      "id": "google-news-ai-1796583600000",
       "region": "abroad",
-      "title": "Hope Forum: AI Risks Widening Racial Inequity - Briefs Finance",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb0pkUWQ5T3BFanU4bkhIOURpb19HemlxS1BMbG0ySWEyeXM0dW5WQkdjcVJYOTN3Y1c3VHhXbzhFOVRvTDJIMWE1ZUxXUGt3aWFsQXBSZXk0aDJvYmhzWG9kS3VXeG9HQXI5M2d4eUpwOFVNMDBqbzhBQzZCS2NGQ1ppWEJ2N2VvWUcxMGk0a2g?oc=5",
+      "title": "Artificial Intelligence Is Already Doing Entry-Level Jobs For Wyoming Businesses - Cowboy State Daily",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUTNJelVLMlJhcFFDb1VHbjdreGFXelJpNmEteWxtbEc0Nm1GLW1yekZmaW5wMnJqTWdoT3h0c3JqcC1tV3FERTNkeUR3c0FSa3BrOTUwOGxJZExfbFhEOURGMXJGYWhFSG5BUWRiSlN6WlB3cXpjWU5Nal9DYm9oWHdXcENaakxzUk05dU9EN2ZzUFoxOW01NGVJSnNtQnJqZEFrcTY0cm5LNGRpSnhYZzlIYkdKai1KcUt6ZHBB?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPb0pkUWQ5T3BFanU4bkhIOURpb19HemlxS1BMbG0ySWEyeXM0dW5WQkdjcVJYOTN3Y1c3VHhXbzhFOVRvTDJIMWE1ZUxXUGt3aWFsQXBSZXk0aDJvYmhzWG…",
-      "pubDate": "2026-12-06T03:36:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNUTNJelVLMlJhcFFDb1VHbjdreGFXelJpNmEteWxtbEc0Nm1GLW1yekZmaW5wMnJqTWdoT3h0c3JqcC1tV3FERTNkeUR3c0FSa3BrOTUwOGxJZExfbFhEOU…",
+      "pubDate": "2026-12-06T19:00:00.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "techcrunch-ai-1796574756000",
+      "region": "abroad",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch AI",
+      "summary": "",
+      "pubDate": "2026-12-06T16:32:36.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "wired-ai-1796558400000",
+      "region": "abroad",
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "source": "Wired AI",
+      "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+      "pubDate": "2026-12-06T12:00:00.000Z",
       "isFallback": false
     },
     {
@@ -85,26 +105,6 @@
       "source": "TechCrunch AI",
       "summary": "",
       "pubDate": "2026-12-05T20:22:40.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "techcrunch-ai-1796496663000",
-      "region": "abroad",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "source": "TechCrunch AI",
-      "summary": "",
-      "pubDate": "2026-12-05T18:51:03.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "wired-ai-1796475600000",
-      "region": "abroad",
-      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-      "source": "Wired AI",
-      "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption i…",
-      "pubDate": "2026-12-05T13:00:00.000Z",
       "isFallback": false
     }
   ]
