@@ -1,48 +1,48 @@
 {
   "meta": {
     "date": "2026-12-08",
-    "updatedAt": "2026-12-08T00:35:04.783Z",
+    "updatedAt": "2026-12-08T08:18:36.078Z",
     "mode": "partial"
   },
   "domestic": [
     {
-      "id": "it之家-1796688905000",
+      "id": "it之家-1796714617000",
       "region": "domestic",
-      "title": "马斯克提出自动驾驶 Airstream 房车构想，后者主动接洽特斯拉",
-      "url": "https://www.ithome.com/1/038/331.htm",
+      "title": "联想来酷 FlowClip 耳夹式蓝牙耳机发售：12mm 双磁钛动圈、支持 AI 同传翻译，499 元",
+      "url": "https://www.ithome.com/1/038/617.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"8a27\">IT之家 12 月 8 日消息，自动驾驶特斯拉露营车或许不再只是粉丝的畅想。在上周的特斯拉 2026 年度股东大会上，埃隆 · 马斯克（Elon Musk）提到，“一台可以自主行驶的 Airstream 会非常酷”。几天之后，房车品牌 Airstream 就在 X 平台上主动联系特斯拉，特斯拉首席设计师弗朗茨 · 冯…",
-      "pubDate": "2026-12-08T00:15:05.000Z",
+      "summary": "<p data-vmark=\"7a7d\">IT之家 12 月 8 日消息，联想来酷旗下 FlowClip 耳夹式蓝牙耳机现已在京东发售，新品采用 12mm 双磁钛动圈，支持 AI 同传翻译，提供曜石黑 / 星沐金两种配色，<strong>售价 499 元</strong>。</p><dir><a contenteditable=\"false\" href=\"h…",
+      "pubDate": "2026-12-08T07:23:37.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1796688355000",
+      "id": "it之家-1796714332000",
       "region": "domestic",
-      "title": "英伟达、微软、OpenAI 宣布结盟，打破 AI 智能体数据壁垒",
-      "url": "https://www.ithome.com/1/038/330.htm",
+      "title": "OpenAI 首款 AI 硬件曝光：甜甜圈造型，围绕 ChatGPT Dots 打造",
+      "url": "https://www.ithome.com/1/038/609.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"84c0\">IT之家 12 月 8 日消息，据彭博社今天（8 日）凌晨报道，英伟达、微软和 OpenAI 宣布筹建一个新联盟，旨在推动不同 AI 智能体之间的数据互通，以期降低应用和管理门槛。</p><p data-vmark=\"65ac\">三家公司将与效率工具初创公司 Notion 一同，扩大对现有标准和新标准的支持，让不同智…",
-      "pubDate": "2026-12-08T00:05:55.000Z",
+      "summary": "<p data-vmark=\"ad0a\">IT之家 12 月 8 日消息，彭博社记者马克 · 古尔曼前天透露，OpenAI 明年将推出其首款 AI 硬件产品，这是一款围绕 ChatGPT Dots 打造的产品，设计理念与 Meta 的 Muse Charm 类似。</p><p style=\"text-align: center;\" data-vmark=\"f…",
+      "pubDate": "2026-12-08T07:18:52.000Z",
       "isFallback": false
     },
     {
-      "id": "量子位-1796638878000",
+      "id": "量子位-1796709580000",
       "region": "domestic",
-      "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
-      "url": "https://www.qbitai.com/2026/12/515849.html",
+      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+      "url": "https://www.qbitai.com/2026/12/515954.html",
       "source": "量子位",
       "summary": "",
-      "pubDate": "2026-12-07T10:21:18.000Z",
+      "pubDate": "2026-12-08T05:59:40.000Z",
       "isFallback": false
     },
     {
-      "id": "量子位-1796635365000",
+      "id": "量子位-1796698708000",
       "region": "domestic",
-      "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
-      "url": "https://www.qbitai.com/2026/12/515845.html",
+      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+      "url": "https://www.qbitai.com/2026/12/515936.html",
       "source": "量子位",
       "summary": "",
-      "pubDate": "2026-12-07T09:22:45.000Z",
+      "pubDate": "2026-12-08T02:58:28.000Z",
       "isFallback": false
     },
     {
@@ -58,23 +58,23 @@
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1796689709000",
+      "id": "google-news-ai-1796717741000",
       "region": "abroad",
-      "title": "Bubble Shmubble: IDC Says We're About To Have An AI Shortage - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFl4VzF6bDY5RnZ3aEIxS09oblhHYlFURkw3T2Q5Q0ZBeS1xRjJKVXgwVFhfSms0cEluWm1TcFZPeXVrNDY1bjRyc2F0ZHZ5ZDZWZEZ2RTctZEJiamZtWjF1YTM0dHNoMF9sM0tWa19PR0hSWWt5Y3hLLUgwS3dTMUttR1FsT2RXdTdzVHZ4cDBTOWdNQ3JHX1ZSeHcxY0xyVjdvUmpzMmFzUkQ0c3RGY2N3?oc=5",
+      "title": "State of the World 2026: Peak trump, US-China, and the AI race - GZERO Media",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVXBPS2NXYVpmQ1REbzNGMnlKWm9jSHVhVUxQQkE0NWZrVXlGUmU1MU9WQk9NSlZXMVV1NGs5b0pMdmRJUFU1WmxLYTE5RUh5T3JEQWNETzNJY3E1Z3RUQkczZy14QXJQNjBZdXFHY3o0QllMZnBWR3d3ZjNHb1oyRVRtVXZBVzRnVEM0UWRSUTMtWkdTMWZtbUN6dGx6SnNZRzY1alhYams1SmVGX2M4bg?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFl4VzF6bDY5RnZ3aEIxS09oblhHYlFURkw3T2Q5Q0ZBeS1xRjJKVXgwVFhfSms0cEluWm1TcFZPeXVrNDY1bjRyc2F0ZHZ5ZDZWZEZ2RTctZEJiamZtWj…",
-      "pubDate": "2026-12-08T00:28:29.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPVXBPS2NXYVpmQ1REbzNGMnlKWm9jSHVhVUxQQkE0NWZrVXlGUmU1MU9WQk9NSlZXMVV1NGs5b0pMdmRJUFU1WmxLYTE5RUh5T3JEQWNETzNJY3E1Z3RUQk…",
+      "pubDate": "2026-12-08T08:15:41.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1796689350000",
+      "id": "google-news-ai-1796717472000",
       "region": "abroad",
-      "title": "AI Browser Agents Ask Permission at the Wrong Layer - HackerNoon",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04REl5UU8ybkwxTURpbmpqT1JWa25LSlRmMXI4QWlETTZyRU4wc3ZFUjFjdnYtenBiMnN3cktkT0ZhZEVFTTBNY3REbkJVWGpTV1Q3TERxU25PTC0zeFI3M3ZFRk1Dck9JUEdtSy1KZ1R6eDkwWUpNcnczQkh3YU0?oc=5",
+      "title": "Ambassador Michael Gfoeller on the New World Order, AI and the Nuclear Threat - The Jerusalem Strategic Tribune",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT2cxOTJhLWhqejBiWFUxVnkwWHZsSldtLWdiN1k3UnJDLUg1NVU0ek1Gd2RkNHkycktEY1N2UXlMTHcyelF1VkNTTjZQNm5CR3JfUDBPTl9xbHBWeXNGaV9LalVzZDZqcVBucGRLTVBSWmVOZ1gwMTJPSGdMSXYydU1ZVGt1ZGlJUEpWeWdoRTZkM2xnRkk2TkJyZVk1UTFI?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE04REl5UU8ybkwxTURpbmpqT1JWa25LSlRmMXI4QWlETTZyRU4wc3ZFUjFjdnYtenBiMnN3cktkT0ZhZEVFTTBNY3REbkJVWGpTV1Q3TERxU25PTC0zeFI3M3…",
-      "pubDate": "2026-12-08T00:22:30.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOT2cxOTJhLWhqejBiWFUxVnkwWHZsSldtLWdiN1k3UnJDLUg1NVU0ek1Gd2RkNHkycktEY1N2UXlMTHcyelF1VkNTTjZQNm5CR3JfUDBPTl9xbHBWeXNGaV…",
+      "pubDate": "2026-12-08T08:11:12.000Z",
       "isFallback": false
     },
     {
