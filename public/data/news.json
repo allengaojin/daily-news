@@ -1,48 +1,48 @@
 {
   "meta": {
-    "date": "2026-12-08",
-    "updatedAt": "2026-12-08T08:18:36.078Z",
+    "date": "2026-12-09",
+    "updatedAt": "2026-12-08T22:28:03.165Z",
     "mode": "partial"
   },
   "domestic": [
     {
-      "id": "it之家-1796714617000",
+      "id": "量子位-1796744569000",
       "region": "domestic",
-      "title": "联想来酷 FlowClip 耳夹式蓝牙耳机发售：12mm 双磁钛动圈、支持 AI 同传翻译，499 元",
-      "url": "https://www.ithome.com/1/038/617.htm",
-      "source": "IT之家",
-      "summary": "<p data-vmark=\"7a7d\">IT之家 12 月 8 日消息，联想来酷旗下 FlowClip 耳夹式蓝牙耳机现已在京东发售，新品采用 12mm 双磁钛动圈，支持 AI 同传翻译，提供曜石黑 / 星沐金两种配色，<strong>售价 499 元</strong>。</p><dir><a contenteditable=\"false\" href=\"h…",
-      "pubDate": "2026-12-08T07:23:37.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "it之家-1796714332000",
-      "region": "domestic",
-      "title": "OpenAI 首款 AI 硬件曝光：甜甜圈造型，围绕 ChatGPT Dots 打造",
-      "url": "https://www.ithome.com/1/038/609.htm",
-      "source": "IT之家",
-      "summary": "<p data-vmark=\"ad0a\">IT之家 12 月 8 日消息，彭博社记者马克 · 古尔曼前天透露，OpenAI 明年将推出其首款 AI 硬件产品，这是一款围绕 ChatGPT Dots 打造的产品，设计理念与 Meta 的 Muse Charm 类似。</p><p style=\"text-align: center;\" data-vmark=\"f…",
-      "pubDate": "2026-12-08T07:18:52.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "量子位-1796709580000",
-      "region": "domestic",
-      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
-      "url": "https://www.qbitai.com/2026/12/515954.html",
+      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+      "url": "https://www.qbitai.com/2026/12/516051.html",
       "source": "量子位",
       "summary": "",
-      "pubDate": "2026-12-08T05:59:40.000Z",
+      "pubDate": "2026-12-08T15:42:49.000Z",
       "isFallback": false
     },
     {
-      "id": "量子位-1796698708000",
+      "id": "it之家-1796743998000",
       "region": "domestic",
-      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
-      "url": "https://www.qbitai.com/2026/12/515936.html",
+      "title": "Suno 支持 YouTube 限制 AI 音乐参与 Premium 订阅分成，引发用户强烈不满",
+      "url": "https://www.ithome.com/1/038/945.htm",
+      "source": "IT之家",
+      "summary": "<p data-vmark=\"86b7\">IT之家 12 月 8 日消息，据外媒 TechRadar 报道，AI 音乐创作平台 Suno 最近公开支持 YouTube 限制 AI 生成音乐参与 Premium 订阅收入分成，<strong>引发大量用户不满</strong>，<strong>部分用户甚至威胁停止使用 Suno</strong>。</p><p …",
+      "pubDate": "2026-12-08T15:33:18.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "it之家-1796743929000",
+      "region": "domestic",
+      "title": "400 吨变压器卡在桥梁承重：亚马逊 AI 数据中心建设被卡脖子，美国电力变压器平均交货周期约 128 周",
+      "url": "https://www.ithome.com/1/038/944.htm",
+      "source": "IT之家",
+      "summary": "<p data-vmark=\"2a0a\">北京时间 12 月 8 日消息，美国印第安纳州霍巴特一处亚马逊数据中心需要五台变压器，为配套变电站供电。但每趟运输的车辆和设备总重约 80 万磅，合 400 美制短吨、约 363 吨，是美国一辆合法卡车 8 万磅总重上限的十倍。州交通部门对沿途桥梁的承重能力提出疑虑，原定 11 月中旬开始的运输因此推迟。</p><p…",
+      "pubDate": "2026-12-08T15:32:09.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "量子位-1796743878000",
+      "region": "domestic",
+      "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+      "url": "https://www.qbitai.com/2026/12/516032.html",
       "source": "量子位",
       "summary": "",
-      "pubDate": "2026-12-08T02:58:28.000Z",
+      "pubDate": "2026-12-08T15:31:18.000Z",
       "isFallback": false
     },
     {
@@ -58,53 +58,53 @@
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1796717741000",
+      "id": "google-news-ai-1796768802000",
       "region": "abroad",
-      "title": "State of the World 2026: Peak trump, US-China, and the AI race - GZERO Media",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVXBPS2NXYVpmQ1REbzNGMnlKWm9jSHVhVUxQQkE0NWZrVXlGUmU1MU9WQk9NSlZXMVV1NGs5b0pMdmRJUFU1WmxLYTE5RUh5T3JEQWNETzNJY3E1Z3RUQkczZy14QXJQNjBZdXFHY3o0QllMZnBWR3d3ZjNHb1oyRVRtVXZBVzRnVEM0UWRSUTMtWkdTMWZtbUN6dGx6SnNZRzY1alhYams1SmVGX2M4bg?oc=5",
+      "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China? - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORHJiZVlWS3V3SlhHdjFxb0JGMGdSdnIxWlczSUI0amFLVF9lMWlWc1VLY1hnNkg5Q28ydklsVjdiMC1QQWFscks2M0ZjMzJ3LVhtR0MxMW1Ra25zdklfYUtqYlBtbkVRWHVJVTZySGhRc3F5eEVZSlNOaExKdm9NRERuMncwZ1ZfeE8yS2d3UVpnVkdoQkV2VnVOUTBIOUxyckJvWTZNeGJEd9IBrwFBVV95cUxPRXlrMUgwRW56ZFVDWXZ3Vy12MTVMMlhPdFBUVVZRelZ4T05QNkpwYk1KcE93SnpUOVMwcllZc0lzN2RYTjkxV0JxVkc5UVZ1Q1R1by1wTTluRXI2UnpGb3JrNUFvZFBmSmxYZkIwWFhqUVBlS2hHQ1RkclVzb1VNVmkzeG1yeENGNjRvcWtDZ2J3eHdWQVljLWVyNnlBU0xWZG11MkgwXzhWa2s2bjU4?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPVXBPS2NXYVpmQ1REbzNGMnlKWm9jSHVhVUxQQkE0NWZrVXlGUmU1MU9WQk9NSlZXMVV1NGs5b0pMdmRJUFU1WmxLYTE5RUh5T3JEQWNETzNJY3E1Z3RUQk…",
-      "pubDate": "2026-12-08T08:15:41.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxORHJiZVlWS3V3SlhHdjFxb0JGMGdSdnIxWlczSUI0amFLVF9lMWlWc1VLY1hnNkg5Q28ydklsVjdiMC1QQWFscks2M0ZjMzJ3LVhtR0MxMW1Ra25zdklfYU…",
+      "pubDate": "2026-12-08T22:26:42.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1796717472000",
+      "id": "google-news-ai-1796768325000",
       "region": "abroad",
-      "title": "Ambassador Michael Gfoeller on the New World Order, AI and the Nuclear Threat - The Jerusalem Strategic Tribune",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT2cxOTJhLWhqejBiWFUxVnkwWHZsSldtLWdiN1k3UnJDLUg1NVU0ek1Gd2RkNHkycktEY1N2UXlMTHcyelF1VkNTTjZQNm5CR3JfUDBPTl9xbHBWeXNGaV9LalVzZDZqcVBucGRLTVBSWmVOZ1gwMTJPSGdMSXYydU1ZVGt1ZGlJUEpWeWdoRTZkM2xnRkk2TkJyZVk1UTFI?oc=5",
+      "title": "Experts discuss the pros and cons of using AI chatbots to cope with loneliness - Virginia Tech News",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOW5YSS1xb2FRSmUyejZXTEF1cDdya0owU0VmaTdIY1lYNFMyclBBc0Jad0JOSVlLQTZyYk1NeEVZMnBsajlYQWgwdFo2aS1YdUU2TG1mY3VNNHdNS3pvZEsxR3ZqM1RiZGpiYjFqRHF4ekRMaE1PMkM0bHF4X21YMnExYlljRndzczQwTTFPQ09Fb0NNVl9fZnZRZmloMjdjakVVQUx1S3c1Ty1EV1haT1pTUThaWFh0dlpRY0hZbmpyZTlkNWc?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOT2cxOTJhLWhqejBiWFUxVnkwWHZsSldtLWdiN1k3UnJDLUg1NVU0ek1Gd2RkNHkycktEY1N2UXlMTHcyelF1VkNTTjZQNm5CR3JfUDBPTl9xbHBWeXNGaV…",
-      "pubDate": "2026-12-08T08:11:12.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNOW5YSS1xb2FRSmUyejZXTEF1cDdya0owU0VmaTdIY1lYNFMyclBBc0Jad0JOSVlLQTZyYk1NeEVZMnBsajlYQWgwdFo2aS1YdUU2TG1mY3VNNHdNS3pvZE…",
+      "pubDate": "2026-12-08T22:18:45.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1796685694000",
+      "id": "techcrunch-ai-1796761933000",
       "region": "abroad",
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-07T23:21:34.000Z",
+      "pubDate": "2026-12-08T20:32:13.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1796678615000",
+      "id": "techcrunch-ai-1796760526000",
       "region": "abroad",
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-07T21:23:35.000Z",
+      "pubDate": "2026-12-08T20:08:46.000Z",
       "isFallback": false
     },
     {
-      "id": "mit-tech-review-ai-1796668101000",
+      "id": "mit-tech-review-ai-1796749200000",
       "region": "abroad",
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
       "source": "MIT Tech Review AI",
       "summary": "",
-      "pubDate": "2026-12-07T18:28:21.000Z",
+      "pubDate": "2026-12-08T17:00:00.000Z",
       "isFallback": false
     }
   ]
