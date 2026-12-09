@@ -1,100 +1,100 @@
 {
   "meta": {
     "date": "2026-12-09",
-    "updatedAt": "2026-12-08T22:28:03.165Z",
-    "mode": "partial"
+    "updatedAt": "2026-12-09T07:43:47.387Z",
+    "mode": "live"
   },
   "domestic": [
     {
-      "id": "量子位-1796744569000",
+      "id": "it之家-1796801027000",
       "region": "domestic",
-      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
-      "url": "https://www.qbitai.com/2026/12/516051.html",
+      "title": "能装下约 1.2 万部 1080P 电影：AI 找出新配方，单块硬盘有望飙到 60TB 级",
+      "url": "https://www.ithome.com/1/039/167.htm",
+      "source": "IT之家",
+      "summary": "<p data-vmark=\"3550\">IT之家 12 月 9 日消息，科技媒体 Tom's Hardware 于 12 月 7 日发布博文，报道称日本国立材料科学研究所（NIMS）的研究人员利用机器学习，<strong>从 480 种可能的工艺组合中，筛选出适用于 60TB 级大容量硬盘的磁性介质制备方案。</strong></p><p data-vma…",
+      "pubDate": "2026-12-09T07:23:47.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "it之家-1796798405000",
+      "region": "domestic",
+      "title": "微软史密斯示警：下一代 AI 模型正滑向人类无法控制的深渊",
+      "url": "https://www.ithome.com/1/039/147.htm",
+      "source": "IT之家",
+      "summary": "<p data-vmark=\"69cd\">IT之家 12 月 9 日消息，科技媒体 Windows Latest 今天（12 月 9 日）发布博文，报道称微软总裁布拉德 · 史密斯（Brad Smith）表示，多家前沿人工智能（AI）实验室私下告诉微软，<strong>他们没有信心控制未来 6 到 12 个月内推出的更强大 AI 模型。</strong></…",
+      "pubDate": "2026-12-09T06:40:05.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "量子位-1796798276000",
+      "region": "domestic",
+      "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+      "url": "https://www.qbitai.com/2026/12/516096.html",
       "source": "量子位",
       "summary": "",
-      "pubDate": "2026-12-08T15:42:49.000Z",
+      "pubDate": "2026-12-09T06:37:56.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1796743998000",
+      "id": "量子位-1796783810000",
       "region": "domestic",
-      "title": "Suno 支持 YouTube 限制 AI 音乐参与 Premium 订阅分成，引发用户强烈不满",
-      "url": "https://www.ithome.com/1/038/945.htm",
-      "source": "IT之家",
-      "summary": "<p data-vmark=\"86b7\">IT之家 12 月 8 日消息，据外媒 TechRadar 报道，AI 音乐创作平台 Suno 最近公开支持 YouTube 限制 AI 生成音乐参与 Premium 订阅收入分成，<strong>引发大量用户不满</strong>，<strong>部分用户甚至威胁停止使用 Suno</strong>。</p><p …",
-      "pubDate": "2026-12-08T15:33:18.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "it之家-1796743929000",
-      "region": "domestic",
-      "title": "400 吨变压器卡在桥梁承重：亚马逊 AI 数据中心建设被卡脖子，美国电力变压器平均交货周期约 128 周",
-      "url": "https://www.ithome.com/1/038/944.htm",
-      "source": "IT之家",
-      "summary": "<p data-vmark=\"2a0a\">北京时间 12 月 8 日消息，美国印第安纳州霍巴特一处亚马逊数据中心需要五台变压器，为配套变电站供电。但每趟运输的车辆和设备总重约 80 万磅，合 400 美制短吨、约 363 吨，是美国一辆合法卡车 8 万磅总重上限的十倍。州交通部门对沿途桥梁的承重能力提出疑虑，原定 11 月中旬开始的运输因此推迟。</p><p…",
-      "pubDate": "2026-12-08T15:32:09.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "量子位-1796743878000",
-      "region": "domestic",
-      "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
-      "url": "https://www.qbitai.com/2026/12/516032.html",
+      "title": "千问创作上线HappyWan，首次生成限时免费",
+      "url": "https://www.qbitai.com/2026/12/516091.html",
       "source": "量子位",
       "summary": "",
-      "pubDate": "2026-12-08T15:31:18.000Z",
+      "pubDate": "2026-12-09T02:36:50.000Z",
       "isFallback": false
     },
     {
-      "id": "mock-domestic-01",
+      "id": "少数派-1796776259000",
       "region": "domestic",
-      "title": "国内多家人工智能实验室发布新一代开源大模型，推理成本下降超六成",
-      "url": "https://www.jiqizhixin.com/",
-      "source": "机器之心",
-      "summary": "多家国内 AI 实验室联合发布新一代开源大模型系列，在多项基准测试中表现接近闭源旗舰模型，同时通过混合专家架构与推理优化，将单次推理成本降低超过 60%，引发开源社区广泛关注。",
-      "pubDate": "2026-08-10T06:00:00Z",
-      "isFallback": true
+      "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+      "url": "https://sspai.com/post/120249",
+      "source": "少数派",
+      "summary": "北京试点智驾专属车险，魅族发布魅蓝 30 等。<a href=\"https://sspai.com/post/120249\" target=\"_blank\">查看全文</a>",
+      "pubDate": "2026-12-09T00:30:59.000Z",
+      "isFallback": false
     }
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1796768802000",
+      "id": "google-news-ai-1796801529000",
       "region": "abroad",
-      "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China? - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORHJiZVlWS3V3SlhHdjFxb0JGMGdSdnIxWlczSUI0amFLVF9lMWlWc1VLY1hnNkg5Q28ydklsVjdiMC1QQWFscks2M0ZjMzJ3LVhtR0MxMW1Ra25zdklfYUtqYlBtbkVRWHVJVTZySGhRc3F5eEVZSlNOaExKdm9NRERuMncwZ1ZfeE8yS2d3UVpnVkdoQkV2VnVOUTBIOUxyckJvWTZNeGJEd9IBrwFBVV95cUxPRXlrMUgwRW56ZFVDWXZ3Vy12MTVMMlhPdFBUVVZRelZ4T05QNkpwYk1KcE93SnpUOVMwcllZc0lzN2RYTjkxV0JxVkc5UVZ1Q1R1by1wTTluRXI2UnpGb3JrNUFvZFBmSmxYZkIwWFhqUVBlS2hHQ1RkclVzb1VNVmkzeG1yeENGNjRvcWtDZ2J3eHdWQVljLWVyNnlBU0xWZG11MkgwXzhWa2s2bjU4?oc=5",
+      "title": "CIA is sharing secret economic intelligence with top AI companies, officials say - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMXlTZ2xDcVFWNTJNS3Mwcnl3emV3dENNdDAxZS10cGZNc21tZDFxNkVkZjNPYXVDTFBCeVVBRjFlVkY3VUV2c2NWRjlRTHdnbnF3b0NXeGtQYU1XOTEyX3JPbWhNTmk2VVdJZlRnT05HMVFTdVlROUpGcDlhOWZoUjlFQXJWSDRsQlFIdWltQTZfRUpaOXZsVXdnbFBab3VCbkRRU0xYSWxYV0x6bnBnc1lkRmtWYnlIXzFKRlh0UzVBOGdVeENXV3lhR180RFQ4d2Q0Y0JKYw?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxORHJiZVlWS3V3SlhHdjFxb0JGMGdSdnIxWlczSUI0amFLVF9lMWlWc1VLY1hnNkg5Q28ydklsVjdiMC1QQWFscks2M0ZjMzJ3LVhtR0MxMW1Ra25zdklfYU…",
-      "pubDate": "2026-12-08T22:26:42.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMXlTZ2xDcVFWNTJNS3Mwcnl3emV3dENNdDAxZS10cGZNc21tZDFxNkVkZjNPYXVDTFBCeVVBRjFlVkY3VUV2c2NWRjlRTHdnbnF3b0NXeGtQYU1XOTEyX3…",
+      "pubDate": "2026-12-09T07:32:09.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1796768325000",
+      "id": "google-news-ai-1796801453000",
       "region": "abroad",
-      "title": "Experts discuss the pros and cons of using AI chatbots to cope with loneliness - Virginia Tech News",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOW5YSS1xb2FRSmUyejZXTEF1cDdya0owU0VmaTdIY1lYNFMyclBBc0Jad0JOSVlLQTZyYk1NeEVZMnBsajlYQWgwdFo2aS1YdUU2TG1mY3VNNHdNS3pvZEsxR3ZqM1RiZGpiYjFqRHF4ekRMaE1PMkM0bHF4X21YMnExYlljRndzczQwTTFPQ09Fb0NNVl9fZnZRZmloMjdjakVVQUx1S3c1Ty1EV1haT1pTUThaWFh0dlpRY0hZbmpyZTlkNWc?oc=5",
+      "title": "Microsoft’s AI safety framework treats AI agents as insider risks - Help Net Security",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRlVaUjRWU2x1aEQ3VmJtM016WWdGQlRRX2NFcjI4cElQeERuWFRfcDZ4SkVxT2dZRS1zNHdnX3BGUVBfOUxsQU1ESHVRRnU4dkZQRWd2MlpQQUJuNTk0a2pFWjNDcF9RWDZkMW42Z2E2X1d0RE93azdiOVVfd1NxaGpTcHNoUEJjTjkw?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNOW5YSS1xb2FRSmUyejZXTEF1cDdya0owU0VmaTdIY1lYNFMyclBBc0Jad0JOSVlLQTZyYk1NeEVZMnBsajlYQWgwdFo2aS1YdUU2TG1mY3VNNHdNS3pvZE…",
-      "pubDate": "2026-12-08T22:18:45.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRlVaUjRWU2x1aEQ3VmJtM016WWdGQlRRX2NFcjI4cElQeERuWFRfcDZ4SkVxT2dZRS1zNHdnX3BGUVBfOUxsQU1ESHVRRnU4dkZQRWd2MlpQQUJuNTk0a2…",
+      "pubDate": "2026-12-09T07:30:53.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1796761933000",
+      "id": "techcrunch-ai-1796774084000",
       "region": "abroad",
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-08T20:32:13.000Z",
+      "pubDate": "2026-12-08T23:54:44.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1796760526000",
+      "id": "techcrunch-ai-1796771211000",
       "region": "abroad",
-      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-08T20:08:46.000Z",
+      "pubDate": "2026-12-08T23:06:51.000Z",
       "isFallback": false
     },
     {
