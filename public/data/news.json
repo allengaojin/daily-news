@@ -1,110 +1,110 @@
 {
   "meta": {
-    "date": "2026-12-09",
-    "updatedAt": "2026-12-09T07:43:47.387Z",
+    "date": "2026-12-10",
+    "updatedAt": "2026-12-10T01:33:56.665Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1796801027000",
+      "id": "it之家-1796864629000",
       "region": "domestic",
-      "title": "能装下约 1.2 万部 1080P 电影：AI 找出新配方，单块硬盘有望飙到 60TB 级",
-      "url": "https://www.ithome.com/1/039/167.htm",
+      "title": "全球首个榨菜国际标准发布，汉语拼音“Zhacai”确立为世界通用名称",
+      "url": "https://www.ithome.com/1/039/605.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"3550\">IT之家 12 月 9 日消息，科技媒体 Tom's Hardware 于 12 月 7 日发布博文，报道称日本国立材料科学研究所（NIMS）的研究人员利用机器学习，<strong>从 480 种可能的工艺组合中，筛选出适用于 60TB 级大容量硬盘的磁性介质制备方案。</strong></p><p data-vma…",
-      "pubDate": "2026-12-09T07:23:47.000Z",
+      "summary": "<p data-vmark=\"8718\">IT之家 12 月 10 日消息，据新华社报道，12 月 9 日第九届重庆 · 涪陵榨菜产业国际博览会发布会现场传来消息：全球首个榨菜领域的国际标准正式发布，汉语拼音“Zhacai”被确立为榨菜的世界通用名称。</p><p style=\"text-align: center;\" data-vmark=\"ee48\"><…",
+      "pubDate": "2026-12-10T01:03:49.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1796798405000",
+      "id": "it之家-1796864041000",
       "region": "domestic",
-      "title": "微软史密斯示警：下一代 AI 模型正滑向人类无法控制的深渊",
-      "url": "https://www.ithome.com/1/039/147.htm",
+      "title": "OpenAI 联合马自达：多 AI 智能体仿真优化，将 CX-5 风阻降低 9.3%",
+      "url": "https://www.ithome.com/1/039/603.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"69cd\">IT之家 12 月 9 日消息，科技媒体 Windows Latest 今天（12 月 9 日）发布博文，报道称微软总裁布拉德 · 史密斯（Brad Smith）表示，多家前沿人工智能（AI）实验室私下告诉微软，<strong>他们没有信心控制未来 6 到 12 个月内推出的更强大 AI 模型。</strong></…",
-      "pubDate": "2026-12-09T06:40:05.000Z",
+      "summary": "<p data-vmark=\"c3bf\">IT之家 12 月 10 日消息，OpenAI 表示，其 AI 智能体团队在计算机仿真中重塑了一辆 2017 款马自达 CX-5，使其风阻预计降低了 9.3%。</p><p style=\"text-align: center;\" data-vmark=\"d9fa\"><img src=\"https://img.itho…",
+      "pubDate": "2026-12-10T00:54:01.000Z",
       "isFallback": false
     },
     {
-      "id": "量子位-1796798276000",
+      "id": "少数派-1796861746000",
       "region": "domestic",
-      "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
-      "url": "https://www.qbitai.com/2026/12/516096.html",
-      "source": "量子位",
-      "summary": "",
-      "pubDate": "2026-12-09T06:37:56.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "量子位-1796783810000",
-      "region": "domestic",
-      "title": "千问创作上线HappyWan，首次生成限时免费",
-      "url": "https://www.qbitai.com/2026/12/516091.html",
-      "source": "量子位",
-      "summary": "",
-      "pubDate": "2026-12-09T02:36:50.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "少数派-1796776259000",
-      "region": "domestic",
-      "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
-      "url": "https://sspai.com/post/120249",
+      "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+      "url": "https://sspai.com/post/120288",
       "source": "少数派",
-      "summary": "北京试点智驾专属车险，魅族发布魅蓝 30 等。<a href=\"https://sspai.com/post/120249\" target=\"_blank\">查看全文</a>",
-      "pubDate": "2026-12-09T00:30:59.000Z",
+      "summary": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。<a href=\"https://sspai.com/post/120288\" target=\"_blank\">查看全文</a>",
+      "pubDate": "2026-12-10T00:15:46.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "量子位-1796831370000",
+      "region": "domestic",
+      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+      "url": "https://www.qbitai.com/2026/12/516225.html",
+      "source": "量子位",
+      "summary": "",
+      "pubDate": "2026-12-09T15:49:30.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "量子位-1796829735000",
+      "region": "domestic",
+      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+      "url": "https://www.qbitai.com/2026/12/516214.html",
+      "source": "量子位",
+      "summary": "",
+      "pubDate": "2026-12-09T15:22:15.000Z",
       "isFallback": false
     }
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1796801529000",
+      "id": "google-news-ai-1796865923000",
       "region": "abroad",
-      "title": "CIA is sharing secret economic intelligence with top AI companies, officials say - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMXlTZ2xDcVFWNTJNS3Mwcnl3emV3dENNdDAxZS10cGZNc21tZDFxNkVkZjNPYXVDTFBCeVVBRjFlVkY3VUV2c2NWRjlRTHdnbnF3b0NXeGtQYU1XOTEyX3JPbWhNTmk2VVdJZlRnT05HMVFTdVlROUpGcDlhOWZoUjlFQXJWSDRsQlFIdWltQTZfRUpaOXZsVXdnbFBab3VCbkRRU0xYSWxYV0x6bnBnc1lkRmtWYnlIXzFKRlh0UzVBOGdVeENXV3lhR180RFQ4d2Q0Y0JKYw?oc=5",
+      "title": "AI tools are reshaping Las Vegas personal care, from instant replies to better treatments - KSNV",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdVllQWlDVTNqcHVuWGVfSUdRS3RTU09DQ0Z4dVBQX2NFY29NUjZ6cWdEYnVfZHdhZlJXWjZBNGxPX0V0bC03SlFPNmY0NTlkVHhUY0FMRl91aHRhZWVuZWtKSlNiMGFzRVA2b3FtWVFScmxubEcwYTZtQURfZ2s1TmFnc1BzcXlRUkVDWG9YU1l4NHViOFdOSmpuV2toV1BoVU1MdnlNRTNLWlZ6ZGhVQXZ1cFNJbG1adzJF?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMXlTZ2xDcVFWNTJNS3Mwcnl3emV3dENNdDAxZS10cGZNc21tZDFxNkVkZjNPYXVDTFBCeVVBRjFlVkY3VUV2c2NWRjlRTHdnbnF3b0NXeGtQYU1XOTEyX3…",
-      "pubDate": "2026-12-09T07:32:09.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdVllQWlDVTNqcHVuWGVfSUdRS3RTU09DQ0Z4dVBQX2NFY29NUjZ6cWdEYnVfZHdhZlJXWjZBNGxPX0V0bC03SlFPNmY0NTlkVHhUY0FMRl91aHRhZWVuZW…",
+      "pubDate": "2026-12-10T01:25:23.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1796801453000",
+      "id": "google-news-ai-1796865601000",
       "region": "abroad",
-      "title": "Microsoft’s AI safety framework treats AI agents as insider risks - Help Net Security",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRlVaUjRWU2x1aEQ3VmJtM016WWdGQlRRX2NFcjI4cElQeERuWFRfcDZ4SkVxT2dZRS1zNHdnX3BGUVBfOUxsQU1ESHVRRnU4dkZQRWd2MlpQQUJuNTk0a2pFWjNDcF9RWDZkMW42Z2E2X1d0RE93azdiOVVfd1NxaGpTcHNoUEJjTjkw?oc=5",
+      "title": "AI chatbots may just give political advice we want to hear, study finds - Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Nbk1lQjJ2bjFCWWxOczhHbmlFbkw1SzNoYnBlZzc1dTVneWNtSk9zUFBvOUZMWm1fdVZUaXZoajFCU0FmNlI4OU5wTHppSE1ibDk3dm82UW1HRF9mZUtVeUtwOHpUYUx6TXNhaUpwWHE?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRlVaUjRWU2x1aEQ3VmJtM016WWdGQlRRX2NFcjI4cElQeERuWFRfcDZ4SkVxT2dZRS1zNHdnX3BGUVBfOUxsQU1ESHVRRnU4dkZQRWd2MlpQQUJuNTk0a2…",
-      "pubDate": "2026-12-09T07:30:53.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1Nbk1lQjJ2bjFCWWxOczhHbmlFbkw1SzNoYnBlZzc1dTVneWNtSk9zUFBvOUZMWm1fdVZUaXZoajFCU0FmNlI4OU5wTHppSE1ibDk3dm82UW1HRF9mZUtVeU…",
+      "pubDate": "2026-12-10T01:20:01.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1796774084000",
+      "id": "techcrunch-ai-1796863094000",
       "region": "abroad",
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-08T23:54:44.000Z",
+      "pubDate": "2026-12-10T00:38:14.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1796771211000",
+      "id": "wired-ai-1796856359000",
       "region": "abroad",
-      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+      "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+      "source": "Wired AI",
+      "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
+      "pubDate": "2026-12-09T22:45:59.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "techcrunch-ai-1796855199000",
+      "region": "abroad",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-08T23:06:51.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "mit-tech-review-ai-1796749200000",
-      "region": "abroad",
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "source": "MIT Tech Review AI",
-      "summary": "",
-      "pubDate": "2026-12-08T17:00:00.000Z",
+      "pubDate": "2026-12-09T22:26:39.000Z",
       "isFallback": false
     }
   ]
