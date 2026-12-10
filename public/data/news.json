@@ -1,28 +1,28 @@
 {
   "meta": {
     "date": "2026-12-10",
-    "updatedAt": "2026-12-10T01:33:56.665Z",
+    "updatedAt": "2026-12-10T11:20:28.442Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1796864629000",
+      "id": "it之家-1796897339000",
       "region": "domestic",
-      "title": "全球首个榨菜国际标准发布，汉语拼音“Zhacai”确立为世界通用名称",
-      "url": "https://www.ithome.com/1/039/605.htm",
+      "title": "CDPR 确认 AI 工具可提升开发效率，《赛博朋克 2077》暂时不会有新 DLC",
+      "url": "https://www.ithome.com/1/040/057.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"8718\">IT之家 12 月 10 日消息，据新华社报道，12 月 9 日第九届重庆 · 涪陵榨菜产业国际博览会发布会现场传来消息：全球首个榨菜领域的国际标准正式发布，汉语拼音“Zhacai”被确立为榨菜的世界通用名称。</p><p style=\"text-align: center;\" data-vmark=\"ee48\"><…",
-      "pubDate": "2026-12-10T01:03:49.000Z",
+      "summary": "<p data-vmark=\"1860\">IT之家 12 月 10 日消息，CD Projekt RED 首席财务官 Piotr Nielubowicz 近日接受路透社采访时表示，公司计划开发生成式 AI 工具，以提升工作效率。</p><p style=\"text-align: center;\" data-vmark=\"8773\"><img src=\"htt…",
+      "pubDate": "2026-12-10T10:08:59.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1796864041000",
+      "id": "it之家-1796897028000",
       "region": "domestic",
-      "title": "OpenAI 联合马自达：多 AI 智能体仿真优化，将 CX-5 风阻降低 9.3%",
-      "url": "https://www.ithome.com/1/039/603.htm",
+      "title": "DeepSeek 被曝正寻求 2500 亿美元 IPO 估值：计划春节前递交上市申请，2027 年冲刺科创板",
+      "url": "https://www.ithome.com/1/040/041.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"c3bf\">IT之家 12 月 10 日消息，OpenAI 表示，其 AI 智能体团队在计算机仿真中重塑了一辆 2017 款马自达 CX-5，使其风阻预计降低了 9.3%。</p><p style=\"text-align: center;\" data-vmark=\"d9fa\"><img src=\"https://img.itho…",
-      "pubDate": "2026-12-10T00:54:01.000Z",
+      "summary": "<p data-vmark=\"f73c\">北京时间 12 月 10 日，据路透社报道，两位知情人士称，<strong>DeepSeek 寻求在首次公开招股 (IPO) 中获得约 2500 亿美元的估值，计划在明年 2 月初前在上海提交上市文件。</strong></p><p data-vmark=\"169a\"><strong>DeepSeek 计划在 2 月…",
+      "pubDate": "2026-12-10T10:03:48.000Z",
       "isFallback": false
     },
     {
@@ -58,23 +58,43 @@
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1796865923000",
+      "id": "google-news-ai-1796901153000",
       "region": "abroad",
-      "title": "AI tools are reshaping Las Vegas personal care, from instant replies to better treatments - KSNV",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdVllQWlDVTNqcHVuWGVfSUdRS3RTU09DQ0Z4dVBQX2NFY29NUjZ6cWdEYnVfZHdhZlJXWjZBNGxPX0V0bC03SlFPNmY0NTlkVHhUY0FMRl91aHRhZWVuZWtKSlNiMGFzRVA2b3FtWVFScmxubEcwYTZtQURfZ2s1TmFnc1BzcXlRUkVDWG9YU1l4NHViOFdOSmpuV2toV1BoVU1MdnlNRTNLWlZ6ZGhVQXZ1cFNJbG1adzJF?oc=5",
+      "title": "DeSantis bucks Republicans on AI, carving out a potential 2028 advantage - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeFB6amRLN2RGWFVBTXY3X1F2N3V0R09SZ1FhU3gydVdyOHJoN3J6bXEyemRZSWpsLWxVNWpERW5oMjdxR0htUEtLdTV5QnpfeUwtWTJKMGRtYW9paFpIYVY2YWFGUVZKdUN4Wm9lNzhVMHFfc21KcXA1WDZTNXQ3V2JHWFpWeGlfVzJwR3BpSUZKaDZ3c1ZEVTBjdExpTE1uTHRvNEFfb2Fqb19qSGFMRjZ3Tjc1WDRpaTFz?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdVllQWlDVTNqcHVuWGVfSUdRS3RTU09DQ0Z4dVBQX2NFY29NUjZ6cWdEYnVfZHdhZlJXWjZBNGxPX0V0bC03SlFPNmY0NTlkVHhUY0FMRl91aHRhZWVuZW…",
-      "pubDate": "2026-12-10T01:25:23.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeFB6amRLN2RGWFVBTXY3X1F2N3V0R09SZ1FhU3gydVdyOHJoN3J6bXEyemRZSWpsLWxVNWpERW5oMjdxR0htUEtLdTV5QnpfeUwtWTJKMGRtYW9paFpIYV…",
+      "pubDate": "2026-12-10T11:12:33.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1796865601000",
+      "id": "google-news-ai-1796901002000",
       "region": "abroad",
-      "title": "AI chatbots may just give political advice we want to hear, study finds - Phys.org",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Nbk1lQjJ2bjFCWWxOczhHbmlFbkw1SzNoYnBlZzc1dTVneWNtSk9zUFBvOUZMWm1fdVZUaXZoajFCU0FmNlI4OU5wTHppSE1ibDk3dm82UW1HRF9mZUtVeUtwOHpUYUx6TXNhaUpwWHE?oc=5",
+      "title": "The AI Boom Depends On Nvidia For More Than Just Chips. Apollo's CEO Warns Of Risks If The Company Steps Back. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU2tSWkszQUVOaFE3OXg1M0FVVUFWdTZlVnlMSGpPY2NIa1VhMzgzYVZYYkwtd2NFUnZwWlFwSjRGMERwNDZWa0xwaWFnblFSWnVpSS03dVhJQkktRTMxMlEyZVIzV3gzNnZKd2RWd2FOVnZENDdlTi1WNFR2aGczRV9fMDRGd3A5NzByUlBoNUZzaHN6bmc?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1Nbk1lQjJ2bjFCWWxOczhHbmlFbkw1SzNoYnBlZzc1dTVneWNtSk9zUFBvOUZMWm1fdVZUaXZoajFCU0FmNlI4OU5wTHppSE1ibDk3dm82UW1HRF9mZUtVeU…",
-      "pubDate": "2026-12-10T01:20:01.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNU2tSWkszQUVOaFE3OXg1M0FVVUFWdTZlVnlMSGpPY2NIa1VhMzgzYVZYYkwtd2NFUnZwWlFwSjRGMERwNDZWa0xwaWFnblFSWnVpSS03dVhJQkktRTMxMl…",
+      "pubDate": "2026-12-10T11:10:02.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "wired-ai-1796889600000",
+      "region": "abroad",
+      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "source": "Wired AI",
+      "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
+      "pubDate": "2026-12-10T08:00:00.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "techcrunch-ai-1796868000000",
+      "region": "abroad",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "source": "TechCrunch AI",
+      "summary": "",
+      "pubDate": "2026-12-10T02:00:00.000Z",
       "isFallback": false
     },
     {
@@ -85,26 +105,6 @@
       "source": "TechCrunch AI",
       "summary": "",
       "pubDate": "2026-12-10T00:38:14.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "wired-ai-1796856359000",
-      "region": "abroad",
-      "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-      "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-      "source": "Wired AI",
-      "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
-      "pubDate": "2026-12-09T22:45:59.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "techcrunch-ai-1796855199000",
-      "region": "abroad",
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "source": "TechCrunch AI",
-      "summary": "",
-      "pubDate": "2026-12-09T22:26:39.000Z",
       "isFallback": false
     }
   ]
