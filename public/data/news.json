@@ -1,110 +1,110 @@
 {
   "meta": {
-    "date": "2026-12-10",
-    "updatedAt": "2026-12-10T11:20:28.442Z",
+    "date": "2026-12-11",
+    "updatedAt": "2026-12-11T04:29:22.235Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1796897339000",
+      "id": "少数派-1796957151000",
       "region": "domestic",
-      "title": "CDPR 确认 AI 工具可提升开发效率，《赛博朋克 2077》暂时不会有新 DLC",
-      "url": "https://www.ithome.com/1/040/057.htm",
-      "source": "IT之家",
-      "summary": "<p data-vmark=\"1860\">IT之家 12 月 10 日消息，CD Projekt RED 首席财务官 Piotr Nielubowicz 近日接受路透社采访时表示，公司计划开发生成式 AI 工具，以提升工作效率。</p><p style=\"text-align: center;\" data-vmark=\"8773\"><img src=\"htt…",
-      "pubDate": "2026-12-10T10:08:59.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "it之家-1796897028000",
-      "region": "domestic",
-      "title": "DeepSeek 被曝正寻求 2500 亿美元 IPO 估值：计划春节前递交上市申请，2027 年冲刺科创板",
-      "url": "https://www.ithome.com/1/040/041.htm",
-      "source": "IT之家",
-      "summary": "<p data-vmark=\"f73c\">北京时间 12 月 10 日，据路透社报道，两位知情人士称，<strong>DeepSeek 寻求在首次公开招股 (IPO) 中获得约 2500 亿美元的估值，计划在明年 2 月初前在上海提交上市文件。</strong></p><p data-vmark=\"169a\"><strong>DeepSeek 计划在 2 月…",
-      "pubDate": "2026-12-10T10:03:48.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "少数派-1796861746000",
-      "region": "domestic",
-      "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
-      "url": "https://sspai.com/post/120288",
+      "title": "AI 时代，孩子还需要培养阅读能力吗？",
+      "url": "https://sspai.com/post/118462",
       "source": "少数派",
-      "summary": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。<a href=\"https://sspai.com/post/120288\" target=\"_blank\">查看全文</a>",
-      "pubDate": "2026-12-10T00:15:46.000Z",
+      "summary": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。<a href=\"https://sspai.com/post/118462\" target=\"_blank\">查看全文</a>",
+      "pubDate": "2026-12-11T02:45:51.000Z",
       "isFallback": false
     },
     {
-      "id": "量子位-1796831370000",
+      "id": "it之家-1796957071000",
       "region": "domestic",
-      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
-      "url": "https://www.qbitai.com/2026/12/516225.html",
-      "source": "量子位",
-      "summary": "",
-      "pubDate": "2026-12-09T15:49:30.000Z",
+      "title": "香港特区明年将推 AI 技能提升计划：为期 18 个月，提供免费网课",
+      "url": "https://www.ithome.com/1/040/329.htm",
+      "source": "IT之家",
+      "summary": "<p data-vmark=\"9364\">IT之家 12 月 11 日消息，据大湾区之声报道，香港特区政府今日（12 月 11 日）在宪报刊登《2026 年雇员再培训（修订）条例》（《修订条例》），《修订条例》将于 2027 年 4 月 1 日生效，雇员再培训局（再培训局）会从当天起更名为技能提升局，同期将推出<strong>为期 18 个月</strong…",
+      "pubDate": "2026-12-11T02:44:31.000Z",
       "isFallback": false
     },
     {
-      "id": "量子位-1796829735000",
+      "id": "it之家-1796956664000",
       "region": "domestic",
-      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
-      "url": "https://www.qbitai.com/2026/12/516214.html",
+      "title": "Anthropic CEO 阿莫迪怒批扎克伯格、黄仁勋：他们不理解 AI 系统的本质",
+      "url": "https://www.ithome.com/1/040/326.htm",
+      "source": "IT之家",
+      "summary": "<p data-vmark=\"92d2\">IT之家 12 月 11 日消息，据路透社报道，Anthropic 上调了对 AI 研究自动化所带来灾难性风险的评估。CEO 达里奥 · 阿莫迪（或译“阿莫代伊”）同时批评称，马克 · 扎克伯格、黄仁勋等科技行业领袖<strong>并未理解 AI 技术难以预测的特性</strong>。</p><p data-vmar…",
+      "pubDate": "2026-12-11T02:37:44.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "量子位-1796899150000",
+      "region": "domestic",
+      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+      "url": "https://www.qbitai.com/2026/12/516410.html",
       "source": "量子位",
       "summary": "",
-      "pubDate": "2026-12-09T15:22:15.000Z",
+      "pubDate": "2026-12-10T10:39:10.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "量子位-1796893763000",
+      "region": "domestic",
+      "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
+      "url": "https://www.qbitai.com/2026/12/516403.html",
+      "source": "量子位",
+      "summary": "",
+      "pubDate": "2026-12-10T09:09:23.000Z",
       "isFallback": false
     }
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1796901153000",
+      "id": "google-news-ai-1796963200000",
       "region": "abroad",
-      "title": "DeSantis bucks Republicans on AI, carving out a potential 2028 advantage - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeFB6amRLN2RGWFVBTXY3X1F2N3V0R09SZ1FhU3gydVdyOHJoN3J6bXEyemRZSWpsLWxVNWpERW5oMjdxR0htUEtLdTV5QnpfeUwtWTJKMGRtYW9paFpIYVY2YWFGUVZKdUN4Wm9lNzhVMHFfc21KcXA1WDZTNXQ3V2JHWFpWeGlfVzJwR3BpSUZKaDZ3c1ZEVTBjdExpTE1uTHRvNEFfb2Fqb19qSGFMRjZ3Tjc1WDRpaTFz?oc=5",
+      "title": "Proposed gas plant for Piketon AI campus draws support, questions at hearing - WLWT",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUW9pYWVWcDlpTFNuVzVtaUNWaTFLYzdXNTJscDJTMG5KbHBVMHRyRlVlX21IOFNOcHZONkhyOXUxTGNCbDJwd3RucmhRQWxUV2lpN0h5T3NQWVU5MmJ1enlyYXh4Y3BISjhwWk04R2QwNGVLTE8yd3lqVDRHd1NEd0tidDBpUQ?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeFB6amRLN2RGWFVBTXY3X1F2N3V0R09SZ1FhU3gydVdyOHJoN3J6bXEyemRZSWpsLWxVNWpERW5oMjdxR0htUEtLdTV5QnpfeUwtWTJKMGRtYW9paFpIYV…",
-      "pubDate": "2026-12-10T11:12:33.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOUW9pYWVWcDlpTFNuVzVtaUNWaTFLYzdXNTJscDJTMG5KbHBVMHRyRlVlX21IOFNOcHZONkhyOXUxTGNCbDJwd3RucmhRQWxUV2lpN0h5T3NQWVU5MmJ1en…",
+      "pubDate": "2026-12-11T04:26:40.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1796901002000",
+      "id": "google-news-ai-1796962759000",
       "region": "abroad",
-      "title": "The AI Boom Depends On Nvidia For More Than Just Chips. Apollo's CEO Warns Of Risks If The Company Steps Back. - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU2tSWkszQUVOaFE3OXg1M0FVVUFWdTZlVnlMSGpPY2NIa1VhMzgzYVZYYkwtd2NFUnZwWlFwSjRGMERwNDZWa0xwaWFnblFSWnVpSS03dVhJQkktRTMxMlEyZVIzV3gzNnZKd2RWd2FOVnZENDdlTi1WNFR2aGczRV9fMDRGd3A5NzByUlBoNUZzaHN6bmc?oc=5",
+      "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLS1jMkx6NUdWNlFSRS1tWHREcDdMQ3Y2VDVSVlFKYmNXbFl4N1hBTnk2RTRUZi04WERBZDhTTzAyZE1BRnZXQ2dnendPT0Q3cGhVdFFoRzNGTUxVUWViMko2bk9GdzRBYkI0cm11bHMyTGE5U0djYm9MaEFZZzlWZ1psWFlLaExyVlNlMGZvQnBZdzFBTjJ6Wkdnb3I0VGE0VGhLX3VVTjI3RVBNZVlGU0VodDnSAboBQVVfeXFMUEhHWGttNF9LYmpkWWsyejE5XzJHY3ZXeVJpYlQtWWliVnBtZERPeW1MOG4xVUxZQVU5b1dLLXQwOXl4dFVHc20tMzVRN1FFZU1VaDVBYkVfQTNYUXA3OUVMYkJ5S2RGeEpqckNVWndpc2dqYW4wcnUzOUZzTG04bnc2cmV5RVhvUWlDY2t5YXFPQldhS19VNGdkcUQwVDFIa2NyZV9ldE91ZHdZbDFLVkVneW1JYkY3TmFR?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNU2tSWkszQUVOaFE3OXg1M0FVVUFWdTZlVnlMSGpPY2NIa1VhMzgzYVZYYkwtd2NFUnZwWlFwSjRGMERwNDZWa0xwaWFnblFSWnVpSS03dVhJQkktRTMxMl…",
-      "pubDate": "2026-12-10T11:10:02.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOLS1jMkx6NUdWNlFSRS1tWHREcDdMQ3Y2VDVSVlFKYmNXbFl4N1hBTnk2RTRUZi04WERBZDhTTzAyZE1BRnZXQ2dnendPT0Q3cGhVdFFoRzNGTUxVUWViMk…",
+      "pubDate": "2026-12-11T04:19:19.000Z",
       "isFallback": false
     },
     {
-      "id": "wired-ai-1796889600000",
+      "id": "techcrunch-ai-1796950542000",
       "region": "abroad",
-      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "source": "TechCrunch AI",
+      "summary": "",
+      "pubDate": "2026-12-11T00:55:42.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "wired-ai-1796947213000",
+      "region": "abroad",
+      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
       "source": "Wired AI",
-      "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
-      "pubDate": "2026-12-10T08:00:00.000Z",
+      "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+      "pubDate": "2026-12-11T00:00:13.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1796868000000",
+      "id": "wired-ai-1796944880000",
       "region": "abroad",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "source": "TechCrunch AI",
-      "summary": "",
-      "pubDate": "2026-12-10T02:00:00.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "techcrunch-ai-1796863094000",
-      "region": "abroad",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "source": "TechCrunch AI",
-      "summary": "",
-      "pubDate": "2026-12-10T00:38:14.000Z",
+      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+      "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+      "source": "Wired AI",
+      "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
+      "pubDate": "2026-12-10T23:21:20.000Z",
       "isFallback": false
     }
   ]
