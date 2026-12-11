@@ -1,10 +1,30 @@
 {
   "meta": {
     "date": "2026-12-11",
-    "updatedAt": "2026-12-11T04:29:22.235Z",
-    "mode": "live"
+    "updatedAt": "2026-12-11T12:08:23.501Z",
+    "mode": "partial"
   },
   "domestic": [
+    {
+      "id": "it之家-1796986840000",
+      "region": "domestic",
+      "title": "仅 887.5g：七彩虹发布 Epoch Air 14 SE 轻薄本，搭载酷睿 5 处理器 315",
+      "url": "https://www.ithome.com/1/040/691.htm",
+      "source": "IT之家",
+      "summary": "<p data-vmark=\"bab0\">IT之家 12 月 11 日消息，七彩虹 (Colorful) 今日面向海外市场发布了 Epoch Air 14 SE 轻薄笔记本电脑。其搭载英特尔酷睿 5 处理器 315，<strong>质量仅 887.5g</strong>，<strong>厚度仅 14.85mm</strong>。</p><p data-vma…",
+      "pubDate": "2026-12-11T11:00:40.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "it之家-1796986348000",
+      "region": "domestic",
+      "title": "Anthropic CEO 达里奥谈减压秘诀：把重大决定讲给自己的马听",
+      "url": "https://www.ithome.com/1/040/688.htm",
+      "source": "IT之家",
+      "summary": "<p data-vmark=\"8067\">IT之家 12 月 11 日消息，Anthropic CEO 达里奥 · 阿莫代伊当选《时代》杂志 2026 年年度人物。</p><p data-vmark=\"1f54\">在《时代》为其撰写的长篇人物特写中，达里奥透露了他自身一个不同寻常的习惯：每当前往意大利的度假屋时，他会把一些重大决定讲给自己的马“卡利普索”（C…",
+      "pubDate": "2026-12-11T10:52:28.000Z",
+      "isFallback": false
+    },
     {
       "id": "少数派-1796957151000",
       "region": "domestic",
@@ -16,65 +36,55 @@
       "isFallback": false
     },
     {
-      "id": "it之家-1796957071000",
+      "id": "少数派-1796861746000",
       "region": "domestic",
-      "title": "香港特区明年将推 AI 技能提升计划：为期 18 个月，提供免费网课",
-      "url": "https://www.ithome.com/1/040/329.htm",
-      "source": "IT之家",
-      "summary": "<p data-vmark=\"9364\">IT之家 12 月 11 日消息，据大湾区之声报道，香港特区政府今日（12 月 11 日）在宪报刊登《2026 年雇员再培训（修订）条例》（《修订条例》），《修订条例》将于 2027 年 4 月 1 日生效，雇员再培训局（再培训局）会从当天起更名为技能提升局，同期将推出<strong>为期 18 个月</strong…",
-      "pubDate": "2026-12-11T02:44:31.000Z",
+      "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+      "url": "https://sspai.com/post/120288",
+      "source": "少数派",
+      "summary": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。<a href=\"https://sspai.com/post/120288\" target=\"_blank\">查看全文</a>",
+      "pubDate": "2026-12-10T00:15:46.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1796956664000",
+      "id": "mock-domestic-01",
       "region": "domestic",
-      "title": "Anthropic CEO 阿莫迪怒批扎克伯格、黄仁勋：他们不理解 AI 系统的本质",
-      "url": "https://www.ithome.com/1/040/326.htm",
-      "source": "IT之家",
-      "summary": "<p data-vmark=\"92d2\">IT之家 12 月 11 日消息，据路透社报道，Anthropic 上调了对 AI 研究自动化所带来灾难性风险的评估。CEO 达里奥 · 阿莫迪（或译“阿莫代伊”）同时批评称，马克 · 扎克伯格、黄仁勋等科技行业领袖<strong>并未理解 AI 技术难以预测的特性</strong>。</p><p data-vmar…",
-      "pubDate": "2026-12-11T02:37:44.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "量子位-1796899150000",
-      "region": "domestic",
-      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
-      "url": "https://www.qbitai.com/2026/12/516410.html",
-      "source": "量子位",
-      "summary": "",
-      "pubDate": "2026-12-10T10:39:10.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "量子位-1796893763000",
-      "region": "domestic",
-      "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
-      "url": "https://www.qbitai.com/2026/12/516403.html",
-      "source": "量子位",
-      "summary": "",
-      "pubDate": "2026-12-10T09:09:23.000Z",
-      "isFallback": false
+      "title": "国内多家人工智能实验室发布新一代开源大模型，推理成本下降超六成",
+      "url": "https://www.jiqizhixin.com/",
+      "source": "机器之心",
+      "summary": "多家国内 AI 实验室联合发布新一代开源大模型系列，在多项基准测试中表现接近闭源旗舰模型，同时通过混合专家架构与推理优化，将单次推理成本降低超过 60%，引发开源社区广泛关注。",
+      "pubDate": "2026-08-10T06:00:00Z",
+      "isFallback": true
     }
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1796963200000",
+      "id": "google-news-ai-1796990681000",
       "region": "abroad",
-      "title": "Proposed gas plant for Piketon AI campus draws support, questions at hearing - WLWT",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUW9pYWVWcDlpTFNuVzVtaUNWaTFLYzdXNTJscDJTMG5KbHBVMHRyRlVlX21IOFNOcHZONkhyOXUxTGNCbDJwd3RucmhRQWxUV2lpN0h5T3NQWVU5MmJ1enlyYXh4Y3BISjhwWk04R2QwNGVLTE8yd3lqVDRHd1NEd0tidDBpUQ?oc=5",
+      "title": "Your AI Pilot Didn’t Fail. It Never Had an Owner. - www.demandgenreport.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0RqNjhiTGc0Yi1LUThrYVE3ZkRzNEw4UVpBVng3N2M0V2Y3VTRxTkVCQV9Ea1JGLXZ3Q3lBOWgyYS1ibkllY0NaQUVKVEVfaDVVYzVpcWJtRVFFTnMzNEM4bkk2eWVMMVdvbzlmUGhRZkZwZXA4a3pVZlU0dzZncjNlZ29KdlBhejNUTF9NRFpEWE9QTUN5ZnRTYU85d3FGZWFz?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOUW9pYWVWcDlpTFNuVzVtaUNWaTFLYzdXNTJscDJTMG5KbHBVMHRyRlVlX21IOFNOcHZONkhyOXUxTGNCbDJwd3RucmhRQWxUV2lpN0h5T3NQWVU5MmJ1en…",
-      "pubDate": "2026-12-11T04:26:40.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0RqNjhiTGc0Yi1LUThrYVE3ZkRzNEw4UVpBVng3N2M0V2Y3VTRxTkVCQV9Ea1JGLXZ3Q3lBOWgyYS1ibkllY0NaQUVKVEVfaDVVYzVpcWJtRVFFTnMzNE…",
+      "pubDate": "2026-12-11T12:04:41.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1796962759000",
+      "id": "google-news-ai-1796990410000",
       "region": "abroad",
-      "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLS1jMkx6NUdWNlFSRS1tWHREcDdMQ3Y2VDVSVlFKYmNXbFl4N1hBTnk2RTRUZi04WERBZDhTTzAyZE1BRnZXQ2dnendPT0Q3cGhVdFFoRzNGTUxVUWViMko2bk9GdzRBYkI0cm11bHMyTGE5U0djYm9MaEFZZzlWZ1psWFlLaExyVlNlMGZvQnBZdzFBTjJ6Wkdnb3I0VGE0VGhLX3VVTjI3RVBNZVlGU0VodDnSAboBQVVfeXFMUEhHWGttNF9LYmpkWWsyejE5XzJHY3ZXeVJpYlQtWWliVnBtZERPeW1MOG4xVUxZQVU5b1dLLXQwOXl4dFVHc20tMzVRN1FFZU1VaDVBYkVfQTNYUXA3OUVMYkJ5S2RGeEpqckNVWndpc2dqYW4wcnUzOUZzTG04bnc2cmV5RVhvUWlDY2t5YXFPQldhS19VNGdkcUQwVDFIa2NyZV9ldE91ZHdZbDFLVkVneW1JYkY3TmFR?oc=5",
+      "title": "On AI job threats, Beijing shows awareness, caution: economists - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVXhwbHFkY2dGd1M4Ukd4UVZRc0VJd1pfOTZNYk9LdnMwTThiREwydHRtanNNTEFfd09TZkZvRGJ3MnI5U0tBamxUTkVReG1LOE9RTHZqZ2NpUlhjNDNpTVg1eWR5T2FpZjlrYU1QbHRnS0ZuU2VGd2RwSFpMcnNndjJDcDhsTWlUblY3dnJmX0V4YWVsTFo3VElvQmEwQjgwVnpwV3AwMWNmX2ZXNVItclZXcjlWM01vU1gwaXB2Yw?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOLS1jMkx6NUdWNlFSRS1tWHREcDdMQ3Y2VDVSVlFKYmNXbFl4N1hBTnk2RTRUZi04WERBZDhTTzAyZE1BRnZXQ2dnendPT0Q3cGhVdFFoRzNGTUxVUWViMk…",
-      "pubDate": "2026-12-11T04:19:19.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQVXhwbHFkY2dGd1M4Ukd4UVZRc0VJd1pfOTZNYk9LdnMwTThiREwydHRtanNNTEFfd09TZkZvRGJ3MnI5U0tBamxUTkVReG1LOE9RTHZqZ2NpUlhjNDNpTV…",
+      "pubDate": "2026-12-11T12:00:10.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "techcrunch-ai-1796974880000",
+      "region": "abroad",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "TechCrunch AI",
+      "summary": "",
+      "pubDate": "2026-12-11T07:41:20.000Z",
       "isFallback": false
     },
     {
@@ -95,16 +105,6 @@
       "source": "Wired AI",
       "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
       "pubDate": "2026-12-11T00:00:13.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "wired-ai-1796944880000",
-      "region": "abroad",
-      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-      "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
-      "source": "Wired AI",
-      "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
-      "pubDate": "2026-12-10T23:21:20.000Z",
       "isFallback": false
     }
   ]
