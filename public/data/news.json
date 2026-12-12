@@ -1,28 +1,48 @@
 {
   "meta": {
-    "date": "2026-12-11",
-    "updatedAt": "2026-12-11T12:08:23.501Z",
-    "mode": "partial"
+    "date": "2026-12-12",
+    "updatedAt": "2026-12-12T04:19:02.286Z",
+    "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1796986840000",
+      "id": "it之家-1797043607000",
       "region": "domestic",
-      "title": "仅 887.5g：七彩虹发布 Epoch Air 14 SE 轻薄本，搭载酷睿 5 处理器 315",
-      "url": "https://www.ithome.com/1/040/691.htm",
+      "title": "被唱衰三年 X 逆势成 AI 圈“主场”，马斯克回应流量大涨称“酷”",
+      "url": "https://www.ithome.com/1/040/840.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"bab0\">IT之家 12 月 11 日消息，七彩虹 (Colorful) 今日面向海外市场发布了 Epoch Air 14 SE 轻薄笔记本电脑。其搭载英特尔酷睿 5 处理器 315，<strong>质量仅 887.5g</strong>，<strong>厚度仅 14.85mm</strong>。</p><p data-vma…",
-      "pubDate": "2026-12-11T11:00:40.000Z",
+      "summary": "<p data-vmark=\"1d4e\">IT之家 12 月 12 日消息，科技媒体 Business Insider 昨日（12 月 11 日）发布博文，<strong>报道称全球首富埃隆 · 马斯克（Elon Musk）旗下社交平台 X 在被唱衰 3 年后，逆势成为 AI 圈的“主场”阵地。</strong></p><p data-vmark=\"dbad…",
+      "pubDate": "2026-12-12T02:46:47.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1796986348000",
+      "id": "it之家-1797043572000",
       "region": "domestic",
-      "title": "Anthropic CEO 达里奥谈减压秘诀：把重大决定讲给自己的马听",
-      "url": "https://www.ithome.com/1/040/688.htm",
+      "title": "AI 时代入门级工作岗位面临短缺，美国经济每年或损失 111 亿美元",
+      "url": "https://www.ithome.com/1/040/839.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"8067\">IT之家 12 月 11 日消息，Anthropic CEO 达里奥 · 阿莫代伊当选《时代》杂志 2026 年年度人物。</p><p data-vmark=\"1f54\">在《时代》为其撰写的长篇人物特写中，达里奥透露了他自身一个不同寻常的习惯：每当前往意大利的度假屋时，他会把一些重大决定讲给自己的马“卡利普索”（C…",
-      "pubDate": "2026-12-11T10:52:28.000Z",
+      "summary": "<p data-vmark=\"adec\">IT之家 12 月 12 日消息，当地时间 11 日，据《财富》杂志网站报道，在当下的 AI 经济中，Z 世代正成为吃亏的一方。不过，入门级岗位市场持续萎缩，受到影响的恐怕不只是那些难以开启职业生涯的年轻人，整个经济体系也可能因此付出代价。</p><p data-vmark=\"8693\">美国人口普查局经济研究中心的…",
+      "pubDate": "2026-12-12T02:46:12.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "量子位-1796998367000",
+      "region": "domestic",
+      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+      "url": "https://www.qbitai.com/2026/12/516661.html",
+      "source": "量子位",
+      "summary": "",
+      "pubDate": "2026-12-11T14:12:47.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "量子位-1796997228000",
+      "region": "domestic",
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "url": "https://www.qbitai.com/2026/12/516571.html",
+      "source": "量子位",
+      "summary": "",
+      "pubDate": "2026-12-11T13:53:48.000Z",
       "isFallback": false
     },
     {
@@ -34,77 +54,57 @@
       "summary": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。<a href=\"https://sspai.com/post/118462\" target=\"_blank\">查看全文</a>",
       "pubDate": "2026-12-11T02:45:51.000Z",
       "isFallback": false
-    },
-    {
-      "id": "少数派-1796861746000",
-      "region": "domestic",
-      "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
-      "url": "https://sspai.com/post/120288",
-      "source": "少数派",
-      "summary": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。<a href=\"https://sspai.com/post/120288\" target=\"_blank\">查看全文</a>",
-      "pubDate": "2026-12-10T00:15:46.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "mock-domestic-01",
-      "region": "domestic",
-      "title": "国内多家人工智能实验室发布新一代开源大模型，推理成本下降超六成",
-      "url": "https://www.jiqizhixin.com/",
-      "source": "机器之心",
-      "summary": "多家国内 AI 实验室联合发布新一代开源大模型系列，在多项基准测试中表现接近闭源旗舰模型，同时通过混合专家架构与推理优化，将单次推理成本降低超过 60%，引发开源社区广泛关注。",
-      "pubDate": "2026-08-10T06:00:00Z",
-      "isFallback": true
     }
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1796990681000",
+      "id": "google-news-ai-1797047880000",
       "region": "abroad",
-      "title": "Your AI Pilot Didn’t Fail. It Never Had an Owner. - www.demandgenreport.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0RqNjhiTGc0Yi1LUThrYVE3ZkRzNEw4UVpBVng3N2M0V2Y3VTRxTkVCQV9Ea1JGLXZ3Q3lBOWgyYS1ibkllY0NaQUVKVEVfaDVVYzVpcWJtRVFFTnMzNEM4bkk2eWVMMVdvbzlmUGhRZkZwZXA4a3pVZlU0dzZncjNlZ29KdlBhejNUTF9NRFpEWE9QTUN5ZnRTYU85d3FGZWFz?oc=5",
+      "title": "Beyond Fest Declares “We’d Rather Fold” Than Spotlight AI-Generated Films: “Creative Theft” - Deadline",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSWVzcWExVnR2Yjc5TXdocjh2UnJaOXhnWDJVX3hKM3JzYjVDbHE0WHRaeG5rNncxNUZORldzNndsZ0NGUUFVaDMwb3V3ZnMzTEoweDduRHRZWGxhbWVuRGVYYUNkbE1IS0hJb3pwbWR4YnVobkNwcDdPMlhxeUVSeWVnTW85dXdyMDY0QjVBRGJoQW5HQzlVaG9xd0NHMWM?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0RqNjhiTGc0Yi1LUThrYVE3ZkRzNEw4UVpBVng3N2M0V2Y3VTRxTkVCQV9Ea1JGLXZ3Q3lBOWgyYS1ibkllY0NaQUVKVEVfaDVVYzVpcWJtRVFFTnMzNE…",
-      "pubDate": "2026-12-11T12:04:41.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNSWVzcWExVnR2Yjc5TXdocjh2UnJaOXhnWDJVX3hKM3JzYjVDbHE0WHRaeG5rNncxNUZORldzNndsZ0NGUUFVaDMwb3V3ZnMzTEoweDduRHRZWGxhbWVuRG…",
+      "pubDate": "2026-12-12T03:58:00.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1796990410000",
+      "id": "google-news-ai-1797047613000",
       "region": "abroad",
-      "title": "On AI job threats, Beijing shows awareness, caution: economists - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVXhwbHFkY2dGd1M4Ukd4UVZRc0VJd1pfOTZNYk9LdnMwTThiREwydHRtanNNTEFfd09TZkZvRGJ3MnI5U0tBamxUTkVReG1LOE9RTHZqZ2NpUlhjNDNpTVg1eWR5T2FpZjlrYU1QbHRnS0ZuU2VGd2RwSFpMcnNndjJDcDhsTWlUblY3dnJmX0V4YWVsTFo3VElvQmEwQjgwVnpwV3AwMWNmX2ZXNVItclZXcjlWM01vU1gwaXB2Yw?oc=5",
+      "title": "AI images are taking over holiday shopping. Here's how to sp... - New Hampshire Union Leader",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORW1KV1dlcDlkYXBvejl5bFFpNE9pVzZQakJadk5OMG84Q2w3SmtwYm4ya2pWWURvZWg0VzVJMWQ5c3M1cUpsQjZJenc0aFZNY3R6eG1HSXp2ZDZyNnk1WnB6cWlaX2tncXNFSElCVWxtYXNKbGVlQUQ0Y2w2Rmp5dHIybVVMLV9HVXVfV3Y5Z2w1aEd3QzhIUjdwd2RRbjItZ2pwZkxZb3pRNnY1dnhVMWE2NmxmWDk0NndN?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQVXhwbHFkY2dGd1M4Ukd4UVZRc0VJd1pfOTZNYk9LdnMwTThiREwydHRtanNNTEFfd09TZkZvRGJ3MnI5U0tBamxUTkVReG1LOE9RTHZqZ2NpUlhjNDNpTV…",
-      "pubDate": "2026-12-11T12:00:10.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxORW1KV1dlcDlkYXBvejl5bFFpNE9pVzZQakJadk5OMG84Q2w3SmtwYm4ya2pWWURvZWg0VzVJMWQ5c3M1cUpsQjZJenc0aFZNY3R6eG1HSXp2ZDZyNnk1Wn…",
+      "pubDate": "2026-12-12T03:53:33.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1796974880000",
+      "id": "techcrunch-ai-1797034281000",
       "region": "abroad",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-11T07:41:20.000Z",
+      "pubDate": "2026-12-12T00:11:21.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1796950542000",
+      "id": "techcrunch-ai-1797022625000",
       "region": "abroad",
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-11T00:55:42.000Z",
+      "pubDate": "2026-12-11T20:57:05.000Z",
       "isFallback": false
     },
     {
-      "id": "wired-ai-1796947213000",
+      "id": "mit-tech-review-ai-1797013387000",
       "region": "abroad",
-      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-      "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-      "source": "Wired AI",
-      "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
-      "pubDate": "2026-12-11T00:00:13.000Z",
+      "title": "Why dim software factories are the way forward",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "source": "MIT Tech Review AI",
+      "summary": "",
+      "pubDate": "2026-12-11T18:23:07.000Z",
       "isFallback": false
     }
   ]
