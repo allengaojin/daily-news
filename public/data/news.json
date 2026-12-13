@@ -1,28 +1,28 @@
 {
   "meta": {
     "date": "2026-12-13",
-    "updatedAt": "2026-12-13T03:01:19.485Z",
+    "updatedAt": "2026-12-13T10:03:36.141Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1797127432000",
+      "id": "it之家-1797151898000",
       "region": "domestic",
-      "title": "《黑神话：悟空》制作人冯骥直呼 GPT-6.3 Astra“惨绝人寰”：真正的大冲击，还远远没有开始",
-      "url": "https://www.ithome.com/1/041/099.htm",
+      "title": "仙工智能叶杨笙：具身智能不等“ChatGPT 时刻”，先把机器人放进真实场景",
+      "url": "https://www.ithome.com/1/041/190.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"57c2\">IT之家 12 月 13 日消息，昨日，<a target=\"_blank\" href=\"https://www.ithome.com/1/040/785.htm\">OpenAI 发布全新旗舰 AI 模型 GPT-6.3 Astra</a>，官方称其更聪明、更快速，也更善于协作，在编程、视觉设计和专业工作领域全面拓展…",
-      "pubDate": "2026-12-13T02:03:52.000Z",
+      "summary": "<p data-vmark=\"ab1e\">IT之家 12 月 13 日消息，在 GEIA 中国具身智能与人形机器人创新周上，仙工智能联合创始人叶杨笙在具身智能模型与数据论坛，发表主题演讲《加速场景部署，不再等待具身智能的 ChatGPT 时刻》。</p><p style=\"text-align: center;\" data-vmark=\"9db7\"><img…",
+      "pubDate": "2026-12-13T08:51:38.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1797124537000",
+      "id": "it之家-1797150853000",
       "region": "domestic",
-      "title": "报告称 AI 导致入门级岗位流失，美国经济每年或损失 110 亿美元",
-      "url": "https://www.ithome.com/1/041/091.htm",
+      "title": "MiniMax 宣布 M Plan 订阅上线 DeepSeek Flash 模型，比 M4 单独运行节省约 72-77%",
+      "url": "https://www.ithome.com/1/041/188.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"136e\">IT之家 12 月 13 日消息，据 CNBC 报道，当地时间周四发布的一份新报告指出，由于人工智能（AI）导致应届大学毕业生的白领就业机会减少，这可能给美国经济带来数十亿美元的损失，并导致劳动力市场其他领域的萎缩。</p><p style=\"text-align: center;\" data-vmark=\"155d…",
-      "pubDate": "2026-12-13T01:15:37.000Z",
+      "summary": "<p data-vmark=\"eb61\">IT之家 12 月 13 日消息，MiniMax 今日表示，近期部分用户反馈了 M Plan 中的 MiniMax M4 消耗速度问题。官方认为，目前解决这个问题的实质是提供不同价格档位的模型选择。但是太多的选择又会造成效果的割裂。</p><blockquote><p data-vmark=\"6c9b\"><stron…",
+      "pubDate": "2026-12-13T08:34:13.000Z",
       "isFallback": false
     },
     {
@@ -58,23 +58,23 @@
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1797129960000",
+      "id": "google-news-ai-1797156071000",
       "region": "abroad",
-      "title": "AI Spots Ancient Quasars Hidden in Deep-Sky Surveys - Universe Today",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdVEtbWVqeGdLdTBYYVQwTERUdGNid0NwVDRsOGxwU1pPWUktdHJNU25kQ083UDZBRTBKUU94alIwdWhXekFLbVlDZFRZTlZPUi1nZVZGR3NwY2RlTHdSNHZFaE9yQjE0YVV4aUUySUNBYWpzN0lkYmdhQ1A5S3ZIcUczMzJEcUhpdGl3SF9sS2U5UENp?oc=5",
+      "title": "At G20, consider AI’s positive effects for young entrepreneurs | Opinion - Sun Sentinel",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVVJ1Ml8tM2F3N2FiMFdFX25iSGlOSjhvbVQyM3pWdUoxRW9Gb1dqakpfTTNSSGdDVkpHLXI5RGREVnJGdU9XSGtWc0NiUE1JdVBTRGRIWjZ5QjFDbFMwamJKMGJqd1E2X2xSLXEyTm9wM3FiU0l1dy16MXMxSy1SSll0OE5Kc295dWVrT3lhOWlFY0VrVV9oem1jOVpPOENBOWpKVDBkWXNMRlRkblE?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOdVEtbWVqeGdLdTBYYVQwTERUdGNid0NwVDRsOGxwU1pPWUktdHJNU25kQ083UDZBRTBKUU94alIwdWhXekFLbVlDZFRZTlZPUi1nZVZGR3NwY2RlTHdSNH…",
-      "pubDate": "2026-12-13T02:46:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOVVJ1Ml8tM2F3N2FiMFdFX25iSGlOSjhvbVQyM3pWdUoxRW9Gb1dqakpfTTNSSGdDVkpHLXI5RGREVnJGdU9XSGtWc0NiUE1JdVBTRGRIWjZ5QjFDbFMwam…",
+      "pubDate": "2026-12-13T10:01:11.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1797129420000",
+      "id": "google-news-ai-1797155097000",
       "region": "abroad",
-      "title": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRnU5YWtsc2FmS2gtakhHVmtaOW1lMnZjOGl4REFUVGRpT1hVWTVkaFpCNEdBYVRzV3NJbzN6Z1NSbVVxakZsaXprWnBPb2syUXY2d0w1dmozZU1PbWI1MFF5Wk0zeDdELVh3SGV4VDFMYkZsdnVpWklKOGpoUWxrMGVzOEVoM0RGcHRoNDNweHc0VFhhZXJvQzJORThIN0Q3SVdWTlFNblZBNklCSjNVZTYtYW9TM1hrb2daSl9OWFBBOU9ieE5R?oc=5",
+      "title": "Ray-Ban Meta AI Glasses Distribution and Training in Columbus, OH - dailyrecordnews.com",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTy1jRkJYOHVzcnJmMlVvVjJzakJXYlhsZE9CWlBXZW4wRjRqMTFEVzB5SDA3WUxNaFE1RlJTM1dIUlp6M3B5Y3VMaFl3S2t3RW4ybWJKdzZmdXFnV2tyMXhGYTVBeDFHS056alZyRlVwc014b1BNZUFfX0N4SDI2SllpY3JMdU4wZUwyaGZwMldQbzNIY0hUR3d1ck9wbVROdFZOU1ZybVY1cWt1cmJzN3c3WFVuakZaMDhYTWpHRlpfcXEyR1RYbXBsWGxORXFnQm1xQVZXbC10Uk9oVVhqRnRxRlE0dnFaRi1j?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQRnU5YWtsc2FmS2gtakhHVmtaOW1lMnZjOGl4REFUVGRpT1hVWTVkaFpCNEdBYVRzV3NJbzN6Z1NSbVVxakZsaXprWnBPb2syUXY2d0w1dmozZU1PbWI1MF…",
-      "pubDate": "2026-12-13T02:37:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTy1jRkJYOHVzcnJmMlVvVjJzakJXYlhsZE9CWlBXZW4wRjRqMTFEVzB5SDA3WUxNaFE1RlJTM1dIUlp6M3B5Y3VMaFl3S2t3RW4ybWJKdzZmdXFnV2tyMX…",
+      "pubDate": "2026-12-13T09:44:57.000Z",
       "isFallback": false
     },
     {
