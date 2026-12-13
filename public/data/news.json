@@ -1,28 +1,38 @@
 {
   "meta": {
-    "date": "2026-12-12",
-    "updatedAt": "2026-12-12T12:21:23.241Z",
+    "date": "2026-12-13",
+    "updatedAt": "2026-12-13T03:01:19.485Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1797073268000",
+      "id": "it之家-1797127432000",
       "region": "domestic",
-      "title": "工程师让 AI 接管账号 48 小时：交友匹配 49 次，仅两名女性识破",
-      "url": "https://www.ithome.com/1/041/023.htm",
+      "title": "《黑神话：悟空》制作人冯骥直呼 GPT-6.3 Astra“惨绝人寰”：真正的大冲击，还远远没有开始",
+      "url": "https://www.ithome.com/1/041/099.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"b2f7\">IT之家 12 月 12 日消息，据《商业内幕》今日报道，爱尔兰都柏林一名科技公司软件工程师 Maahir Sharma 让 AI 智能体接管自己的 Hinge 交友软件账号连续 48 小时，期间由 AI 自动浏览用户资料、选择匹配对象并发送消息，最终成功获得 49 次匹配，向 20 多名女性发出约会邀请，其中 6 …",
-      "pubDate": "2026-12-12T11:01:08.000Z",
+      "summary": "<p data-vmark=\"57c2\">IT之家 12 月 13 日消息，昨日，<a target=\"_blank\" href=\"https://www.ithome.com/1/040/785.htm\">OpenAI 发布全新旗舰 AI 模型 GPT-6.3 Astra</a>，官方称其更聪明、更快速，也更善于协作，在编程、视觉设计和专业工作领域全面拓展…",
+      "pubDate": "2026-12-13T02:03:52.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1797072991000",
+      "id": "it之家-1797124537000",
       "region": "domestic",
-      "title": "Docker 首席产品官、纳德拉前顾问维洛索指责微软借 AI 安全计划打压开放权重模型",
-      "url": "https://www.ithome.com/1/041/022.htm",
+      "title": "报告称 AI 导致入门级岗位流失，美国经济每年或损失 110 亿美元",
+      "url": "https://www.ithome.com/1/041/091.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"e612\">IT之家 12 月 12 日消息，据 Windows Latest 报道，曾在微软工作 15 年、并担任过 CEO 萨提亚 · 纳德拉（Satya Nadella）顾问的马特 · 维洛索（Mat Velloso）近日公开指责微软，<strong>称其正借“AI 安全计划”之名打压开放权重模型</strong>。维洛索…",
-      "pubDate": "2026-12-12T10:56:31.000Z",
+      "summary": "<p data-vmark=\"136e\">IT之家 12 月 13 日消息，据 CNBC 报道，当地时间周四发布的一份新报告指出，由于人工智能（AI）导致应届大学毕业生的白领就业机会减少，这可能给美国经济带来数十亿美元的损失，并导致劳动力市场其他领域的萎缩。</p><p style=\"text-align: center;\" data-vmark=\"155d…",
+      "pubDate": "2026-12-13T01:15:37.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "量子位-1797058270000",
+      "region": "domestic",
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "url": "https://www.qbitai.com/2026/12/516721.html",
+      "source": "量子位",
+      "summary": "",
+      "pubDate": "2026-12-12T06:51:10.000Z",
       "isFallback": false
     },
     {
@@ -36,75 +46,65 @@
       "isFallback": false
     },
     {
-      "id": "量子位-1796998367000",
+      "id": "量子位-1797049303000",
       "region": "domestic",
-      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-      "url": "https://www.qbitai.com/2026/12/516661.html",
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516713.html",
       "source": "量子位",
       "summary": "",
-      "pubDate": "2026-12-11T14:12:47.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "量子位-1796997228000",
-      "region": "domestic",
-      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-      "url": "https://www.qbitai.com/2026/12/516571.html",
-      "source": "量子位",
-      "summary": "",
-      "pubDate": "2026-12-11T13:53:48.000Z",
+      "pubDate": "2026-12-12T04:21:43.000Z",
       "isFallback": false
     }
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1797077960000",
+      "id": "google-news-ai-1797129960000",
       "region": "abroad",
-      "title": "Bkwat BK-R02A AI Smart Ring: 4 g, No Subscription - shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTEhnbXJray01UzlZM2NwWkZfYmoyWFhnc0NqbzE0a1NQWUJPWGc5bXR1czg1M0JkemgxbjctTUdKYjZiODdhQS1vRlVxVXpacEY2aE0wNDdyYzZJXzQ1S1dCczFKa3g4MFJYekROdEl6QTdpMW0yZ0FyZ1dvLXJla1lGQ1dRZ1NEN1JrZWJleW5mN08zOVA2SGpXdFFQN01N?oc=5",
+      "title": "AI Spots Ancient Quasars Hidden in Deep-Sky Surveys - Universe Today",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdVEtbWVqeGdLdTBYYVQwTERUdGNid0NwVDRsOGxwU1pPWUktdHJNU25kQ083UDZBRTBKUU94alIwdWhXekFLbVlDZFRZTlZPUi1nZVZGR3NwY2RlTHdSNHZFaE9yQjE0YVV4aUUySUNBYWpzN0lkYmdhQ1A5S3ZIcUczMzJEcUhpdGl3SF9sS2U5UENp?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPTEhnbXJray01UzlZM2NwWkZfYmoyWFhnc0NqbzE0a1NQWUJPWGc5bXR1czg1M0JkemgxbjctTUdKYjZiODdhQS1vRlVxVXpacEY2aE0wNDdyYzZJXzQ1S1…",
-      "pubDate": "2026-12-12T12:19:20.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOdVEtbWVqeGdLdTBYYVQwTERUdGNid0NwVDRsOGxwU1pPWUktdHJNU25kQ083UDZBRTBKUU94alIwdWhXekFLbVlDZFRZTlZPUi1nZVZGR3NwY2RlTHdSNH…",
+      "pubDate": "2026-12-13T02:46:00.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1797077556000",
+      "id": "google-news-ai-1797129420000",
       "region": "abroad",
-      "title": "H2O.ai Hits 60M Downloads: Open Source Meets Sovereign AI - The Futurum Group",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObnhVbW5oRHd4d0lFczVaZEJWNmxRcFk5WEJtVXdnV19qZW1jR1RROFJzQ1I3a2JsTFpVOFgwQldlcHcxMmZjNGM4cnZxOVlORVUtQzAyMnZxeHdiT1pmd2VJU2NieXZZREN1RVNUVUd5cXVqdFBzaHIyZXpoMzZYV1lhZ3ZXVy04c2pvd3A0bkJEOXZE?oc=5",
+      "title": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRnU5YWtsc2FmS2gtakhHVmtaOW1lMnZjOGl4REFUVGRpT1hVWTVkaFpCNEdBYVRzV3NJbzN6Z1NSbVVxakZsaXprWnBPb2syUXY2d0w1dmozZU1PbWI1MFF5Wk0zeDdELVh3SGV4VDFMYkZsdnVpWklKOGpoUWxrMGVzOEVoM0RGcHRoNDNweHc0VFhhZXJvQzJORThIN0Q3SVdWTlFNblZBNklCSjNVZTYtYW9TM1hrb2daSl9OWFBBOU9ieE5R?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxObnhVbW5oRHd4d0lFczVaZEJWNmxRcFk5WEJtVXdnV19qZW1jR1RROFJzQ1I3a2JsTFpVOFgwQldlcHcxMmZjNGM4cnZxOVlORVUtQzAyMnZxeHdiT1pmd2…",
-      "pubDate": "2026-12-12T12:12:36.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQRnU5YWtsc2FmS2gtakhHVmtaOW1lMnZjOGl4REFUVGRpT1hVWTVkaFpCNEdBYVRzV3NJbzN6Z1NSbVVxakZsaXprWnBPb2syUXY2d0w1dmozZU1PbWI1MF…",
+      "pubDate": "2026-12-13T02:37:00.000Z",
       "isFallback": false
     },
     {
-      "id": "wired-ai-1797071400000",
+      "id": "techcrunch-ai-1797108656000",
       "region": "abroad",
-      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch AI",
+      "summary": "",
+      "pubDate": "2026-12-12T20:50:56.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "techcrunch-ai-1797098400000",
+      "region": "abroad",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch AI",
+      "summary": "",
+      "pubDate": "2026-12-12T18:00:00.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "wired-ai-1797080400000",
+      "region": "abroad",
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
       "source": "Wired AI",
-      "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
-      "pubDate": "2026-12-12T10:30:00.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "techcrunch-ai-1797034281000",
-      "region": "abroad",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "source": "TechCrunch AI",
-      "summary": "",
-      "pubDate": "2026-12-12T00:11:21.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "techcrunch-ai-1797022625000",
-      "region": "abroad",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "source": "TechCrunch AI",
-      "summary": "",
-      "pubDate": "2026-12-11T20:57:05.000Z",
+      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+      "pubDate": "2026-12-12T13:00:00.000Z",
       "isFallback": false
     }
   ]
