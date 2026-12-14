@@ -1,28 +1,28 @@
 {
   "meta": {
     "date": "2026-12-14",
-    "updatedAt": "2026-12-14T02:31:29.889Z",
+    "updatedAt": "2026-12-14T10:51:17.060Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1797213045000",
+      "id": "it之家-1797242699000",
       "region": "domestic",
-      "title": "古尔曼：苹果 2027 上半年将推两款新 Apple Pencil 及多款 iPad / Air / Pro",
-      "url": "https://www.ithome.com/1/041/343.htm",
+      "title": "内存飙涨冲击 AI 芯片成本：消息称韩企 HyperAccel 拟将加速器预期定价上调 50%",
+      "url": "https://www.ithome.com/1/041/679.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"1309\">IT之家 12 月 14 日消息，据彭博社记者马克 · 古尔曼（Mark Gurman）当地时间 12 月 13 日透露，2027 年上半年，苹果将推出两款全新的 Apple Pencil，同时发布新一代 iPad、iPad Air 和 iPad Pro。</p><p data-vmark=\"9f62\" style=…",
-      "pubDate": "2026-12-14T01:50:45.000Z",
+      "summary": "<p data-vmark=\"4df3\">IT之家 12 月 14 日消息，韩媒 THE ELEC 当地时间 11 日报道称，该国 AI ASIC 设计企业 HyperAccel 计划将其人工智能加速器新品 Bertha 的 PCIe AIC 预期定价从 5000 美元左右提升至最高 7500 美元，<strong>涨幅达到 50%</strong>。</p…",
+      "pubDate": "2026-12-14T10:04:59.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1797212213000",
+      "id": "it之家-1797240432000",
       "region": "domestic",
-      "title": "特斯拉 2026 假日更新北美推送：AI4 车型迎来 FSD V15.1.1",
-      "url": "https://www.ithome.com/1/041/340.htm",
+      "title": "谷歌 AI 模型 Gemini 4 明年 1 月 12 日起对缓存写入涨价，按基础输入 1.25 倍计价",
+      "url": "https://www.ithome.com/1/041/645.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"3172\">IT之家 12 月 14 日消息，当地时间 12 月 13 日，特斯拉的 2026 年假日更新已正式开始向北美 AI4 车辆推送，并且附带 FSD V15.1.1 版本。</p><p style=\"text-align: center;\" data-vmark=\"d5a6\"><img src=\"https://img…",
-      "pubDate": "2026-12-14T01:36:53.000Z",
+      "summary": "<p data-vmark=\"c0b8\">IT之家 12 月 14 日消息，据谷歌 Gemini API 的文档与发布日志，2027 年 1 月 12 日起，<strong>Gemini 4 全系模型的缓存写入按所在服务档位基础输入价的 1.25 倍计费</strong>，覆盖 Neon、Carbon、Hydrogen 与 Argon 这四档模型。</p><…",
+      "pubDate": "2026-12-14T09:27:12.000Z",
       "isFallback": false
     },
     {
@@ -58,23 +58,33 @@
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1797214276000",
+      "id": "google-news-ai-1797244985000",
       "region": "abroad",
-      "title": "Chinese-Speaking Hackers Breach 81 US Servers With AI - shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVTlReEw5V2trODVqQnZsN1ZZNFZUQkdmZWRlVkQ5MTFsMExtLWplUmFiaHlzUThzc21sOGRyUkxTSFQxRUhScHJCamw3aFh3UzJCSFNyWEVJM1YxRElva1JDMW5XUkNKVDIzOHFLQzB1SnlqS1BKTlh3X0JKSW50Mm0xNmNnUTdKQ1JTVU9hdnVRN0c0cnZTVmZIclVRcmZP?oc=5",
+      "title": "What AI Assessment Could Reveal About The Answers Students Erase - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZXVyZ09BVXJERWNyZGE5QlJWMUw3UVc0QXJ4Zm12dHo2cmVaYXI5ZUFwMGRxQlZ3UGxQSko2VGxJbnhQVmkxMXdpa0VLbDFHQ0ZTXzQ0MTRtMmMxMUk1Y1BqdHB4dWZ1aU1zUFgyc1ZXdnJpMTVFRjJXenVnaXU1MUM4Vm5ZSmlOeUhYOGhIbEpObzBFWVJqVWo5R0w4NnRucEhSSXNPUV93MXFmZmk0eGw0c0ZLNUtG?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPVTlReEw5V2trODVqQnZsN1ZZNFZUQkdmZWRlVkQ5MTFsMExtLWplUmFiaHlzUThzc21sOGRyUkxTSFQxRUhScHJCamw3aFh3UzJCSFNyWEVJM1YxRElva1…",
-      "pubDate": "2026-12-14T02:11:16.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZXVyZ09BVXJERWNyZGE5QlJWMUw3UVc0QXJ4Zm12dHo2cmVaYXI5ZUFwMGRxQlZ3UGxQSko2VGxJbnhQVmkxMXdpa0VLbDFHQ0ZTXzQ0MTRtMmMxMUk1Y1…",
+      "pubDate": "2026-12-14T10:43:05.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1797213832000",
+      "id": "google-news-ai-1797244860000",
       "region": "abroad",
-      "title": "Southern Baptists join list of leaders opposing AI personhood - The Christian Index",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWE1YX0pYY2VoYnd4VTNoQ1ViTlR6Qko2Y3VFdnE3SHVDMjBGMUUtVWJxem1vU0V0alpsZ1dNYTNvM2oycldLT2FTaDFBMVFqWFJoTXZmOWhIUWxZd2xnWXZyWnVEMXNBRnQ5Z0RoY2d4QU1rWXlyUlpaa01KcEFPb0JjZlZPck9WMnVYdFBkWGh6ZXVQbkVnbXBsZDdtbmFZOWVEa2h3?oc=5",
+      "title": "New tool measures AI impact on Indiana workforce - Indiana Public Media",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRGdlbUhPeFpPRlBZV2wtQ05Ycnl2T2FwTlhWNXlFX2RJdzd2R3RjbmxrVWNjLXUxSWo4THhmeUE2VHZodkplUkR2WFBPd0lJYjJmRWR0djA1VEJqWXZvWWNzLUJTWm9VejEzdDB5ZXRZWjMxTlFCYlAyQmtWU05KMG96Q3VyUQ?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPWE1YX0pYY2VoYnd4VTNoQ1ViTlR6Qko2Y3VFdnE3SHVDMjBGMUUtVWJxem1vU0V0alpsZ1dNYTNvM2oycldLT2FTaDFBMVFqWFJoTXZmOWhIUWxZd2xnWX…",
-      "pubDate": "2026-12-14T02:03:52.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQRGdlbUhPeFpPRlBZV2wtQ05Ycnl2T2FwTlhWNXlFX2RJdzd2R3RjbmxrVWNjLXUxSWo4THhmeUE2VHZodkplUkR2WFBPd0lJYjJmRWR0djA1VEJqWXZvWW…",
+      "pubDate": "2026-12-14T10:41:00.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "mit-tech-review-ai-1797242400000",
+      "region": "abroad",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "source": "MIT Tech Review AI",
+      "summary": "",
+      "pubDate": "2026-12-14T10:00:00.000Z",
       "isFallback": false
     },
     {
@@ -95,16 +105,6 @@
       "source": "TechCrunch AI",
       "summary": "",
       "pubDate": "2026-12-13T19:33:17.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "wired-ai-1797161400000",
-      "region": "abroad",
-      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-      "source": "Wired AI",
-      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thi…",
-      "pubDate": "2026-12-13T11:30:00.000Z",
       "isFallback": false
     }
   ]
