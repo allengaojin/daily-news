@@ -1,28 +1,28 @@
 {
   "meta": {
-    "date": "2026-12-15",
-    "updatedAt": "2026-12-15T08:44:54.753Z",
+    "date": "2026-12-16",
+    "updatedAt": "2026-12-15T16:52:07.697Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1797323227000",
+      "id": "it之家-1797349582000",
       "region": "domestic",
-      "title": "第三方厂商竟真做出了“iPod 手机”设计：Lagenio Lumi 1 AI“数字排毒”手机亮相",
-      "url": "https://www.ithome.com/1/042/202.htm",
+      "title": "谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业",
+      "url": "https://www.ithome.com/1/042/513.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"3f0a\">IT之家 12 月 15 日消息，《史蒂夫 · 乔布斯传》显示，苹果在初代 iPhone 开发早期曾同时推进两种设计方案：一款采用 iPod 经典滚轮（Click Wheel）进行交互，也就是当年俗称的“iPod 手机”，另一款则采用多点触控屏幕。经过一段时间的研发和评估，苹果最终选择了多点触控方案，放弃滚轮设计。<…",
-      "pubDate": "2026-12-15T08:27:07.000Z",
+      "summary": "<p data-vmark=\"8c97\">IT之家 12 月 15 日消息，谷歌官方今日发布《AI 与经济图谱 2.0》研究报告，<strong>分析 Gemini 应用程序、谷歌搜索 AI Mode 和 Gemini API 的 6000 万次去标识化交互数据</strong>，数据源覆盖 151 个国家 / 地区及超过 1500 个州、省和地区，规模达 …",
+      "pubDate": "2026-12-15T15:46:22.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1797322821000",
+      "id": "it之家-1797348728000",
       "region": "domestic",
-      "title": "海光信息与松应科技合作，推动基于国产算力的具身智能训练平台",
-      "url": "https://www.ithome.com/1/042/201.htm",
+      "title": "OpenAI：2027 年将成为智能体企业元年",
+      "url": "https://www.ithome.com/1/042/501.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"3be3\">IT之家 12 月 15 日消息，上海松应科技有限公司昨日与海光信息技术股份有限公司签署战略合作协议，双方将围绕具身智能仿真训练场景，在软硬件深度适配、一体化解决方案开发、行业场景推广等方面深化合作，推动具身智能训练平台构建于国产算力底座之上。</p><p style=\"text-align: center;\" da…",
-      "pubDate": "2026-12-15T08:20:21.000Z",
+      "summary": "<p data-vmark=\"ee62\">IT之家 12 月 15 日消息，OpenAI 今日发文称，2027 年将成为智能体企业元年，届时企业将围绕人类与 AI 智能体的工作模式，重新设计工作流程。</p><p data-vmark=\"fb58\">IT之家注意到，OpenAI 认为 AI 的发展十分迅速，前进路线基本可以预测。2022 年 ChatGPT …",
+      "pubDate": "2026-12-15T15:32:08.000Z",
       "isFallback": false
     },
     {
@@ -58,53 +58,53 @@
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1797323701000",
+      "id": "wired-ai-1797352942000",
       "region": "abroad",
-      "title": "What role does the B2C brand website play in AI search? - diginomica",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtaXdMOVFSX0RTVi1KUDlRUWNHQURNTXY3blBYNGstbTI4Ymh0LU9pQk9YTEtmVkJzV3lmZjVjLU5fWDhLMlh4OXBiTURxQWg2akVJNURidzUwajZ0czFSUEpjblBOOUpTSjFNdUNkeEEzRXlRNW5LbXdB?oc=5",
+      "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
+      "url": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
+      "source": "Wired AI",
+      "summary": "The actor caught backlash for her recent ads with the telehealth company after previously crediting her weight loss to diet and exercise. CEO Zach Reitano says she’s courageous.",
+      "pubDate": "2026-12-15T16:42:22.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "google-news-ai-1797352698000",
+      "region": "abroad",
+      "title": "CISA and FBI Issue Alerts on Malicious Use of Agentic AI Frameworks - Inside Privacy",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGdVTHJuWGpBT3BIaVRaTjlnWXQyTW5QRmw4V2wxV3Rqc3R5STFmUl9YZ1h4d1JobjdDOXdaVEdMZm1BYkdkMG4tNng5Y3ZGZ1NDU3RldVN0UF9RX2ptRzZLaWppa3NHZ2NUY1NEVEVhOWZoVEpqTHlVeGxZTjRYMENQMzBONnFLd29LNFNXaGswa0NEeFhlS2xrbnJ3OG9mMmthUHIyeDFBUHRMV1lhNlVyYkZPbmhlM1Y0Z0N6MA?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBtaXdMOVFSX0RTVi1KUDlRUWNHQURNTXY3blBYNGstbTI4Ymh0LU9pQk9YTEtmVkJzV3lmZjVjLU5fWDhLMlh4OXBiTURxQWg2akVJNURidzUwajZ0czFSUE…",
-      "pubDate": "2026-12-15T08:35:01.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGdVTHJuWGpBT3BIaVRaTjlnWXQyTW5QRmw4V2wxV3Rqc3R5STFmUl9YZ1h4d1JobjdDOXdaVEdMZm1BYkdkMG4tNng5Y3ZGZ1NDU3RldVN0UF9RX2ptRz…",
+      "pubDate": "2026-12-15T16:38:18.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1797323508000",
+      "id": "google-news-ai-1797352668000",
       "region": "abroad",
-      "title": "U.K. Wants to “Pioneer AI People Can Trust” and Keep It From “Those Who Would Do Us Harm” - The Hollywood Reporter",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLWFUeGFtMVJvSTRvSWRKV19SY3hEei1qWEJfTEgwXzdxbnhOTDBNOVlpb0Z1cGt4UExxTTVZRDFVRUNvX21Jc25RV3l1eGtpcEtwSU1BWFBtVzRWWTh2dmNvaExUUWtieERJamNzQ3pQNHd6UDNFYTlhVVpoUm85bVFsYnViME9YZHgzQjh5Vl9PRU9FcWFZVVA2dlE2X25jSEFLRUNkNzlRX0NJd0ZLalA0TQ?oc=5",
+      "title": "Chipotle’s New AI Prep Tool Is a Lesson in Practical, Behind-the-Scenes AI. Here's What Brands Should Take Away - Inc.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOEw5VmlzUHNveEpqb0tsdmduejQ2Uy1HWTlEOFR0NXQ2QWttaUEzWlI0c3RjVVJ4ZE9sdDhLT0M0OTl5VnlmSGtwRWNyNVh4NlctN1hKZ0FKVVVxWTl1NFRaNEpUMUJUNUd1X0xOcVFmcndDOUF2elNSS1I3bkpHaXBlbmZ6SkVZNmVJMy15Z19XeDBOd0hIYXI5WFZ5NTA1Tmp3?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPLWFUeGFtMVJvSTRvSWRKV19SY3hEei1qWEJfTEgwXzdxbnhOTDBNOVlpb0Z1cGt4UExxTTVZRDFVRUNvX21Jc25RV3l1eGtpcEtwSU1BWFBtVzRWWTh2dm…",
-      "pubDate": "2026-12-15T08:31:48.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPOEw5VmlzUHNveEpqb0tsdmduejQ2Uy1HWTlEOFR0NXQ2QWttaUEzWlI0c3RjVVJ4ZE9sdDhLT0M0OTl5VnlmSGtwRWNyNVh4NlctN1hKZ0FKVVVxWTl1NF…",
+      "pubDate": "2026-12-15T16:37:48.000Z",
       "isFallback": false
     },
     {
-      "id": "mit-tech-review-ai-1797323063000",
+      "id": "techcrunch-ai-1797347474000",
       "region": "abroad",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "source": "MIT Tech Review AI",
-      "summary": "",
-      "pubDate": "2026-12-15T08:24:23.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "techcrunch-ai-1797295607000",
-      "region": "abroad",
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-15T00:46:47.000Z",
+      "pubDate": "2026-12-15T15:11:14.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1797280912000",
+      "id": "techcrunch-ai-1797343200000",
       "region": "abroad",
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-14T20:41:52.000Z",
+      "pubDate": "2026-12-15T14:00:00.000Z",
       "isFallback": false
     }
   ]
