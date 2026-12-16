@@ -1,28 +1,48 @@
 {
   "meta": {
-    "date": "2026-12-16",
-    "updatedAt": "2026-12-16T10:13:37.253Z",
+    "date": "2026-12-17",
+    "updatedAt": "2026-12-16T20:20:12.822Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1797413904000",
+      "id": "it之家-1797437762000",
       "region": "domestic",
-      "title": "东风奕派与火山引擎战略合作：首款 AI 轿车将于 2027 年上半年发布，搭载华为星驰辅助驾驶、宁德时代电池",
-      "url": "https://www.ithome.com/1/042/972.htm",
+      "title": "谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入",
+      "url": "https://www.ithome.com/1/043/183.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"0790\">IT之家 12 月 16 日消息，在今日举行的 2026 火山引擎 FORCE 原动力大会上，<strong>东风奕派与火山引擎正式签署战略合作协议</strong>，双方将围绕智能网联汽车联合研发、AI 技术应用、营销推广、全场景算力及数据支撑五大领域展开合作。</p><p data-vmark=\"4788\">官方…",
-      "pubDate": "2026-12-16T09:38:24.000Z",
+      "summary": "<p data-vmark=\"0000\">IT之家 12 月 17 日消息，谷歌今日推出前沿网络安全模型 <strong>Gemini Titanium</strong>，该模型专为网络防御打造，在多项安全基准测试中达到业界领先水平。随着 AI 辅助网络攻击激增，传统防御手段已难以应对自动化攻击代理，Titanium 旨在提供超越通用模型的端到端安全性能。<…",
+      "pubDate": "2026-12-16T16:16:02.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1797413017000",
+      "id": "it之家-1797435168000",
       "region": "domestic",
-      "title": "Anthropic 联合创始人克拉克：明年 AI 带来的冲击感将是今年的十倍",
-      "url": "https://www.ithome.com/1/042/966.htm",
+      "title": "消息称 OpenAI 上市前寻求扩大信贷额度，遭部分银行抵制",
+      "url": "https://www.ithome.com/1/043/180.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"f4ca\">IT之家 12 月 16 日消息，当地时间 12 月 15 日，英国天空新闻发布了对 Anthropic 联合创始人杰克 · 克拉克（Jack Clark）的专访。</p><p style=\"text-align: center;\" data-vmark=\"b471\"><iframe class=\"ithome_vi…",
-      "pubDate": "2026-12-16T09:23:37.000Z",
+      "summary": "<p data-vmark=\"bf4e\">IT之家 12 月 16 日消息，据路透社今日援引知情人士消息，OpenAI 寻求在 IPO（首次公开募股）前获得更多信贷支持，<strong>但遭到部分银行抵制</strong>。</p><p data-vmark=\"3bf4\">两名知情人士透露，OpenAI 近几周已接洽多家银行，希望扩大循环信贷额度。该公司曾在…",
+      "pubDate": "2026-12-16T15:32:48.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "量子位-1797417827000",
+      "region": "domestic",
+      "title": "李连杰，已经在用Seedance 2.6了！",
+      "url": "https://www.qbitai.com/2026/12/517567.html",
+      "source": "量子位",
+      "summary": "",
+      "pubDate": "2026-12-16T10:43:47.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "量子位-1797417752000",
+      "region": "domestic",
+      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+      "url": "https://www.qbitai.com/2026/12/517585.html",
+      "source": "量子位",
+      "summary": "",
+      "pubDate": "2026-12-16T10:42:32.000Z",
       "isFallback": false
     },
     {
@@ -34,77 +54,57 @@
       "summary": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。<a href=\"https://sspai.com/post/118379\" target=\"_blank\">查看全文</a>",
       "pubDate": "2026-12-16T03:08:23.000Z",
       "isFallback": false
-    },
-    {
-      "id": "少数派-1797384635000",
-      "region": "domestic",
-      "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
-      "url": "https://sspai.com/post/120800",
-      "source": "少数派",
-      "summary": "Google 发布 Lyria 4 音乐模型，iPhone 国行上线地震预警通知等。<a href=\"https://sspai.com/post/120800\" target=\"_blank\">查看全文</a>",
-      "pubDate": "2026-12-16T01:30:35.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "量子位-1797339962000",
-      "region": "domestic",
-      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
-      "url": "https://www.qbitai.com/2026/12/517454.html",
-      "source": "量子位",
-      "summary": "",
-      "pubDate": "2026-12-15T13:06:02.000Z",
-      "isFallback": false
     }
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1797415873000",
+      "id": "google-news-ai-1797451834000",
       "region": "abroad",
-      "title": "STM consultation calls for responsible use of research content in AI - Research Information",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX0h5d2szS0JrYUhUU3M3Y3VjM2dTbnNLaHBGbTU5ZzljelZ2d2RadW9kRXBLRFZ2WjY3VHEwWG16bnJQMkpSLVdUY20tNldaaGdTUUhqaDhhZktvOFcxN2RMWkJjN0pSMTBlMVZtV2xvU0ZYZ01RSl83U1UwQ1NsQk5TS2E5aUJKV2dmcXdnSzFoZEFxRW81WDdqcm9reW9qNXVlYXZZZHZNWE1jTk9sTA?oc=5",
+      "title": "‘A Wake-Up Call’: The Jarring A.I. Safety Campaign That Has Parents Talking - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMVB4Y2VsR0ZrSWx6eWVlYmgxWmhhNFoyV0ZZY2lmUHJqT3BGcXN0U3ZHdTVOMDl2QTlFSlVOVE9Halpidy1zckp3R1BicGFLWEdzcjFYVTQwQzllNFV2ZDNmdWRkVnJ3V3dmX2tWYWtTajVrYjl4LUVZbmV1WnFoTEl2NWRNMlpjY053X2tJakVWY1hpMmY4SVFLby1ydw?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQX0h5d2szS0JrYUhUU3M3Y3VjM2dTbnNLaHBGbTU5ZzljelZ2d2RadW9kRXBLRFZ2WjY3VHEwWG16bnJQMkpSLVdUY20tNldaaGdTUUhqaDhhZktvOFcxN2…",
-      "pubDate": "2026-12-16T10:11:13.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNMVB4Y2VsR0ZrSWx6eWVlYmgxWmhhNFoyV0ZZY2lmUHJqT3BGcXN0U3ZHdTVOMDl2QTlFSlVOVE9Halpidy1zckp3R1BicGFLWEdzcjFYVTQwQzllNFV2ZD…",
+      "pubDate": "2026-12-16T20:10:34.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1797415615000",
+      "id": "google-news-ai-1797451680000",
       "region": "abroad",
-      "title": "Why Are Nvidia’s Chips So Important to the A.I. Race? - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FeGYyUjJkMlROZmtDUG8zdGZZeHM1bnlIQjQ5ZFJvY3llVXV5OWFRU0JmMU44SjZja0YwdkRJcEhvTXR1anFLRDF4cEtleG42OUlPcVNjTE1hQlZUNnd1N2hYTzJ6WU9hMXQwNnN6Q0txUElVdWZZ?oc=5",
+      "title": "Google to allow schools to turn off AI tools in $1B FTC settlement - Politico",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXFQQ1htMEZPOWxnOGFSV2hZNUNXelg2X1lWNG9Samw2QUN4ZFpaRUpEdzUzV3Q3Q0pvaVRoMFhvYmUtSkdzWlVrWklPWGhuSGgwUnpITzZJd2tBUkprTHlNYkwtMThlYzA2V3RGSE9GcGdXaHRhc0gwRVdKMVM4UW9LQk5OOEU?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1FeGYyUjJkMlROZmtDUG8zdGZZeHM1bnlIQjQ5ZFJvY3llVXV5OWFRU0JmMU44SjZja0YwdkRJcEhvTXR1anFLRDF4cEtleG42OUlPcVNjTE1hQlZUNnd1N2…",
-      "pubDate": "2026-12-16T10:06:55.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXFQQ1htMEZPOWxnOGFSV2hZNUNXelg2X1lWNG9Samw2QUN4ZFpaRUpEdzUzV3Q3Q0pvaVRoMFhvYmUtSkdzWlVrWklPWGhuSGgwUnpITzZJd2tBUkprTH…",
+      "pubDate": "2026-12-16T20:08:00.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1797392520000",
+      "id": "techcrunch-ai-1797448414000",
       "region": "abroad",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-16T03:42:00.000Z",
+      "pubDate": "2026-12-16T19:13:34.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1797378521000",
+      "id": "techcrunch-ai-1797444000000",
       "region": "abroad",
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-15T23:48:41.000Z",
+      "pubDate": "2026-12-16T18:00:00.000Z",
       "isFallback": false
     },
     {
-      "id": "wired-ai-1797328800000",
+      "id": "mit-tech-review-ai-1797429600000",
       "region": "abroad",
-      "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-      "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
-      "source": "Wired AI",
-      "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
-      "pubDate": "2026-12-15T10:00:00.000Z",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source": "MIT Tech Review AI",
+      "summary": "",
+      "pubDate": "2026-12-16T14:00:00.000Z",
       "isFallback": false
     }
   ]
