@@ -1,18 +1,28 @@
 {
   "meta": {
     "date": "2026-12-16",
-    "updatedAt": "2026-12-16T05:04:39.552Z",
+    "updatedAt": "2026-12-16T10:13:37.253Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1797393716000",
+      "id": "it之家-1797413904000",
       "region": "domestic",
-      "title": "OpenAI 最强 AI 模型再秀惊人能力，GPT-6.3 Astra 实测 20 分钟还原碎纸文件",
-      "url": "https://www.ithome.com/1/042/665.htm",
+      "title": "东风奕派与火山引擎战略合作：首款 AI 轿车将于 2027 年上半年发布，搭载华为星驰辅助驾驶、宁德时代电池",
+      "url": "https://www.ithome.com/1/042/972.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"21a5\">IT之家 12 月 16 日消息，OpenAI 最强 AI 模型 GPT-6.3 Astra 一经问世，就展现了超乎想象的能力，比如快速搭建 3D 游戏、建模，<a href=\"https://www.ithome.com/1/042/380.htm\" target=\"_blank\">甚至可通过分析声音或动作轨迹判断…",
-      "pubDate": "2026-12-16T04:01:56.000Z",
+      "summary": "<p data-vmark=\"0790\">IT之家 12 月 16 日消息，在今日举行的 2026 火山引擎 FORCE 原动力大会上，<strong>东风奕派与火山引擎正式签署战略合作协议</strong>，双方将围绕智能网联汽车联合研发、AI 技术应用、营销推广、全场景算力及数据支撑五大领域展开合作。</p><p data-vmark=\"4788\">官方…",
+      "pubDate": "2026-12-16T09:38:24.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "it之家-1797413017000",
+      "region": "domestic",
+      "title": "Anthropic 联合创始人克拉克：明年 AI 带来的冲击感将是今年的十倍",
+      "url": "https://www.ithome.com/1/042/966.htm",
+      "source": "IT之家",
+      "summary": "<p data-vmark=\"f4ca\">IT之家 12 月 16 日消息，当地时间 12 月 15 日，英国天空新闻发布了对 Anthropic 联合创始人杰克 · 克拉克（Jack Clark）的专访。</p><p style=\"text-align: center;\" data-vmark=\"b471\"><iframe class=\"ithome_vi…",
+      "pubDate": "2026-12-16T09:23:37.000Z",
       "isFallback": false
     },
     {
@@ -23,16 +33,6 @@
       "source": "少数派",
       "summary": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。<a href=\"https://sspai.com/post/118379\" target=\"_blank\">查看全文</a>",
       "pubDate": "2026-12-16T03:08:23.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "it之家-1797389646000",
-      "region": "domestic",
-      "title": "百度文心智能体平台宣布 12 月 31 日停运，插件、工作流等将无法使用",
-      "url": "https://www.ithome.com/1/042/616.htm",
-      "source": "IT之家",
-      "summary": "<p data-vmark=\"38a5\">IT之家 12 月 16 日消息，百度文心智能体平台日前发布停服公告：平台将于 2026 年 12 月 31 日 0 点停止运营，届时所创建的智能体、插件、工作流、知识库及其他相关服务或功能<strong>将无法使用</strong>，用户如有需要请提前做好备份及迁移。</p><p data-vmark=\"c2ac\"…",
-      "pubDate": "2026-12-16T02:54:06.000Z",
       "isFallback": false
     },
     {
@@ -58,23 +58,23 @@
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1797396621000",
+      "id": "google-news-ai-1797415873000",
       "region": "abroad",
-      "title": "McInnis forms committee to examine undergraduate education in age of AI - Yale Daily News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRnZ5dkdPWlhEcEVNVzFGY1NTSnJLNEhGckpPY3cwcFhzVGVWOEdqdFpqc1FHVjZ6UUpEMWg4bWEyTFlRUHZ2enFmdjhHYWd6M19KbXMteU1EdGVJNFVpb09jVTZUb1JTR0ZscjF6M0RBc1FTZzEwYmlTLWN5eWs3M3BFYWk4ZVplN0R1UDFOYUpMZTlscWpBcElxdE5icXZfOFk4ZlZ3Qk1SUQ?oc=5",
+      "title": "STM consultation calls for responsible use of research content in AI - Research Information",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX0h5d2szS0JrYUhUU3M3Y3VjM2dTbnNLaHBGbTU5ZzljelZ2d2RadW9kRXBLRFZ2WjY3VHEwWG16bnJQMkpSLVdUY20tNldaaGdTUUhqaDhhZktvOFcxN2RMWkJjN0pSMTBlMVZtV2xvU0ZYZ01RSl83U1UwQ1NsQk5TS2E5aUJKV2dmcXdnSzFoZEFxRW81WDdqcm9reW9qNXVlYXZZZHZNWE1jTk9sTA?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRnZ5dkdPWlhEcEVNVzFGY1NTSnJLNEhGckpPY3cwcFhzVGVWOEdqdFpqc1FHVjZ6UUpEMWg4bWEyTFlRUHZ2enFmdjhHYWd6M19KbXMteU1EdGVJNFVpb0…",
-      "pubDate": "2026-12-16T04:50:21.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQX0h5d2szS0JrYUhUU3M3Y3VjM2dTbnNLaHBGbTU5ZzljelZ2d2RadW9kRXBLRFZ2WjY3VHEwWG16bnJQMkpSLVdUY20tNldaaGdTUUhqaDhhZktvOFcxN2…",
+      "pubDate": "2026-12-16T10:11:13.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1797396079000",
+      "id": "google-news-ai-1797415615000",
       "region": "abroad",
-      "title": "The DOJ speaks on artificial intelligence: A new chapter in corporate compliance - Compliance Week",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeElvb05RNXBPY0RMMjA0MXhZNjUtcGt1UGhpLUpfbW5kUzlvY1ZaZ2pSVGRfZnJjaEhCOVhXTjdRY1oxVHhfYmpzYkZISGl0QzJqQUlGZDQxZGU1MHY2TWctN2lPbklQZ2lFWnZEUEtCbTR0ajdSSk56bS1fVUh1Q0JsRjdGVTBLME5BR29USXQ1WXpwS1lnSWFaOTlpM0J0cUtiM1lsN2NTMzJQSU53bVpCYXdrYzZyTnM1QUlMTkxoMmVKQmVDME0xdUg1ck1Z?oc=5",
+      "title": "Why Are Nvidia’s Chips So Important to the A.I. Race? - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FeGYyUjJkMlROZmtDUG8zdGZZeHM1bnlIQjQ5ZFJvY3llVXV5OWFRU0JmMU44SjZja0YwdkRJcEhvTXR1anFLRDF4cEtleG42OUlPcVNjTE1hQlZUNnd1N2hYTzJ6WU9hMXQwNnN6Q0txUElVdWZZ?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeElvb05RNXBPY0RMMjA0MXhZNjUtcGt1UGhpLUpfbW5kUzlvY1ZaZ2pSVGRfZnJjaEhCOVhXTjdRY1oxVHhfYmpzYkZISGl0QzJqQUlGZDQxZGU1MHY2TW…",
-      "pubDate": "2026-12-16T04:41:19.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1FeGYyUjJkMlROZmtDUG8zdGZZeHM1bnlIQjQ5ZFJvY3llVXV5OWFRU0JmMU44SjZja0YwdkRJcEhvTXR1anFLRDF4cEtleG42OUlPcVNjTE1hQlZUNnd1N2…",
+      "pubDate": "2026-12-16T10:06:55.000Z",
       "isFallback": false
     },
     {
