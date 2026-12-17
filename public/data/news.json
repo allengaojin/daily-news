@@ -1,28 +1,38 @@
 {
   "meta": {
-    "date": "2026-12-17",
-    "updatedAt": "2026-12-17T03:20:17.598Z",
+    "date": "2026-12-18",
+    "updatedAt": "2026-12-17T17:15:01.563Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1797476563000",
+      "id": "it之家-1797522819000",
       "region": "domestic",
-      "title": "具身智能公司理格万物获 DeepSeek 等投资，创始人俞涛是 95 后",
-      "url": "https://www.ithome.com/1/043/295.htm",
+      "title": "可以给“大肥鱼”打电话了，DeepSeek 语音聊天功能上线",
+      "url": "https://www.ithome.com/1/043/783.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"eecc\">IT之家 12 月 17 日消息，据投资界今日报道，理格万物（北京）科技有限公司发生工商变更，<strong>新增 Monolith 砺思资本、DeepSeek、红杉中国、逐际动力</strong>。</p><p data-vmark=\"7236\">同时，理格万物（北京）科技有限公司注册资本由 100 万人民币增至约…",
-      "pubDate": "2026-12-17T03:02:43.000Z",
+      "summary": "<p data-vmark=\"e619\">IT之家 12 月 17 日消息，DeepSeek 近日迎来功能上新，带来了“语音助手”功能，支持陪聊、回答问题、查信息、帮写、帮分析等能力。</p><p style=\"text-align: center;\" data-vmark=\"b557\"><img src=\"https://img.ithome.com/ne…",
+      "pubDate": "2026-12-17T15:53:39.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1797476295000",
+      "id": "it之家-1797520951000",
       "region": "domestic",
-      "title": "圣诞节赶紧补觉吧！Anthropic 联合创始人预警：明年 AI 进化速度将暴涨 10 倍，马斯克点赞认同",
-      "url": "https://www.ithome.com/1/043/294.htm",
+      "title": "摩根大通推出全新 AI 平台：近 1.1 万名财富顾问每人配 25 个智能体，能模仿顶级银行家工作方式",
+      "url": "https://www.ithome.com/1/043/779.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"f9a4\">IT之家 12 月 17 日消息，全球首富埃隆 · 马斯克（Elon Musk）昨日（12 月 16 日）在 X 平台转发推文，赞同 Anthropic 联合创始人杰克 · 克拉克（Jack Clark）观点，<strong>认为 2027 年的 AI 发展速度将大幅加快。</strong></p><p style=…",
-      "pubDate": "2026-12-17T02:58:15.000Z",
+      "summary": "<p data-vmark=\"169f\">IT之家 12 月 17 日消息，据外媒 CNBC 今天报道，摩根大通正在推出全新 AI 平台。该机构近 1.1 万名财富管理顾问，每人都能分到 25 个专业智能体。</p><p data-vmark=\"6f6b\">摩根大通私人银行 AI 与创新负责人穆 · 哈利法表示，这些智能体将与财管顾问合作完成大部分工作，包含…",
+      "pubDate": "2026-12-17T15:22:31.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "少数派-1797488178000",
+      "region": "domestic",
+      "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
+      "url": "https://sspai.com/post/120090",
+      "source": "少数派",
+      "summary": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。<a href=\"https://sspai.com/post/120090\" target=\"_blank\">查看全文</a>",
+      "pubDate": "2026-12-17T06:16:18.000Z",
       "isFallback": false
     },
     {
@@ -44,67 +54,57 @@
       "summary": "",
       "pubDate": "2026-12-16T10:43:47.000Z",
       "isFallback": false
-    },
-    {
-      "id": "量子位-1797417752000",
-      "region": "domestic",
-      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
-      "url": "https://www.qbitai.com/2026/12/517585.html",
-      "source": "量子位",
-      "summary": "",
-      "pubDate": "2026-12-16T10:42:32.000Z",
-      "isFallback": false
     }
   ],
   "abroad": [
     {
-      "id": "techcrunch-ai-1797469762000",
+      "id": "google-news-ai-1797527632000",
       "region": "abroad",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "source": "TechCrunch AI",
-      "summary": "",
-      "pubDate": "2026-12-17T01:09:22.000Z",
+      "title": "Nemetschek Group Brings AI to Life Across the Entire Building Lifecycle at BAU 2027 - Nemetschek",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3YVVJdHV1V2hSME1qelZvNGsxdmdGeHFzbVJWdmxOOE1wRjU4bVRXemdSOThzM25ROEtIc0tTLUpZbHY5WWRFbGZJdVgxSXloX3ZPRE9pSWdkVldVSC1MTDFLNUNKY28?oc=5",
+      "source": "Google News AI",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3YVVJdHV1V2hSME1qelZvNGsxdmdGeHFzbVJWdmxOOE1wRjU4bVRXemdSOThzM25ROEtIc0tTLUpZbHY5WWRFbGZJdVgxSXloX3ZPRE9pSWdkVldVSC1MTD…",
+      "pubDate": "2026-12-17T17:13:52.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1797466918000",
+      "id": "google-news-ai-1797527257000",
       "region": "abroad",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "source": "TechCrunch AI",
-      "summary": "",
-      "pubDate": "2026-12-17T00:21:58.000Z",
+      "title": "Google Brings AI-Powered Finance App to iOS - PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRWZtS21kUTJNb29BcHUxRnk5a1RBV0N3cFBGRVBRR3NHZlIwM1BfM0VzVnBVWE5QZlhEUWdTbkl1ZDNxZFlQeFZpZjZ4aG4wYmlUOTBMc1dSQ3RjbktaanB1YWt6RXZjeHdnMVplQTE4X083b3ZSVG9yOXFzeVp1WXktSzQxRkVNcUktY1QtR2twRy1sRmNEYUg1LWJSeXF6YWFV?oc=5",
+      "source": "Google News AI",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNRWZtS21kUTJNb29BcHUxRnk5a1RBV0N3cFBGRVBRR3NHZlIwM1BfM0VzVnBVWE5QZlhEUWdTbkl1ZDNxZFlQeFZpZjZ4aG4wYmlUOTBMc1dSQ3Rjbktaan…",
+      "pubDate": "2026-12-17T17:07:37.000Z",
       "isFallback": false
     },
     {
-      "id": "wired-ai-1797453900000",
+      "id": "techcrunch-ai-1797526800000",
       "region": "abroad",
-      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
-      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "source": "TechCrunch AI",
+      "summary": "",
+      "pubDate": "2026-12-17T17:00:00.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "wired-ai-1797526800000",
+      "region": "abroad",
+      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
       "source": "Wired AI",
-      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
-      "pubDate": "2026-12-16T20:45:00.000Z",
+      "summary": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
+      "pubDate": "2026-12-17T17:00:00.000Z",
       "isFallback": false
     },
     {
-      "id": "mit-tech-review-ai-1797429600000",
+      "id": "techcrunch-ai-1797520876000",
       "region": "abroad",
-      "title": "Bots have taken over the internet. The data confirms it",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "source": "MIT Tech Review AI",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-16T14:00:00.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "mit-tech-review-ai-1797427800000",
-      "region": "abroad",
-      "title": "Modernizing enterprise infrastructure for AI",
-      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-      "source": "MIT Tech Review AI",
-      "summary": "",
-      "pubDate": "2026-12-16T13:30:00.000Z",
+      "pubDate": "2026-12-17T15:21:16.000Z",
       "isFallback": false
     }
   ]
