@@ -1,28 +1,38 @@
 {
   "meta": {
     "date": "2026-12-17",
-    "updatedAt": "2026-12-16T20:20:12.822Z",
+    "updatedAt": "2026-12-17T03:20:17.598Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1797437762000",
+      "id": "it之家-1797476563000",
       "region": "domestic",
-      "title": "谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入",
-      "url": "https://www.ithome.com/1/043/183.htm",
+      "title": "具身智能公司理格万物获 DeepSeek 等投资，创始人俞涛是 95 后",
+      "url": "https://www.ithome.com/1/043/295.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"0000\">IT之家 12 月 17 日消息，谷歌今日推出前沿网络安全模型 <strong>Gemini Titanium</strong>，该模型专为网络防御打造，在多项安全基准测试中达到业界领先水平。随着 AI 辅助网络攻击激增，传统防御手段已难以应对自动化攻击代理，Titanium 旨在提供超越通用模型的端到端安全性能。<…",
-      "pubDate": "2026-12-16T16:16:02.000Z",
+      "summary": "<p data-vmark=\"eecc\">IT之家 12 月 17 日消息，据投资界今日报道，理格万物（北京）科技有限公司发生工商变更，<strong>新增 Monolith 砺思资本、DeepSeek、红杉中国、逐际动力</strong>。</p><p data-vmark=\"7236\">同时，理格万物（北京）科技有限公司注册资本由 100 万人民币增至约…",
+      "pubDate": "2026-12-17T03:02:43.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1797435168000",
+      "id": "it之家-1797476295000",
       "region": "domestic",
-      "title": "消息称 OpenAI 上市前寻求扩大信贷额度，遭部分银行抵制",
-      "url": "https://www.ithome.com/1/043/180.htm",
+      "title": "圣诞节赶紧补觉吧！Anthropic 联合创始人预警：明年 AI 进化速度将暴涨 10 倍，马斯克点赞认同",
+      "url": "https://www.ithome.com/1/043/294.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"bf4e\">IT之家 12 月 16 日消息，据路透社今日援引知情人士消息，OpenAI 寻求在 IPO（首次公开募股）前获得更多信贷支持，<strong>但遭到部分银行抵制</strong>。</p><p data-vmark=\"3bf4\">两名知情人士透露，OpenAI 近几周已接洽多家银行，希望扩大循环信贷额度。该公司曾在…",
-      "pubDate": "2026-12-16T15:32:48.000Z",
+      "summary": "<p data-vmark=\"f9a4\">IT之家 12 月 17 日消息，全球首富埃隆 · 马斯克（Elon Musk）昨日（12 月 16 日）在 X 平台转发推文，赞同 Anthropic 联合创始人杰克 · 克拉克（Jack Clark）观点，<strong>认为 2027 年的 AI 发展速度将大幅加快。</strong></p><p style=…",
+      "pubDate": "2026-12-17T02:58:15.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "少数派-1797468009000",
+      "region": "domestic",
+      "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
+      "url": "https://sspai.com/post/120876",
+      "source": "少数派",
+      "summary": "字节跳动发布新款模型、微软推出多款小型 AI 模型等。<a href=\"https://sspai.com/post/120876\" target=\"_blank\">查看全文</a>",
+      "pubDate": "2026-12-17T00:40:09.000Z",
       "isFallback": false
     },
     {
@@ -44,57 +54,37 @@
       "summary": "",
       "pubDate": "2026-12-16T10:42:32.000Z",
       "isFallback": false
-    },
-    {
-      "id": "少数派-1797390503000",
-      "region": "domestic",
-      "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
-      "url": "https://sspai.com/post/118379",
-      "source": "少数派",
-      "summary": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。<a href=\"https://sspai.com/post/118379\" target=\"_blank\">查看全文</a>",
-      "pubDate": "2026-12-16T03:08:23.000Z",
-      "isFallback": false
     }
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1797451834000",
+      "id": "techcrunch-ai-1797469762000",
       "region": "abroad",
-      "title": "‘A Wake-Up Call’: The Jarring A.I. Safety Campaign That Has Parents Talking - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMVB4Y2VsR0ZrSWx6eWVlYmgxWmhhNFoyV0ZZY2lmUHJqT3BGcXN0U3ZHdTVOMDl2QTlFSlVOVE9Halpidy1zckp3R1BicGFLWEdzcjFYVTQwQzllNFV2ZDNmdWRkVnJ3V3dmX2tWYWtTajVrYjl4LUVZbmV1WnFoTEl2NWRNMlpjY053X2tJakVWY1hpMmY4SVFLby1ydw?oc=5",
-      "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNMVB4Y2VsR0ZrSWx6eWVlYmgxWmhhNFoyV0ZZY2lmUHJqT3BGcXN0U3ZHdTVOMDl2QTlFSlVOVE9Halpidy1zckp3R1BicGFLWEdzcjFYVTQwQzllNFV2ZD…",
-      "pubDate": "2026-12-16T20:10:34.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "google-news-ai-1797451680000",
-      "region": "abroad",
-      "title": "Google to allow schools to turn off AI tools in $1B FTC settlement - Politico",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXFQQ1htMEZPOWxnOGFSV2hZNUNXelg2X1lWNG9Samw2QUN4ZFpaRUpEdzUzV3Q3Q0pvaVRoMFhvYmUtSkdzWlVrWklPWGhuSGgwUnpITzZJd2tBUkprTHlNYkwtMThlYzA2V3RGSE9GcGdXaHRhc0gwRVdKMVM4UW9LQk5OOEU?oc=5",
-      "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXFQQ1htMEZPOWxnOGFSV2hZNUNXelg2X1lWNG9Samw2QUN4ZFpaRUpEdzUzV3Q3Q0pvaVRoMFhvYmUtSkdzWlVrWklPWGhuSGgwUnpITzZJd2tBUkprTH…",
-      "pubDate": "2026-12-16T20:08:00.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "techcrunch-ai-1797448414000",
-      "region": "abroad",
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-16T19:13:34.000Z",
+      "pubDate": "2026-12-17T01:09:22.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1797444000000",
+      "id": "techcrunch-ai-1797466918000",
       "region": "abroad",
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-16T18:00:00.000Z",
+      "pubDate": "2026-12-17T00:21:58.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "wired-ai-1797453900000",
+      "region": "abroad",
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+      "source": "Wired AI",
+      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+      "pubDate": "2026-12-16T20:45:00.000Z",
       "isFallback": false
     },
     {
@@ -105,6 +95,16 @@
       "source": "MIT Tech Review AI",
       "summary": "",
       "pubDate": "2026-12-16T14:00:00.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "mit-tech-review-ai-1797427800000",
+      "region": "abroad",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source": "MIT Tech Review AI",
+      "summary": "",
+      "pubDate": "2026-12-16T13:30:00.000Z",
       "isFallback": false
     }
   ]
