@@ -1,28 +1,28 @@
 {
   "meta": {
-    "date": "2026-12-18",
-    "updatedAt": "2026-12-18T02:29:38.950Z",
+    "date": "2026-12-19",
+    "updatedAt": "2026-12-18T16:49:51.911Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1797558734000",
+      "id": "it之家-1797606786000",
       "region": "domestic",
-      "title": "“性价比最高语音对语音模型”：Meta 发布 Muse Realtime Voice，支持中文、每小时 1.41 美元",
-      "url": "https://www.ithome.com/1/043/840.htm",
+      "title": "调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度",
+      "url": "https://www.ithome.com/1/044/340.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"4d4c\">IT之家 12 月 18 日消息，Meta 昨日（12 月 17 日）发布公告，宣布推出语音对语音模型 Muse Realtime Voice，<strong>主要服务用户与 AI 智能体进行流畅、富有表现力的实时对话，每小时成本约 1.41 美元<span class=\"exch-money-value\">（IT之…",
-      "pubDate": "2026-12-18T01:52:14.000Z",
+      "summary": "<p data-vmark=\"a474\">IT之家 12 月 18 日消息，据西班牙 IE 大学 17 日发布的《2026 年欧洲科技洞察》（European Tech Insights Report 2026）报告，<strong>92% 的欧洲受访者认为应主动放缓 AI 发展速度</strong>，先落地社会层面的保护措施；仅 8% 认为不应为保护措施牺…",
+      "pubDate": "2026-12-18T15:13:06.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1797557704000",
+      "id": "it之家-1797601015000",
       "region": "domestic",
-      "title": "工信部：加强电话卡入网风控和渠道管理，强化终端反诈防护能力，加快推进 AI 赋能反诈治理",
-      "url": "https://www.ithome.com/1/043/837.htm",
+      "title": "TCL：2026 年 Token 消耗量超 14 万亿，AI 设计的首款显示器面板已发布",
+      "url": "https://www.ithome.com/1/044/322.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"0824\">IT之家 12 月 18 日消息，工业和信息化部 12 月 17 日宣布召开信息通信行业电信网络诈骗前端治理工作会议，<strong>动员部署全行业扎实推进电信网络诈骗源头治理和综合治理工作</strong>。工业和信息化部党组成员、副部长余晓晖出席会议并讲话。</p><p data-vmark=\"3d14\">会议强…",
-      "pubDate": "2026-12-18T01:35:04.000Z",
+      "summary": "<p data-vmark=\"aaef\">IT之家 12 月 18 日消息，2026 TCL 全球技术创新大会（TIC2026）今日在广州举办。</p><p data-vmark=\"edc9\">TCL 披露，目前已上线超 1 万个 AI Agent，<strong>实现全流程 AI 渗透率超 30%</strong>，培养约 2000 名 AI 人才，<st…",
+      "pubDate": "2026-12-18T13:36:55.000Z",
       "isFallback": false
     },
     {
@@ -58,53 +58,53 @@
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1797559500000",
+      "id": "google-news-ai-1797612277000",
       "region": "abroad",
-      "title": "Utilities Used to Be Safe in a Sell-Off. AI Changed That. Here's What Income Investors Should Know. - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQckhHcFkxNGNYVnVWSWRPbW92RTVyZGo0eWVCVTNjaXlkb3UyYkVhS24zcEdCOTJ4MXhxMk9EWmdTZlhvc1BZYV9iRnY1NGNGbENqZXU0bmdyWnlGVnI2eWNJMllnTElTQ0Z2UV9sNXVYVkl4Y09XaTFWUHFJTWxLS19nZU9VZUNRcmhYWkQzZGJGcVRITE5MUy1XcXFHWmJSUFMxUkFXYTYyU0EzaW0w?oc=5",
+      "title": "Niner Central earns recognition for human-centered AI strategy - Inside UNC Charlotte",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNFJ2RXRqZHhnN1gzSWdhdkxjMTVOQ2kxeE9GV1A4Y2NqZTBEOTFTT1NzUVdhWVQ4Q0tLSkdveGxYNzd5VWFlNl85VVRPWmczREcxOVpkRGs2dXNINkZGbHA1Y1h4WUlDLWhkYll6Q0NnbUlYMmdXY1pPM0t2TWZuM3lOYTJBTVVqYXU4Und5Sk1NSXhRTWZQd2k1RGFYVC1uVFJJdk5B?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQckhHcFkxNGNYVnVWSWRPbW92RTVyZGo0eWVCVTNjaXlkb3UyYkVhS24zcEdCOTJ4MXhxMk9EWmdTZlhvc1BZYV9iRnY1NGNGbENqZXU0bmdyWnlGVnI2eW…",
-      "pubDate": "2026-12-18T02:05:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPNFJ2RXRqZHhnN1gzSWdhdkxjMTVOQ2kxeE9GV1A4Y2NqZTBEOTFTT1NzUVdhWVQ4Q0tLSkdveGxYNzd5VWFlNl85VVRPWmczREcxOVpkRGs2dXNINkZGbH…",
+      "pubDate": "2026-12-18T16:44:37.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1797557760000",
+      "id": "google-news-ai-1797611730000",
       "region": "abroad",
-      "title": "Shopping online? How to avoid AI-powered scams - WILX",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOXBGXy11VzhCSUNLNnlYaWd4QkZBRzJzbWtBSFN0cXFCQlRyMFVhM0ZyV0RmOFFMU0FxNllVU213Z1Z0N1FRenB2WW9jX2RFdHh4d1BzM3ZrdXd1QjR0cl9meExSMHR3Y3NHOXdFNFIwOWFNRk5JTDFyWXFITzh3dQ?oc=5",
+      "title": "Flexible, modular, ‘headless’: the new AI stack - Sports Business Journal",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc1k4NF85ZmtfeHREVW9JdlgtWkJXeEViTHRnRWpqNEdhT2NxVVJkOEpRMlQ0WFpBNGlXQTlXdk9SMnB0RmcxbmFtM3VmVmhXTWRRVjBwTDdsc1pydk5Ca3dZUzRlemhLVGpsUTBiNHptaDd0Vk8xVURydWJ0eXNpZHhUM2FxS0d1a2FUZFdFOUlNUVVuV01COGhXTXJRTHlleEcw?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNOXBGXy11VzhCSUNLNnlYaWd4QkZBRzJzbWtBSFN0cXFCQlRyMFVhM0ZyV0RmOFFMU0FxNllVU213Z1Z0N1FRenB2WW9jX2RFdHh4d1BzM3ZrdXd1QjR0cl…",
-      "pubDate": "2026-12-18T01:36:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPc1k4NF85ZmtfeHREVW9JdlgtWkJXeEViTHRnRWpqNEdhT2NxVVJkOEpRMlQ0WFpBNGlXQTlXdk9SMnB0RmcxbmFtM3VmVmhXTWRRVjBwTDdsc1pydk5Ca3…",
+      "pubDate": "2026-12-18T16:35:30.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1797557545000",
+      "id": "techcrunch-ai-1797609600000",
       "region": "abroad",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-18T01:32:25.000Z",
+      "pubDate": "2026-12-18T16:00:00.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1797555720000",
+      "id": "wired-ai-1797609600000",
       "region": "abroad",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "source": "TechCrunch AI",
-      "summary": "",
-      "pubDate": "2026-12-18T01:02:00.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "wired-ai-1797542382000",
-      "region": "abroad",
-      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-      "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
       "source": "Wired AI",
-      "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ question…",
-      "pubDate": "2026-12-17T21:19:42.000Z",
+      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+      "pubDate": "2026-12-18T16:00:00.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "wired-ai-1797595200000",
+      "region": "abroad",
+      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+      "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+      "source": "Wired AI",
+      "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base conti…",
+      "pubDate": "2026-12-18T12:00:00.000Z",
       "isFallback": false
     }
   ]
