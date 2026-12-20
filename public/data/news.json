@@ -1,28 +1,28 @@
 {
   "meta": {
-    "date": "2026-12-20",
-    "updatedAt": "2026-12-20T01:59:42.547Z",
+    "date": "2026-12-21",
+    "updatedAt": "2026-12-20T16:13:14.649Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1797728811000",
+      "id": "it之家-1797777904000",
       "region": "domestic",
-      "title": "Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置",
-      "url": "https://www.ithome.com/1/044/664.htm",
+      "title": "Anthropic 宣布限制 AI 研究后，英伟达官号发文称“试图限制研究让我们感到困惑”",
+      "url": "https://www.ithome.com/1/044/836.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"81dc\">IT之家 12 月 20 日消息，Perplexity 本周推出了面向 Mac 用户的 AI 编程智能体 Perplexity for Engineering，同时为 Perplexity Mac 应用新增项目、技能及连接器导入功能，支持从 OpenAI Codex 和 Anthropic Claude Code 迁…",
-      "pubDate": "2026-12-20T01:06:51.000Z",
+      "summary": "<p data-vmark=\"f47e\">IT之家 12 月 20 日消息，<strong>英伟达官方 X 平台账号“NVIDIA AI”今日发文称：“试图限制研究让我们感到困惑”</strong>，并配上公司 CEO 黄仁勋此前的受访视频。</p><p style=\"text-align: center;\" data-vmark=\"301e\"><img s…",
+      "pubDate": "2026-12-20T14:45:04.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1797726804000",
+      "id": "it之家-1797772535000",
       "region": "domestic",
-      "title": "OpenAI 发现更多开发者利用 Codex 接管科研设计决策，多数场合 AI 却未主动告知人类重要调整",
-      "url": "https://www.ithome.com/1/044/660.htm",
+      "title": "印度拟规范未成年人使用社交媒体，要求平台关闭推荐算法",
+      "url": "https://www.ithome.com/1/044/825.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"18d1\">IT之家 12 月 20 日消息，OpenAI 近日公布的一项内部研究显示，其 AI 智能体正在科研工作中承担越来越多的设计决策任务，但负责监督的研究人员却越来越难以全面掌握这些决策。</p><p data-vmark=\"8e25\">数据显示，OpenAI 的 Codex 编程智能体在 2026 年 11 月作出的设…",
-      "pubDate": "2026-12-20T00:33:24.000Z",
+      "summary": "<p data-vmark=\"5cdd\">IT之家 12 月 20 日消息，当地时间 12 月 18 日，据路透社报道，印度国家儿童权益保护委员会发布一份指导方针草案，提出针对儿童社交媒体算法及人工智能聊天机器人的限制措施，并面向公众征求意见。</p><p data-vmark=\"3c4d\">该草案并未直接实施“禁令”，但若最终通过，可能迫使包括 Meta …",
+      "pubDate": "2026-12-20T13:15:35.000Z",
       "isFallback": false
     },
     {
@@ -58,23 +58,43 @@
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1797730800000",
+      "id": "google-news-ai-1797783081000",
       "region": "abroad",
-      "title": "FAA officials push for AI to take over some air traffic controller duties - WSAZ",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOVhEbGFJSU1GcG93WDZud2hCN2IxSDEwV3NRZHJFZ2R5Z1ZpNzBhNTN3RGhtRnJsb09DaFFQcHpBZEdMWmZSSkJjeS15eXliS1dMUXU4OFhUZ0JpWXlzeTNJR2RWRk1xWWFlWHh1U2tVNjRoUUxtWEVZT0JFZVhWN2VISlNHMHZUY0RnMXN4TF9FM2UxUHZLazJOWmhNNHhJ0gG0AUFVX3lxTE50dnBfd2hMb0JlQXRHSUdzUHVBdkk5ZDFLaURxVVdYb0hMNFBmZEhaMmtCc1ZhaFoxN3RRd21LRHp5WC1qTFNKdE1DLTdqdWVKYnZSOGlQUzhmeDdYa0hKcUdmVjItYlNPRzljRXdRVUNlUWlBdVEwMXhIb3dMaGJxLUZCVGt1aEhxTE15d0FhdllheC1YdER1MjdxYzRwektIOGhMNDJoUV9ZRXhsUXdwc1RHVw?oc=5",
+      "title": "Opinion | The internet can’t survive on AI summaries alone - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1UzTVlvN3huOWJPZEpqLUdydFdSSm1QcW10ZGZEYmx6RmNUWmRrN1N4Q1paLW82eS1La1RvaUdWa0hvLVFjSUVWZVhydTAzT1NmemsxNXRpTHF2Z2xDWFNudV83V19sbjYzNTRPRUpTVFhtejU3RER4U3c5REJURGtTMXpkdDhJXzhOdjVvMG1KLWdHNHVrWmdRSldILUQyNngxWHpIUWo?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQOVhEbGFJSU1GcG93WDZud2hCN2IxSDEwV3NRZHJFZ2R5Z1ZpNzBhNTN3RGhtRnJsb09DaFFQcHpBZEdMWmZSSkJjeS15eXliS1dMUXU4OFhUZ0JpWXlzeT…",
-      "pubDate": "2026-12-20T01:40:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1UzTVlvN3huOWJPZEpqLUdydFdSSm1QcW10ZGZEYmx6RmNUWmRrN1N4Q1paLW82eS1La1RvaUdWa0hvLVFjSUVWZVhydTAzT1NmemsxNXRpTHF2Z2xDWF…",
+      "pubDate": "2026-12-20T16:11:21.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1797730617000",
+      "id": "techcrunch-ai-1797783000000",
       "region": "abroad",
-      "title": "FIU uses artificial intelligence to advance medicine and research - NewsNation",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN09DYmhwMVVsVE5IOFpPQlR4dVJ1SGUycUpOb1JrYW9Renk5TzdrTkZ3N0Y5QUUwb1dMRU43dzFDS0tBNEczLURtaVVqaktuWEgwb3J4b21HdGlfaVpEclVWWHhtZXZZRWZKRVJ0REZ6QVI4U21Jd3hBaFpRZEZDSFVWSVBmUFhabVlWVjlMRVIzQVVZUEtFYmFzS2pRNjloZU9LaS1pWWRZZWhvSko4TGdCcl9wTk53QlRsb1Jn0gHDAUFVX3lxTE15UWtldlJUOVQ5ZFY1c1E1anMtV3JaRUpzWVFxMXB1dnNueHh2aFY3RDkzak00ZVdQQWZSb1E1RjR0ekVOMHdBZHZiVGZhNFNkd2szOWdIblFhdHBjdm81dHZlZDV2NVNGdGsyRTJWVHFWeXNORVJSRkxUX1hXYkdOX09POHZ5YU1UQ2FuM0hIRUp4aUlyT09TbG1UNVE1d01fMm1sOEtHZldZbGY3QVo5RU5vbTdpQ25qYWliQ3Q0dVQ1aw?oc=5",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch AI",
+      "summary": "",
+      "pubDate": "2026-12-20T16:10:00.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "google-news-ai-1797782726000",
+      "region": "abroad",
+      "title": "Ellenville Police Department details policy around AI for communication - Daily Freeman",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM1ZBbjRUdFltbjVGb1Y2RmJDRng3YmtuNHlrUWdEMTZ5ZFlrRk1OMUJ5eUV6V0hLQXFtZW5ZOFpDX0VnYUFuRFFjSURLdkRyd2MtWE9zSVB0MUVmamN0cjNvaVJSazZPbGd5OVYzbXlSRTE0QnVUUXRSRjBVWk9EQ09zYmZhRGJlT29RUWJNaUJsZ2t0aXlVMjZLRWkyYWdOTm85U1FidGotYlhQdUdDOEln?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPN09DYmhwMVVsVE5IOFpPQlR4dVJ1SGUycUpOb1JrYW9Renk5TzdrTkZ3N0Y5QUUwb1dMRU43dzFDS0tBNEczLURtaVVqaktuWEgwb3J4b21HdGlfaVpEcl…",
-      "pubDate": "2026-12-20T01:36:57.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPM1ZBbjRUdFltbjVGb1Y2RmJDRng3YmtuNHlrUWdEMTZ5ZFlrRk1OMUJ5eUV6V0hLQXFtZW5ZOFpDX0VnYUFuRFFjSURLdkRyd2MtWE9zSVB0MUVmamN0cj…",
+      "pubDate": "2026-12-20T16:05:26.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "wired-ai-1797762600000",
+      "region": "abroad",
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "source": "Wired AI",
+      "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+      "pubDate": "2026-12-20T10:30:00.000Z",
       "isFallback": false
     },
     {
@@ -85,26 +105,6 @@
       "source": "TechCrunch AI",
       "summary": "",
       "pubDate": "2026-12-19T20:43:28.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "techcrunch-ai-1797710757000",
-      "region": "abroad",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "source": "TechCrunch AI",
-      "summary": "",
-      "pubDate": "2026-12-19T20:05:57.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "wired-ai-1797685200000",
-      "region": "abroad",
-      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-      "source": "Wired AI",
-      "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possib…",
-      "pubDate": "2026-12-19T13:00:00.000Z",
       "isFallback": false
     }
   ]
