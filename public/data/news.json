@@ -1,90 +1,100 @@
 {
   "meta": {
     "date": "2026-12-21",
-    "updatedAt": "2026-12-20T16:13:14.649Z",
+    "updatedAt": "2026-12-21T02:20:05.416Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1797777904000",
+      "id": "it之家-1797816993000",
       "region": "domestic",
-      "title": "Anthropic 宣布限制 AI 研究后，英伟达官号发文称“试图限制研究让我们感到困惑”",
-      "url": "https://www.ithome.com/1/044/836.htm",
+      "title": "AI 计算领域首例：Anthropic 贴息支持数据中心“房东”Terawulf 建设债券",
+      "url": "https://www.ithome.com/1/044/889.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"f47e\">IT之家 12 月 20 日消息，<strong>英伟达官方 X 平台账号“NVIDIA AI”今日发文称：“试图限制研究让我们感到困惑”</strong>，并配上公司 CEO 黄仁勋此前的受访视频。</p><p style=\"text-align: center;\" data-vmark=\"301e\"><img s…",
-      "pubDate": "2026-12-20T14:45:04.000Z",
+      "summary": "<p data-vmark=\"a4dd\">IT之家 12 月 21 日消息，参考彭博社、The Crypto Times 上周报道，<strong>Anthropic 为 Terawulf 的一项债券发行提供贴息支持</strong>，以降低其数据中心“房东”的利息支出，<strong>此举创 AI 计算领域先河</strong>。</p><p data-v…",
+      "pubDate": "2026-12-21T01:36:33.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1797772535000",
+      "id": "it之家-1797816639000",
       "region": "domestic",
-      "title": "印度拟规范未成年人使用社交媒体，要求平台关闭推荐算法",
-      "url": "https://www.ithome.com/1/044/825.htm",
+      "title": "AI 算命在印度走红：占星应用下载量突破 1.9 亿次，首次超过约会应用",
+      "url": "https://www.ithome.com/1/044/885.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"5cdd\">IT之家 12 月 20 日消息，当地时间 12 月 18 日，据路透社报道，印度国家儿童权益保护委员会发布一份指导方针草案，提出针对儿童社交媒体算法及人工智能聊天机器人的限制措施，并面向公众征求意见。</p><p data-vmark=\"3c4d\">该草案并未直接实施“禁令”，但若最终通过，可能迫使包括 Meta …",
-      "pubDate": "2026-12-20T13:15:35.000Z",
+      "summary": "<p data-vmark=\"0190\">IT之家 12 月 21 日消息，今年，印度占星类应用迎来爆发式增长，下载量首次超过约会类应用。随着线上算命日益流行，占星也成为人工智能走进消费者日常生活的又一途径。</p><p style=\"text-align: center;\" data-vmark=\"3f37\"><img src=\"https://img.i…",
+      "pubDate": "2026-12-21T01:30:39.000Z",
       "isFallback": false
     },
     {
-      "id": "量子位-1797695948000",
+      "id": "少数派-1797808300000",
       "region": "domestic",
-      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
-      "url": "https://www.qbitai.com/2026/12/518011.html",
-      "source": "量子位",
-      "summary": "",
-      "pubDate": "2026-12-19T15:59:08.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "量子位-1797695804000",
-      "region": "domestic",
-      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
-      "url": "https://www.qbitai.com/2026/12/518009.html",
-      "source": "量子位",
-      "summary": "",
-      "pubDate": "2026-12-19T15:56:44.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "少数派-1797554842000",
-      "region": "domestic",
-      "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
-      "url": "https://sspai.com/post/120954",
+      "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+      "url": "https://sspai.com/post/121121",
       "source": "少数派",
-      "summary": "Anthropic 与 Arm 合作推进 MHS 标准、一加发布 Turbo 7 系列等。<a href=\"https://sspai.com/post/120954\" target=\"_blank\">查看全文</a>",
-      "pubDate": "2026-12-18T00:47:22.000Z",
+      "summary": "<p>Anthropic 宣布扩大 Claude 安全限制</p><p>尊界制动踏板支架断裂事件通报调查结果，厂商启动召回</p><p>OpenAI 融资受阻</p><p>谷歌限制未登录用户查看前三页搜索结果</p><p>1Password 被假面试者植入恶意代码导致数据泄漏</p><p>苹果对中国大陆账号换区施加频率限制</p><p>看看就行的简讯</p>…",
+      "pubDate": "2026-12-20T23:11:40.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "量子位-1797772875000",
+      "region": "domestic",
+      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/518200.html",
+      "source": "量子位",
+      "summary": "",
+      "pubDate": "2026-12-20T13:21:15.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "量子位-1797772209000",
+      "region": "domestic",
+      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+      "url": "https://www.qbitai.com/2026/12/518186.html",
+      "source": "量子位",
+      "summary": "",
+      "pubDate": "2026-12-20T13:10:09.000Z",
       "isFallback": false
     }
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1797783081000",
+      "id": "google-news-ai-1797818460000",
       "region": "abroad",
-      "title": "Opinion | The internet can’t survive on AI summaries alone - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1UzTVlvN3huOWJPZEpqLUdydFdSSm1QcW10ZGZEYmx6RmNUWmRrN1N4Q1paLW82eS1La1RvaUdWa0hvLVFjSUVWZVhydTAzT1NmemsxNXRpTHF2Z2xDWFNudV83V19sbjYzNTRPRUpTVFhtejU3RER4U3c5REJURGtTMXpkdDhJXzhOdjVvMG1KLWdHNHVrWmdRSldILUQyNngxWHpIUWo?oc=5",
+      "title": "Walmart, Amazon warn about AI toys after mature-content concerns - KOAT",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQakpjMnAxSzhjZGZuc2F6YVVwWS1BMnlLMzBvRDB6V194OVIxTkRQTDNDU2J5X1F1MUN6aHVlZGtkRTk1N1pXSmhrX2hZTTE0YllIZUUxM25OeENpSnVObk9nTkxwZE5ScDRUNl91Yi1nenBzUG93eWFBd2tlUXFHQ1BjTE93N3N6eXdUanNPUFJpaFhnOXNLYnZ4SnlTUlJ4OERv?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1UzTVlvN3huOWJPZEpqLUdydFdSSm1QcW10ZGZEYmx6RmNUWmRrN1N4Q1paLW82eS1La1RvaUdWa0hvLVFjSUVWZVhydTAzT1NmemsxNXRpTHF2Z2xDWF…",
-      "pubDate": "2026-12-20T16:11:21.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQakpjMnAxSzhjZGZuc2F6YVVwWS1BMnlLMzBvRDB6V194OVIxTkRQTDNDU2J5X1F1MUN6aHVlZGtkRTk1N1pXSmhrX2hZTTE0YllIZUUxM25OeENpSnVObk…",
+      "pubDate": "2026-12-21T02:01:00.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1797783000000",
+      "id": "google-news-ai-1797818082000",
       "region": "abroad",
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+      "source": "Google News AI",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYW…",
+      "pubDate": "2026-12-21T01:54:42.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "techcrunch-ai-1797814800000",
+      "region": "abroad",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-20T16:10:00.000Z",
+      "pubDate": "2026-12-21T01:00:00.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1797782726000",
+      "id": "techcrunch-ai-1797803322000",
       "region": "abroad",
-      "title": "Ellenville Police Department details policy around AI for communication - Daily Freeman",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM1ZBbjRUdFltbjVGb1Y2RmJDRng3YmtuNHlrUWdEMTZ5ZFlrRk1OMUJ5eUV6V0hLQXFtZW5ZOFpDX0VnYUFuRFFjSURLdkRyd2MtWE9zSVB0MUVmamN0cjNvaVJSazZPbGd5OVYzbXlSRTE0QnVUUXRSRjBVWk9EQ09zYmZhRGJlT29RUWJNaUJsZ2t0aXlVMjZLRWkyYWdOTm85U1FidGotYlhQdUdDOEln?oc=5",
-      "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPM1ZBbjRUdFltbjVGb1Y2RmJDRng3YmtuNHlrUWdEMTZ5ZFlrRk1OMUJ5eUV6V0hLQXFtZW5ZOFpDX0VnYUFuRFFjSURLdkRyd2MtWE9zSVB0MUVmamN0cj…",
-      "pubDate": "2026-12-20T16:05:26.000Z",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch AI",
+      "summary": "",
+      "pubDate": "2026-12-20T21:48:42.000Z",
       "isFallback": false
     },
     {
@@ -95,16 +105,6 @@
       "source": "Wired AI",
       "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
       "pubDate": "2026-12-20T10:30:00.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "techcrunch-ai-1797713008000",
-      "region": "abroad",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "source": "TechCrunch AI",
-      "summary": "",
-      "pubDate": "2026-12-19T20:43:28.000Z",
       "isFallback": false
     }
   ]
