@@ -1,110 +1,110 @@
 {
   "meta": {
     "date": "2026-12-22",
-    "updatedAt": "2026-12-21T20:18:44.679Z",
+    "updatedAt": "2026-12-22T03:58:19.558Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "量子位-1797878553000",
+      "id": "it之家-1797909344000",
       "region": "domestic",
-      "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
-      "url": "https://www.qbitai.com/2026/12/518444.html",
+      "title": "12GB 显存 RTX 3060 显卡跑起 5520 亿参数 DeepSeek，借助 SSD 每秒生成 6 个 Token",
+      "url": "https://www.ithome.com/1/045/534.htm",
+      "source": "IT之家",
+      "summary": "<p data-vmark=\"d8c2\">IT之家 12 月 22 日消息，据外媒 Tom's Hardware 昨日报道，开源推理引擎 Magnitude 团队用一张 12GB 显存的英伟达 GeForce RTX 3060 显卡，搭配 32GB 内存和一块 PCIe 4.0 固态硬盘，<strong>在本地运行了拥有 5520 亿参数的 DeepSeek…",
+      "pubDate": "2026-12-22T03:15:44.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "it之家-1797908589000",
+      "region": "domestic",
+      "title": "纽约时报：英伟达黄仁勋被迫低调，其一手扶植的“开源 AI 军团”遭遇监管逆风",
+      "url": "https://www.ithome.com/1/045/529.htm",
+      "source": "IT之家",
+      "summary": "<p data-vmark=\"d078\">IT之家 12 月 22 日消息，《纽约时报》昨日（12 月 21 日）发布博文，指出英伟达在过去 1 年力挺开源模型，成为对抗 OpenAI 和 Anthropic 的重要力量，<strong>但由于黄仁勋的婚外情风波，导致全球 AI 市场竞争格局面临新一轮洗牌。</strong></p><p data-vmark…",
+      "pubDate": "2026-12-22T03:03:09.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "量子位-1797903794000",
+      "region": "domestic",
+      "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
+      "url": "https://www.qbitai.com/2026/12/518584.html",
       "source": "量子位",
       "summary": "",
-      "pubDate": "2026-12-21T18:42:33.000Z",
+      "pubDate": "2026-12-22T01:43:14.000Z",
       "isFallback": false
     },
     {
-      "id": "量子位-1797877578000",
+      "id": "量子位-1797903200000",
       "region": "domestic",
-      "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
-      "url": "https://www.qbitai.com/2026/12/518393.html",
+      "title": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
+      "url": "https://www.qbitai.com/2026/12/518576.html",
       "source": "量子位",
       "summary": "",
-      "pubDate": "2026-12-21T18:26:18.000Z",
+      "pubDate": "2026-12-22T01:33:20.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1797866879000",
+      "id": "少数派-1797898669000",
       "region": "domestic",
-      "title": "甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下",
-      "url": "https://www.ithome.com/1/045/412.htm",
-      "source": "IT之家",
-      "summary": "<p data-vmark=\"9ead\">IT之家 12 月 21 日消息，据美国《商业内幕》（Business Insider）12 月 21 日深度报道，在甲骨文从企业软件转向 AI 数据中心业务的过程中，部分高层目标将员工总数削减至 <strong>10 万人以下</strong>；联席 CEO Clay Magouyrk 多次向管理层表示，云计算业务…",
-      "pubDate": "2026-12-21T15:27:59.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "it之家-1797866208000",
-      "region": "domestic",
-      "title": "Meta 被指下载盗版书训练 AI 时为“安娜的档案”做种，上传约 82TiB 数据",
-      "url": "https://www.ithome.com/1/045/410.htm",
-      "source": "IT之家",
-      "summary": "<p data-vmark=\"34ed\">IT之家 12 月 21 日消息，据 TorrentFreak 报道，起诉 Meta 使用盗版书籍训练 Llama 人工智能模型的作者与出版商群体，已于上周在加利福尼亚州联邦法院提交简易判决动议。</p><p data-vmark=\"c727\">在关联案件中，原告方援引专家估算指控称，Meta 在通过 BitTorr…",
-      "pubDate": "2026-12-21T15:16:48.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "少数派-1797808300000",
-      "region": "domestic",
-      "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
-      "url": "https://sspai.com/post/121121",
+      "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+      "url": "https://sspai.com/post/121210",
       "source": "少数派",
-      "summary": "<p>Anthropic 宣布扩大 Claude 安全限制</p><p>尊界制动踏板支架断裂事件通报调查结果，厂商启动召回</p><p>OpenAI 融资受阻</p><p>谷歌限制未登录用户查看前三页搜索结果</p><p>1Password 被假面试者植入恶意代码导致数据泄漏</p><p>苹果对中国大陆账号换区施加频率限制</p><p>看看就行的简讯</p>…",
-      "pubDate": "2026-12-20T23:11:40.000Z",
+      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ...<a href=\"https://sspai.com/post/121210\" target=\"_blank\">查看全文</a>",
+      "pubDate": "2026-12-22T00:17:49.000Z",
       "isFallback": false
     }
   ],
   "abroad": [
     {
-      "id": "techcrunch-ai-1797884087000",
+      "id": "google-news-ai-1797911335000",
       "region": "abroad",
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "title": "China's securities regulator vows to step up efforts against AI risks, state media says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYThtRzVFWEl0UFNIOTRkdHFONmIxQWlYaG9YTk1wUTRYMWN3NHA3bWhWSGU2UjdkSmhpQm1acXgtQ1M2aWczbUVocGJSTGlKSVpIRTNnUkl3OE5tNlhLSlNGSFVIQkdSZ1FTQXVTWVF2LXVXTy03VktlclhfNlFxaUFmdkhKN19kbHZrREgzem9qa0VIX3VXSWhScFdtYmZteEhyc29TX3dIZFA0aElmV2dNdjhGWE9xMjFQM2JBaVBuaVpmZ3VnSEdR?oc=5",
+      "source": "Google News AI",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPYThtRzVFWEl0UFNIOTRkdHFONmIxQWlYaG9YTk1wUTRYMWN3NHA3bWhWSGU2UjdkSmhpQm1acXgtQ1M2aWczbUVocGJSTGlKSVpIRTNnUkl3OE5tNlhLSl…",
+      "pubDate": "2026-12-22T03:48:55.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "google-news-ai-1797911100000",
+      "region": "abroad",
+      "title": "Can Google win the AI race without killing its cash cow? (NPR+) : Planet Money - NPR",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUk0tcFctcGNHcFV1VkFtMkNBYk93UXM0ZEVVd29HTzhsRUVwb1c2M21IRGgtaU1OemhpZ2pvRkdpMU53X1RsZXJuYVFxZ3VleFNIcVdCM0xxaHh1NERlanU0QWFLcEFJQWllclBLaFVWMmtvWmZwOERmMThEemlzdWRabDNCa0pvaTdTNHlxZlhFLWZXVEZZd0Q4bnZtbGxmMmVkT05pYw?oc=5",
+      "source": "Google News AI",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPUk0tcFctcGNHcFV1VkFtMkNBYk93UXM0ZEVVd29HTzhsRUVwb1c2M21IRGgtaU1OemhpZ2pvRkdpMU53X1RsZXJuYVFxZ3VleFNIcVdCM0xxaHh1NERlan…",
+      "pubDate": "2026-12-22T03:45:00.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "techcrunch-ai-1797890148000",
+      "region": "abroad",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-21T20:14:47.000Z",
+      "pubDate": "2026-12-21T21:55:48.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1797883924000",
+      "id": "wired-ai-1797889958000",
       "region": "abroad",
-      "title": "AI Cocktail Machine: A Symptom of Joy Stolen From the World - HackerNoon",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSHBud1NhdjE5X0ZrWnhVZmNCMEtveFJZMFhuRmE2dm1VT1ZLMEktMDdoNDlSSWVuTi1kR0ExTDZJN3gzQ0hqbldTM1pHc2VOWUpFUm9lbllocW1JZHkwTUUzN3VnT1UxdmdxcGtXQkV4Qm9ieTBRODVpdzgwUlY2NWRwWFIydGlX?oc=5",
-      "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSHBud1NhdjE5X0ZrWnhVZmNCMEtveFJZMFhuRmE2dm1VT1ZLMEktMDdoNDlSSWVuTi1kR0ExTDZJN3gzQ0hqbldTM1pHc2VOWUpFUm9lbllocW1JZHkwTU…",
-      "pubDate": "2026-12-21T20:12:04.000Z",
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "source": "Wired AI",
+      "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+      "pubDate": "2026-12-21T21:52:38.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1797883920000",
+      "id": "techcrunch-ai-1797888940000",
       "region": "abroad",
-      "title": "AI Pushes Cybersecurity to a Boiling Point - Next Big Teng",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rc05OY2YzN21YekI3RnNvSFhXYWh0cWlSVW5idDFrMGYtR0RtS3Yzc1lmRi1RVURmZGNvY18xLVYwaUNjNUR4MGlFV0tSb2dHRm5POHdKNzY1clRISFhLVUpkenQ4aHpTN2x0VUJQcVJZQjAzRjFpZlMwaw?oc=5",
-      "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1rc05OY2YzN21YekI3RnNvSFhXYWh0cWlSVW5idDFrMGYtR0RtS3Yzc1lmRi1RVURmZGNvY18xLVYwaUNjNUR4MGlFV0tSb2dHRm5POHdKNzY1clRISFhLVU…",
-      "pubDate": "2026-12-21T20:12:00.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "techcrunch-ai-1797881400000",
-      "region": "abroad",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-21T19:30:00.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "mit-tech-review-ai-1797881201000",
-      "region": "abroad",
-      "title": "Why biologists sense an AI reckoning ahead",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "source": "MIT Tech Review AI",
-      "summary": "",
-      "pubDate": "2026-12-21T19:26:41.000Z",
+      "pubDate": "2026-12-21T21:35:40.000Z",
       "isFallback": false
     }
   ]
