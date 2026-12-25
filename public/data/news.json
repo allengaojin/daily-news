@@ -1,28 +1,48 @@
 {
   "meta": {
     "date": "2026-12-25",
-    "updatedAt": "2026-12-24T17:49:39.172Z",
+    "updatedAt": "2026-12-25T03:13:22.737Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1798129024000",
+      "id": "it之家-1798165475000",
       "region": "domestic",
-      "title": "高架飙车 189km/h？一男子为博流量使用 AI 合成视频被查",
-      "url": "https://www.ithome.com/1/047/239.htm",
+      "title": "日本翻译公司下达“工作禁令”：除了 3 类事，其他全归 AI",
+      "url": "https://www.ithome.com/1/047/309.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"df9e\">IT之家 12 月 25 日消息，据央视新闻报道，近日，江苏淮安交警接到线索，一段“车辆在江苏淮安高架快速路上飙车”的视频，正在网络平台传播。接到举报后，民警立即对该视频开展研判核查。</p><p data-vmark=\"1e73\" style=\"text-align: center;\"><img src=\"http…",
-      "pubDate": "2026-12-24T16:17:04.000Z",
+      "summary": "<p data-vmark=\"b5fe\">IT之家 12 月 25 日消息，科技媒体 Business Insider 最新报道称，总部位于东京的翻译公司 MetaReal 于当地时间 12 月 23 日星期二发布“工作禁令”，要求除三类工作外，其余一律交给 AI。</p><p data-vmark=\"7f58\">IT之家援引博文介绍，根据规定，员工只能从事…",
+      "pubDate": "2026-12-25T02:24:35.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1798127710000",
+      "id": "it之家-1798164985000",
       "region": "domestic",
-      "title": "华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路",
-      "url": "https://www.ithome.com/1/047/237.htm",
+      "title": "国家算力互联互通区域（福建）节点启动试运行：已接入 15 个算力中心、汇聚智能算力 3.8EFLOPS",
+      "url": "https://www.ithome.com/1/047/306.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"1868\">IT之家 12 月 24 日消息，据华为计算官方公众号消息，潞晨科技联合昇腾发布基于 Colossal-AI 的物理 AI 高效训练解决方案，实现了国内算力平台上从世界模型适配、分布式训练、算子优化、精度验证到闭环仿真评测的<strong>全链路打通</strong>。</p><p data-vmark=\"bfa7\"…",
-      "pubDate": "2026-12-24T15:55:10.000Z",
+      "summary": "<p data-vmark=\"0b24\">IT之家 12 月 25 日消息，据福建省人民政府办公厅旗下“中国福建”公众号，国家算力互联互通区域（福建）节点于 12 月 23 日在福建省“人工智能 + 信息通信”创新发展交流活动上正式启动试运行。</p><p data-vmark=\"5135\">据介绍，国家算力互联互通区域（福建）节点严格对照国家标准，落实工信…",
+      "pubDate": "2026-12-25T02:16:25.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "量子位-1798161195000",
+      "region": "domestic",
+      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+      "url": "https://www.qbitai.com/2026/12/519354.html",
+      "source": "量子位",
+      "summary": "",
+      "pubDate": "2026-12-25T01:13:15.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "少数派-1798159743000",
+      "region": "domestic",
+      "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+      "url": "https://sspai.com/post/121513",
+      "source": "少数派",
+      "summary": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等<a href=\"https://sspai.com/post/121513\" target=\"_blank\">查看全文</a>",
+      "pubDate": "2026-12-25T00:49:03.000Z",
       "isFallback": false
     },
     {
@@ -34,47 +54,37 @@
       "summary": "",
       "pubDate": "2026-12-24T10:35:52.000Z",
       "isFallback": false
-    },
-    {
-      "id": "量子位-1798105588000",
-      "region": "domestic",
-      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
-      "url": "https://www.qbitai.com/2026/12/519324.html",
-      "source": "量子位",
-      "summary": "",
-      "pubDate": "2026-12-24T09:46:28.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "少数派-1798081682000",
-      "region": "domestic",
-      "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
-      "url": "https://sspai.com/post/121024",
-      "source": "少数派",
-      "summary": "祝你能找到内心当中的平和与安宁。<a href=\"https://sspai.com/post/121024\" target=\"_blank\">查看全文</a>",
-      "pubDate": "2026-12-24T03:08:02.000Z",
-      "isFallback": false
     }
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1798134208000",
+      "id": "google-news-ai-1798165384000",
       "region": "abroad",
-      "title": "ByteDance AI Chief Set to Leave 2 Weeks After CEO Takes Over Division - PYMNTS.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSFYxTXZWaHdwb2tYcEtaTUdCWWxnUGIyOWp2TERCbVZUZ1pOSHhRNnNTRFh5STZOUEVSbUdWajdETVZLTjk5ZTd2M1BhTjNXY1FTQ1dMYW5KQk9VcGFpaEVVYVdSUlBabENsVTVxOE1IODg4MmdKbFhaZk45VDJpeWxYcng2VWNITVM5NUlrMUI3QnBUZHpWbjJWejR1MGVkbjUtaG9WcWtsYjN2d250Tmc4R1dJOEpFOTVTbg?oc=5",
+      "title": "Orlando Health acknowledges ‘AI-enabled’ cyberattack on health system - Orlando Sentinel",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYXVEMUJxSmwyUjhnczlBanExVW9GU1FfVkZOXy01QW1BaTZzV3ZnWThHdmpDQmd1Zl9aUkNqRC1PZWJDYldHTFZZT1ZNVGJyR2ZfTUFfa19kdVRCNW1LczVaNFpBU0QtY09OYWhUNzdtQWQ2ZG41Smo0eHZ3VS1naGNpUm1LdnNfUlFmQ3NYZDEzNTdUVUl6UDRPS1FJUXNTdUZIRVZSSkIyZ0xiY1BLag?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOSFYxTXZWaHdwb2tYcEtaTUdCWWxnUGIyOWp2TERCbVZUZ1pOSHhRNnNTRFh5STZOUEVSbUdWajdETVZLTjk5ZTd2M1BhTjNXY1FTQ1dMYW5KQk9VcGFpaE…",
-      "pubDate": "2026-12-24T17:43:28.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPYXVEMUJxSmwyUjhnczlBanExVW9GU1FfVkZOXy01QW1BaTZzV3ZnWThHdmpDQmd1Zl9aUkNqRC1PZWJDYldHTFZZT1ZNVGJyR2ZfTUFfa19kdVRCNW1Lcz…",
+      "pubDate": "2026-12-25T02:23:04.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1798133594000",
+      "id": "google-news-ai-1798165058000",
       "region": "abroad",
-      "title": "Concern over growing AI cyberattack threats - ABC7 New York",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjVlR6SkZwQ3FqWXZBRks1SG0ycXJtaWpiR3dORGZleW5GQUg3UEx6b1pubGRFa3BuWjZjeThBdTVCZFIwOHpJbDRtLXB3Mnc?oc=5",
+      "title": "Meta Staff Knew AI Cuts Publisher Traffic: 0.24% Cited - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONG1Qc3JUZXlJdktlTXJIcGtId1lvOEtpTWJITGtlNi11a3puMWhWdnFzaHJxTjBCR0dzMnEzVnlLdW5oZUU2V1ZJb2hsWG9OSGlJQjRRLWhlWXp0ejEzSDA2bnZlWG1WdEp4ZDJPTlU4dXE0bmRxX3p3UTlMcEk2dWxwdjdpMHV3NzM1dEtaNDFSMTZ1N25UQw?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjVlR6SkZwQ3FqWXZBRks1SG0ycXJtaWpiR3dORGZleW5GQUg3UEx6b1pubGRFa3BuWjZjeThBdTVCZFIwOHpJbDRtLXB3Mnc?oc=5\" target=\"_blank\">…",
-      "pubDate": "2026-12-24T17:33:14.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxONG1Qc3JUZXlJdktlTXJIcGtId1lvOEtpTWJITGtlNi11a3puMWhWdnFzaHJxTjBCR0dzMnEzVnlLdW5oZUU2V1ZJb2hsWG9OSGlJQjRRLWhlWXp0ejEzSD…",
+      "pubDate": "2026-12-25T02:17:38.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "techcrunch-ai-1798151562000",
+      "region": "abroad",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch AI",
+      "summary": "",
+      "pubDate": "2026-12-24T22:32:42.000Z",
       "isFallback": false
     },
     {
@@ -85,16 +95,6 @@
       "source": "TechCrunch AI",
       "summary": "",
       "pubDate": "2026-12-24T16:01:28.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "techcrunch-ai-1798124400000",
-      "region": "abroad",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch AI",
-      "summary": "",
-      "pubDate": "2026-12-24T15:00:00.000Z",
       "isFallback": false
     },
     {
