@@ -1,48 +1,48 @@
 {
   "meta": {
     "date": "2026-12-26",
-    "updatedAt": "2026-12-25T17:50:43.669Z",
+    "updatedAt": "2026-12-26T03:07:49.832Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1798212332000",
+      "id": "it之家-1798252974000",
       "region": "domestic",
-      "title": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
-      "url": "https://www.ithome.com/1/047/762.htm",
+      "title": "未发布游戏被 Claude AI 约 20 分钟复刻，开发者称“非常沮丧和焦虑”",
+      "url": "https://www.ithome.com/1/047/811.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"db8d\">IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。</p><p data-vmark=\"a8c4\">由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归…",
-      "pubDate": "2026-12-25T15:25:32.000Z",
+      "summary": "<p data-vmark=\"67df\">IT之家 12 月 26 日消息，Kick 平台主播 Félix“xQc”Lengyel 在 12 月 21 日的直播中，使用 Claude 模型，<strong>在大约 20 分钟时间里，就复刻了一款尚未发布的独立游戏《Basement to the Sky》。</strong></p><p data-vmark=…",
+      "pubDate": "2026-12-26T02:42:54.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1798209990000",
+      "id": "it之家-1798251900000",
       "region": "domestic",
-      "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期",
-      "url": "https://www.ithome.com/1/047/753.htm",
+      "title": "坦言是噱头：AI 语音模型被塞入二维码，支持中文、扫一扫就能朗读",
+      "url": "https://www.ithome.com/1/047/808.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"f0f6\">IT之家 12 月 25 日消息，Perplexity 面向付费用户推出假期限时赠送活动，为其编程智能体提供 10 万点额外额度，价值约 1,000 美元<span class=\"exch-money-value\">（IT之家注：现汇率约合 6,689 元人民币）</span>。</p><p data-vmark=\"…",
-      "pubDate": "2026-12-25T14:46:30.000Z",
+      "summary": "<p data-vmark=\"4c6d\">IT之家 12 月 26 日消息，科技媒体 Tom's Hardware 昨日（12 月 25 日）发布博文，报道称尼泊尔 AI 团队 Ampixa Labs 展示了一项极限压缩实验，<strong>在单个二维码中塞入完整文本转语音（TTS）模型。</strong></p><p data-vmark=\"7dcd\">用…",
+      "pubDate": "2026-12-26T02:25:00.000Z",
       "isFallback": false
     },
     {
-      "id": "量子位-1798184034000",
+      "id": "量子位-1798250239000",
       "region": "domestic",
-      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-      "url": "https://www.qbitai.com/2026/12/519501.html",
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "url": "https://www.qbitai.com/2026/12/519593.html",
       "source": "量子位",
       "summary": "",
-      "pubDate": "2026-12-25T07:33:54.000Z",
+      "pubDate": "2026-12-26T01:57:19.000Z",
       "isFallback": false
     },
     {
-      "id": "量子位-1798183675000",
+      "id": "量子位-1798250006000",
       "region": "domestic",
-      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
-      "url": "https://www.qbitai.com/2026/12/519486.html",
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "url": "https://www.qbitai.com/2026/12/519541.html",
       "source": "量子位",
       "summary": "",
-      "pubDate": "2026-12-25T07:27:55.000Z",
+      "pubDate": "2026-12-26T01:53:26.000Z",
       "isFallback": false
     },
     {
@@ -58,23 +58,33 @@
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1798220819000",
+      "id": "google-news-ai-1798253006000",
       "region": "abroad",
-      "title": "Andreessen Horowitz funded makers of nudify apps, a watchdog says - The Next Web",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObEhPUWttQ0YxN0ZwcEVNUl91RXUzaDVvSEFZUjBmTmNZQ2ltU3pSTS1LXzIzQXEtX21DZVNUZWZzbmdmSUdfRmVaV1ZSUkNiZW9XQkRvWkFsalZJRVNaOFN2R21tZGlhbHVVRnFzZGRkRGVSQUl1cGJFVk9Ka2IzT0I5V2M5Z1Z4QXc?oc=5",
+      "title": "‘God GPT': SoCal priest plays AI-generated video during Christmas Eve homily - NBC Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbkVvWFQzM0VxdTJRNHQwbWNTUi1YeFVzSElYbmZJcUJkVzlfeHhzT0VEOENVX0dQRFh0bldLc0tVSi16MTNYZVVrd3IwY3VEcl8taC11aXVaQ3l6OHExaXNfYVphZzJxWmJkaHA2NVBja2ZRbmlFMWw4VzVDZ2JRN0RhanpTQ1lSVHVGY3hQR3hNRUhuVDFmMnB2NE0tQknSAacBQVVfeXFMUDdPenhQWVZoQmxaczF5RGRma204aS0yZHR0aHk5QlFqZ1RIcmFsckhCMS1UcktzeEVRdEFHNlRtRC1vS1dQQkt2UERUZ3c4YXRldHdPMFVoX0tGQy04aXNmdDZ4NGJoUmVXNzg0RDI5YjVPQ3lXaDhDbkdhNHpqWlZMU2FFRkdaZzF0dEJoYzg1UFN5a3pqMVp0c1FQdHIzRERkLTA4bjA?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxObEhPUWttQ0YxN0ZwcEVNUl91RXUzaDVvSEFZUjBmTmNZQ2ltU3pSTS1LXzIzQXEtX21DZVNUZWZzbmdmSUdfRmVaV1ZSUkNiZW9XQkRvWkFsalZJRVNaOF…",
-      "pubDate": "2026-12-25T17:46:59.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNbkVvWFQzM0VxdTJRNHQwbWNTUi1YeFVzSElYbmZJcUJkVzlfeHhzT0VEOENVX0dQRFh0bldLc0tVSi16MTNYZVVrd3IwY3VEcl8taC11aXVaQ3l6OHExaX…",
+      "pubDate": "2026-12-26T02:43:26.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1798219627000",
+      "id": "google-news-ai-1798252282000",
       "region": "abroad",
-      "title": "Christmas Open Thread: What Is Your Family Using AI For? - 404 Media",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcERuUURaOEtMdDE2TU9DUkl2M3hWUDVrU2NEZEJabWJYQ0tZZHROX3hocmFFRTJVemQ0RWJ5NjJXOFlveGFISnZtV1BjNzZWcjZCZEVwUHQ4bHRUSFpoekNmLTJVOGZ0OGF4b1FrbWZmNmtwNVlDbWJJWEQyZnBySUZFQk44dw?oc=5",
+      "title": "Serena Williams Shrugs Off AI Agent Backlash, Promises Fans More 'Programming' - Complex",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd1c0N0gzOS1NTkZjdENLVUZEV0pSLWl1RVlra01PeExhVWluQ3pkUHlITnJoN25PMnRxZjQ3cjQ1eFRKODVTLXY2YW1HS1lNZ3BoMUdCcFZ1NlBoSm5fdDJ6aXhoSTNCNXVYWEJyN3Q3WTdkVzlIY25PMExUQUE3bDY0bEtQc3QyNHhpYW9FX0NsZFR3NllZVk05aw?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNcERuUURaOEtMdDE2TU9DUkl2M3hWUDVrU2NEZEJabWJYQ0tZZHROX3hocmFFRTJVemQ0RWJ5NjJXOFlveGFISnZtV1BjNzZWcjZCZEVwUHQ4bHRUSFpoek…",
-      "pubDate": "2026-12-25T17:27:07.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPd1c0N0gzOS1NTkZjdENLVUZEV0pSLWl1RVlra01PeExhVWluQ3pkUHlITnJoN25PMnRxZjQ3cjQ1eFRKODVTLXY2YW1HS1lNZ3BoMUdCcFZ1NlBoSm5fdD…",
+      "pubDate": "2026-12-26T02:31:22.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "techcrunch-ai-1798241129000",
+      "region": "abroad",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch AI",
+      "summary": "",
+      "pubDate": "2026-12-25T23:25:29.000Z",
       "isFallback": false
     },
     {
@@ -85,16 +95,6 @@
       "source": "TechCrunch AI",
       "summary": "",
       "pubDate": "2026-12-24T22:32:42.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "techcrunch-ai-1798128088000",
-      "region": "abroad",
-      "title": "Why tech made us feel insane this year",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "source": "TechCrunch AI",
-      "summary": "",
-      "pubDate": "2026-12-24T16:01:28.000Z",
       "isFallback": false
     },
     {
