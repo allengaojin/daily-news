@@ -1,48 +1,48 @@
 {
   "meta": {
-    "date": "2026-12-26",
-    "updatedAt": "2026-12-26T03:07:49.832Z",
+    "date": "2026-12-27",
+    "updatedAt": "2026-12-26T16:53:39.761Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1798252974000",
+      "id": "it之家-1798297451000",
       "region": "domestic",
-      "title": "未发布游戏被 Claude AI 约 20 分钟复刻，开发者称“非常沮丧和焦虑”",
-      "url": "https://www.ithome.com/1/047/811.htm",
+      "title": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成",
+      "url": "https://www.ithome.com/1/047/989.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"67df\">IT之家 12 月 26 日消息，Kick 平台主播 Félix“xQc”Lengyel 在 12 月 21 日的直播中，使用 Claude 模型，<strong>在大约 20 分钟时间里，就复刻了一款尚未发布的独立游戏《Basement to the Sky》。</strong></p><p data-vmark=…",
-      "pubDate": "2026-12-26T02:42:54.000Z",
+      "summary": "<p data-vmark=\"75f6\">IT之家 12 月 26 日消息，据共同社 24 日报道称，卡普空社长辻本春弘在接受采访时强调，游戏中的角色设计、操作手感等<strong>创意性环节，应当由人类来完成</strong>。</p><p data-vmark=\"7b1b\">他表示，人工智能将主要用于检查错误等旨在提升业务效率的方面。</p><p dat…",
+      "pubDate": "2026-12-26T15:04:11.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1798251900000",
+      "id": "it之家-1798297392000",
       "region": "domestic",
-      "title": "坦言是噱头：AI 语音模型被塞入二维码，支持中文、扫一扫就能朗读",
-      "url": "https://www.ithome.com/1/047/808.htm",
+      "title": "华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能",
+      "url": "https://www.ithome.com/1/047/988.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"4c6d\">IT之家 12 月 26 日消息，科技媒体 Tom's Hardware 昨日（12 月 25 日）发布博文，报道称尼泊尔 AI 团队 Ampixa Labs 展示了一项极限压缩实验，<strong>在单个二维码中塞入完整文本转语音（TTS）模型。</strong></p><p data-vmark=\"7dcd\">用…",
-      "pubDate": "2026-12-26T02:25:00.000Z",
+      "summary": "<p data-vmark=\"5e1c\">IT之家 12 月 26 日消息，华为 Mate 90 Air 今日推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本，本次更新新增录屏批注功能，边录屏边批注更直观，同时“关怀和无障碍”新增“随选朗读”功能，轻触内容即可朗读。</p><h3 data-vmark=\"86fb\">IT之家整理如下：</h3>…",
+      "pubDate": "2026-12-26T15:03:12.000Z",
       "isFallback": false
     },
     {
-      "id": "量子位-1798250239000",
+      "id": "量子位-1798266711000",
       "region": "domestic",
-      "title": "Claude被发现偷删训练数据！A社也承认了",
-      "url": "https://www.qbitai.com/2026/12/519593.html",
+      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+      "url": "https://www.qbitai.com/2026/12/519664.html",
       "source": "量子位",
       "summary": "",
-      "pubDate": "2026-12-26T01:57:19.000Z",
+      "pubDate": "2026-12-26T06:31:51.000Z",
       "isFallback": false
     },
     {
-      "id": "量子位-1798250006000",
+      "id": "量子位-1798266313000",
       "region": "domestic",
-      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
-      "url": "https://www.qbitai.com/2026/12/519541.html",
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "url": "https://www.qbitai.com/2026/12/519644.html",
       "source": "量子位",
       "summary": "",
-      "pubDate": "2026-12-26T01:53:26.000Z",
+      "pubDate": "2026-12-26T06:25:13.000Z",
       "isFallback": false
     },
     {
@@ -58,23 +58,43 @@
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1798253006000",
+      "id": "google-news-ai-1798303800000",
       "region": "abroad",
-      "title": "‘God GPT': SoCal priest plays AI-generated video during Christmas Eve homily - NBC Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbkVvWFQzM0VxdTJRNHQwbWNTUi1YeFVzSElYbmZJcUJkVzlfeHhzT0VEOENVX0dQRFh0bldLc0tVSi16MTNYZVVrd3IwY3VEcl8taC11aXVaQ3l6OHExaXNfYVphZzJxWmJkaHA2NVBja2ZRbmlFMWw4VzVDZ2JRN0RhanpTQ1lSVHVGY3hQR3hNRUhuVDFmMnB2NE0tQknSAacBQVVfeXFMUDdPenhQWVZoQmxaczF5RGRma204aS0yZHR0aHk5QlFqZ1RIcmFsckhCMS1UcktzeEVRdEFHNlRtRC1vS1dQQkt2UERUZ3c4YXRldHdPMFVoX0tGQy04aXNmdDZ4NGJoUmVXNzg0RDI5YjVPQ3lXaDhDbkdhNHpqWlZMU2FFRkdaZzF0dEJoYzg1UFN5a3pqMVp0c1FQdHIzRERkLTA4bjA?oc=5",
+      "title": "Congress Considering Law to Illegalize AI Making Health Insurance Denials - Futurism",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSEhYS3hMMzF2bmxCcTBva1llcUlpNFJaNEhtRmxoaXRsUmtlR1hVWkpuVTctYjdoRk15bHc5V1lQRUpka0tWeEMyQk1zc282YVViRGFjQnNtdlNzVWZ1dXJYQ0tDMjJ0VS04VE5yZlhWN29mS05NMGt5dG9ROXJGT19fRjU5WVdzSmF2R2Z0SHVBTFlUbUE1bW9n?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNbkVvWFQzM0VxdTJRNHQwbWNTUi1YeFVzSElYbmZJcUJkVzlfeHhzT0VEOENVX0dQRFh0bldLc0tVSi16MTNYZVVrd3IwY3VEcl8taC11aXVaQ3l6OHExaX…",
-      "pubDate": "2026-12-26T02:43:26.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOSEhYS3hMMzF2bmxCcTBva1llcUlpNFJaNEhtRmxoaXRsUmtlR1hVWkpuVTctYjdoRk15bHc5V1lQRUpka0tWeEMyQk1zc282YVViRGFjQnNtdlNzVWZ1dX…",
+      "pubDate": "2026-12-26T16:50:00.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1798252282000",
+      "id": "google-news-ai-1798303176000",
       "region": "abroad",
-      "title": "Serena Williams Shrugs Off AI Agent Backlash, Promises Fans More 'Programming' - Complex",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd1c0N0gzOS1NTkZjdENLVUZEV0pSLWl1RVlra01PeExhVWluQ3pkUHlITnJoN25PMnRxZjQ3cjQ1eFRKODVTLXY2YW1HS1lNZ3BoMUdCcFZ1NlBoSm5fdDJ6aXhoSTNCNXVYWEJyN3Q3WTdkVzlIY25PMExUQUE3bDY0bEtQc3QyNHhpYW9FX0NsZFR3NllZVk05aw?oc=5",
+      "title": "Angels, AI, and the Rules Between Us - Classic City News",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oM2tyVVRkVVNFQ3c4bkhucWZGMWVpRGhVVnI4WkpyYWNrWlhUWE9pdU1zRHhMZXp5SmcyNFBzVVNSSDNtQnlRZzVTeUFVcFIzdGxjTjRWNlBqdkh0d3N1SWhZbDlxeG92alU2TVA2b1l6T2I5eHhKVUVPQQ?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPd1c0N0gzOS1NTkZjdENLVUZEV0pSLWl1RVlra01PeExhVWluQ3pkUHlITnJoN25PMnRxZjQ3cjQ1eFRKODVTLXY2YW1HS1lNZ3BoMUdCcFZ1NlBoSm5fdD…",
-      "pubDate": "2026-12-26T02:31:22.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5oM2tyVVRkVVNFQ3c4bkhucWZGMWVpRGhVVnI4WkpyYWNrWlhUWE9pdU1zRHhMZXp5SmcyNFBzVVNSSDNtQnlRZzVTeUFVcFIzdGxjTjRWNlBqdkh0d3N1SW…",
+      "pubDate": "2026-12-26T16:39:36.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "wired-ai-1798281000000",
+      "region": "abroad",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "source": "Wired AI",
+      "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "pubDate": "2026-12-26T10:30:00.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "wired-ai-1798279200000",
+      "region": "abroad",
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "source": "Wired AI",
+      "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more a…",
+      "pubDate": "2026-12-26T10:00:00.000Z",
       "isFallback": false
     },
     {
@@ -85,26 +105,6 @@
       "source": "TechCrunch AI",
       "summary": "",
       "pubDate": "2026-12-25T23:25:29.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "techcrunch-ai-1798151562000",
-      "region": "abroad",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch AI",
-      "summary": "",
-      "pubDate": "2026-12-24T22:32:42.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "wired-ai-1798110000000",
-      "region": "abroad",
-      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-      "source": "Wired AI",
-      "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
-      "pubDate": "2026-12-24T11:00:00.000Z",
       "isFallback": false
     }
   ]
