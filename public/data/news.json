@@ -1,80 +1,100 @@
 {
   "meta": {
-    "date": "2026-12-27",
-    "updatedAt": "2026-12-27T02:40:17.822Z",
+    "date": "2026-12-28",
+    "updatedAt": "2026-12-27T17:25:48.713Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1798338487000",
+      "id": "it之家-1798384824000",
       "region": "domestic",
-      "title": "曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元",
-      "url": "https://www.ithome.com/1/048/031.htm",
+      "title": "多家支付机构银企直联端口遭 AI 入侵？有机构回应称近期确实受到攻击",
+      "url": "https://www.ithome.com/1/048/264.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"c4cb\">IT之家 12 月 27 日消息，据财新昨日报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在 12 月 24 日夜间。这是自今年 9 月以来，<strong>黑客借助 AI 密集攻击全球金融系统潮的首…",
-      "pubDate": "2026-12-27T02:28:07.000Z",
+      "summary": "<p data-vmark=\"cb2a\">IT之家 12 月 27 日消息，据财新昨日报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在 12 月 24 日夜间。</p><p data-vmark=\"1bac\">这是自今年 9 月以来，<str…",
+      "pubDate": "2026-12-27T15:20:24.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1798337345000",
+      "id": "it之家-1798383929000",
       "region": "domestic",
-      "title": "博主万字帖文造谣上市公司：刻意隐瞒文章由 AI 生成，法院判赔 1 万元、赔礼道歉",
-      "url": "https://www.ithome.com/1/048/027.htm",
+      "title": "谷歌为 Gemini 新增密码分析防护：禁止利用模型破解广泛使用的加密体系",
+      "url": "https://www.ithome.com/1/048/262.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"f83a\">IT之家 12 月 27 日消息，据央视新闻今日报道，广州互联网法院近期发布一起涉 AI 生成内容的网络侵权责任纠纷案。</p><p data-vmark=\"86f5\">IT之家从原报道获悉，曹某运营一家财经类微信公众号，账号标注其拥有注册会计师、资产评估师等多项专业资质，自称有三十年行业从业经历。2025 年，曹某…",
-      "pubDate": "2026-12-27T02:09:05.000Z",
+      "summary": "<p data-vmark=\"0000\">IT之家 12 月 27 日消息，现代密码学是互联网安全的底层支撑，覆盖私人通信、金融系统、软件更新、云基础设施等核心场景。密码分析领域的最新研究进展显示，在 AI 或量子计算机辅助的攻击下，部分广泛部署的加密方案安全性已不如预期，其中 AI 加速密码分析带来的破解风险正快速上升。</p><p data-vmark=…",
+      "pubDate": "2026-12-27T15:05:29.000Z",
       "isFallback": false
     },
     {
-      "id": "量子位-1798266711000",
+      "id": "少数派-1798356607000",
       "region": "domestic",
-      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
-      "url": "https://www.qbitai.com/2026/12/519664.html",
-      "source": "量子位",
-      "summary": "",
-      "pubDate": "2026-12-26T06:31:51.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "量子位-1798266313000",
-      "region": "domestic",
-      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
-      "url": "https://www.qbitai.com/2026/12/519644.html",
-      "source": "量子位",
-      "summary": "",
-      "pubDate": "2026-12-26T06:25:13.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "少数派-1798159743000",
-      "region": "domestic",
-      "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
-      "url": "https://sspai.com/post/121513",
+      "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+      "url": "https://sspai.com/post/121442",
       "source": "少数派",
-      "summary": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等<a href=\"https://sspai.com/post/121513\" target=\"_blank\">查看全文</a>",
-      "pubDate": "2026-12-25T00:49:03.000Z",
+      "summary": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己<a href=\"https://sspai.com/post/121442\" target=\"_blank\">查看全文</a>",
+      "pubDate": "2026-12-27T07:30:07.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "量子位-1798346102000",
+      "region": "domestic",
+      "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+      "url": "https://www.qbitai.com/2026/12/519794.html",
+      "source": "量子位",
+      "summary": "",
+      "pubDate": "2026-12-27T04:35:02.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "量子位-1798345958000",
+      "region": "domestic",
+      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+      "url": "https://www.qbitai.com/2026/12/519778.html",
+      "source": "量子位",
+      "summary": "",
+      "pubDate": "2026-12-27T04:32:38.000Z",
       "isFallback": false
     }
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1798338509000",
+      "id": "google-news-ai-1798391947000",
       "region": "abroad",
-      "title": "Orlando Health ARTEX AI framework cyberattack explained - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcW1JcUNHVS12ZWZWWWh5bnZMc1pDV1hFNWFNd3RHdXpIVVVSNjh1WnEyV2k3TUtwWnVCRlo0TTRYdkd4ZE00STdtWkNjdUxaR1RsNGRNeWVvby1GWmVuRG1LMUZ0Si1Db1Jkbkg1UHd0SU5rZnI0UDBwUUZOQ1R6SXVBdkxVNXZvQzJrOE1oUWZzUERzSE5iVEtGYnEwMEc0VC1r?oc=5",
+      "title": "Majority Of Gen Z Aren’t Here For AI-Generated Content - Black Enterprise",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWR0WGxuWnNhTFlsVXg0ZXhNaXhfeHNMdV93RDFYcEdoOFFEZy05WnhFOWdUXzItc1d1ZXFjbERld1ZxUnRZbVA4T2l2bWFXeEg2X1ZYc09PdWg4OWFtYzgtaVB5ZkV5UC00SmlpSTNfWjBNSkJjMWxaRU80aHlUY212d3BzSFgtSFAzRHpsRVVfQQ?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPcW1JcUNHVS12ZWZWWWh5bnZMc1pDV1hFNWFNd3RHdXpIVVVSNjh1WnEyV2k3TUtwWnVCRlo0TTRYdkd4ZE00STdtWkNjdUxaR1RsNGRNeWVvby1GWmVuRG…",
-      "pubDate": "2026-12-27T02:28:29.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWR0WGxuWnNhTFlsVXg0ZXhNaXhfeHNMdV93RDFYcEdoOFFEZy05WnhFOWdUXzItc1d1ZXFjbERld1ZxUnRZbVA4T2l2bWFXeEg2X1ZYc09PdWg4OWFtYz…",
+      "pubDate": "2026-12-27T17:19:07.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1798337924000",
+      "id": "google-news-ai-1798390907000",
       "region": "abroad",
-      "title": "5 Biggest AI Flops of 2026: Sora, Atlas, Claude - shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLS03R21CdU05TW5GWkhIVjIxb1Yzcy11Wlo1MldZV0szS0tVZ001T1NXdDU5ZVpPcmFDS2NiMFhrVUo0UXY5ZVZYSmI2LWFCUHFqLVpQYlpXbC1janJMTW84Y2NnUXV4NkpEdU9GUGdiTEFhYkVXTzZ0V1lDTzNOM3NDbTNWc3M?oc=5",
+      "title": "'Godfather of AI' warns of 'bleak future,' urges stricter AI regulation - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUGhnanpwdE9iLTVDa2p4aVpobzBtT1JjS2E1RF9BdkdFSWtUSVpza215V1VULW5sV2xZZTZYeGpHODRhTVB3TXg5Q2RBTk9KYk9zUF84d191bHI1N0pwWUlCdzBrcHhybTI0aHI5M3pBVjZkY1hPNi00WS1aT3lwUmNBZVJqcDN1ZDlqaTE4dE1tU1ZCeFV1MHdFcF9SYU1rRFhqbm10R1VGV1dWcVluMjljQ2o?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPLS03R21CdU05TW5GWkhIVjIxb1Yzcy11Wlo1MldZV0szS0tVZ001T1NXdDU5ZVpPcmFDS2NiMFhrVUo0UXY5ZVZYSmI2LWFCUHFqLVpQYlpXbC1janJMTW…",
-      "pubDate": "2026-12-27T02:18:44.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPUGhnanpwdE9iLTVDa2p4aVpobzBtT1JjS2E1RF9BdkdFSWtUSVpza215V1VULW5sV2xZZTZYeGpHODRhTVB3TXg5Q2RBTk9KYk9zUF84d191bHI1N0pwWU…",
+      "pubDate": "2026-12-27T17:01:47.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "wired-ai-1798369200000",
+      "region": "abroad",
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "source": "Wired AI",
+      "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+      "pubDate": "2026-12-27T11:00:00.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "wired-ai-1798367400000",
+      "region": "abroad",
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "source": "Wired AI",
+      "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+      "pubDate": "2026-12-27T10:30:00.000Z",
       "isFallback": false
     },
     {
@@ -85,26 +105,6 @@
       "source": "TechCrunch AI",
       "summary": "",
       "pubDate": "2026-12-26T21:30:32.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "techcrunch-ai-1798309512000",
-      "region": "abroad",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "source": "TechCrunch AI",
-      "summary": "",
-      "pubDate": "2026-12-26T18:25:12.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "wired-ai-1798281000000",
-      "region": "abroad",
-      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-      "source": "Wired AI",
-      "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-      "pubDate": "2026-12-26T10:30:00.000Z",
       "isFallback": false
     }
   ]
