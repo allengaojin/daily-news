@@ -1,28 +1,48 @@
 {
   "meta": {
-    "date": "2026-12-28",
-    "updatedAt": "2026-12-28T02:56:19.906Z",
+    "date": "2026-12-29",
+    "updatedAt": "2026-12-28T21:34:20.166Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1798425516000",
+      "id": "it之家-1798470948000",
       "region": "domestic",
-      "title": "前 Win7 项目经理质疑微软：既然 Win11 照片应用都用 AI 编程重构了，为啥还要塞浏览器？",
-      "url": "https://www.ithome.com/1/048/330.htm",
+      "title": "LG Innotek 将在 CES 2027 展出约 40 款物理 AI 产品，含人形机器人掌心镜头",
+      "url": "https://www.ithome.com/1/048/808.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"cfea\">IT之家 12 月 28 日消息，微软近期发文称，公司团队利用 AI 智能体，通过 WebView2 和 WebGL 重构 Windows 11 系统照片应用（Microsoft Photos）的部分功能，应用大部分前端代码现已由 AI 智能体编写。</p><p data-vmark=\"8204\" style=\"te…",
-      "pubDate": "2026-12-28T02:38:36.000Z",
+      "summary": "<p data-vmark=\"7d7d\">IT之家 12 月 28 日消息，据美通社（PR Newswire）于美国东部时间 12 月 28 日发布的官方新闻稿，LG Innotek CEO 文赫洙（Moon Hyuksoo）当天宣布将参加 CES 2027 消费电子展，发布多款面向物理 AI（Physical AI）时代的机器人与自动驾驶创新解决方案。</…",
+      "pubDate": "2026-12-28T15:15:48.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1798425286000",
+      "id": "it之家-1798469221000",
       "region": "domestic",
-      "title": "我国人工智能法草案今日提请审议",
-      "url": "https://www.ithome.com/1/048/329.htm",
+      "title": "腾讯混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人",
+      "url": "https://www.ithome.com/1/048/787.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"d0ee\">IT之家 12 月 28 日消息，据央视新闻报道，《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议。</p><p data-vmark=\"0418\">报道提到，<strong>人工智能法是我国人工智能领域的基础性、综合性立法</strong>，立足人工智能发展形势、…",
-      "pubDate": "2026-12-28T02:34:46.000Z",
+      "summary": "<p data-vmark=\"6afc\">IT之家 12 月 28 日消息，腾讯混元今日公布了物理世界智能体研究成果 Hypa（Hunyuan Physical Agent），探索将通用 AI 智能体从数字世界拓展至物理世界的方法，并基于 Hy4 基座模型训练出了专门面向机器人操作的 Hy4-Hypa 模型。</p><p style=\"text-align:…",
+      "pubDate": "2026-12-28T14:47:01.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "量子位-1798443164000",
+      "region": "domestic",
+      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+      "url": "https://www.qbitai.com/2026/12/519945.html",
+      "source": "量子位",
+      "summary": "",
+      "pubDate": "2026-12-28T07:32:44.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "量子位-1798441336000",
+      "region": "domestic",
+      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+      "url": "https://www.qbitai.com/2026/12/519915.html",
+      "source": "量子位",
+      "summary": "",
+      "pubDate": "2026-12-28T07:02:16.000Z",
       "isFallback": false
     },
     {
@@ -34,77 +54,57 @@
       "summary": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己<a href=\"https://sspai.com/post/121442\" target=\"_blank\">查看全文</a>",
       "pubDate": "2026-12-27T07:30:07.000Z",
       "isFallback": false
-    },
-    {
-      "id": "量子位-1798346102000",
-      "region": "domestic",
-      "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
-      "url": "https://www.qbitai.com/2026/12/519794.html",
-      "source": "量子位",
-      "summary": "",
-      "pubDate": "2026-12-27T04:35:02.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "量子位-1798345958000",
-      "region": "domestic",
-      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
-      "url": "https://www.qbitai.com/2026/12/519778.html",
-      "source": "量子位",
-      "summary": "",
-      "pubDate": "2026-12-27T04:32:38.000Z",
-      "isFallback": false
     }
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1798425496000",
+      "id": "techcrunch-ai-1798493220000",
       "region": "abroad",
-      "title": "Experts warn about privacy risks of using AI for shopping - KIRO 7 News Seattle",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVFAyRTlOX3VqRjVQRjRKMjEydlRKU3VZT19YNXl0V3pMZmc5TTJ0UnpTbUZRVlBjeVBpUE9OWU94ZUtBSlNQV1lmbzhaUkpQQXEyY2FkaFBvS21Fa1dVTl94LWNKSmhxallUaUFwZHNvQXhsR3lFa3B5ckd5WmhrQlZyMXNGUHBHd0Y4dW80Zi16RFlNQWVzTnBHNzBrVExnLXN6S2dra0M4bEZFQ1ZjNWc1cnBHRmNxMlVkSlln?oc=5",
-      "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNVFAyRTlOX3VqRjVQRjRKMjEydlRKU3VZT19YNXl0V3pMZmc5TTJ0UnpTbUZRVlBjeVBpUE9OWU94ZUtBSlNQV1lmbzhaUkpQQXEyY2FkaFBvS21Fa1dVTl…",
-      "pubDate": "2026-12-28T02:38:16.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "google-news-ai-1798425300000",
-      "region": "abroad",
-      "title": "Disciplines for the age of AI and safety | Newswise - Newswise",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtSTFKZGdyS2hOZm9WWmhhV2t4UnZ5cWVucVBSTjhXY3NpdVBOS0pYWWtfR1p0eEhobTNnV1pJNVVHalNLNEZhQkk3d2FKajVGdFhlUldWemxkUnhWcV9OaEhZQ2dTT1MwaTlOMlpKQzJBSU96V3paM0VyZDc1R3PSAX9BVV95cUxQLUkxSmRncktoTmZvVlpoYVdreFJ2eXFlbnFQUk44V2NzaXVQTktKWFlrX0dadHhIaG0zZ1daSTVVR2pTSzRGYUJJN3dhSmo1RnRYZVJXVnpsZFJ4VnFfTmhIWUNnU09TMGk5TjJaSkMyQUlPeld6WjNFcmQ3NUdz?oc=5",
-      "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFAtSTFKZGdyS2hOZm9WWmhhV2t4UnZ5cWVucVBSTjhXY3NpdVBOS0pYWWtfR1p0eEhobTNnV1pJNVVHalNLNEZhQkk3d2FKajVGdFhlUldWemxkUnhWcV9OaE…",
-      "pubDate": "2026-12-28T02:35:00.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "techcrunch-ai-1798409700000",
-      "region": "abroad",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-27T22:15:00.000Z",
+      "pubDate": "2026-12-28T21:27:00.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1798399942000",
+      "id": "google-news-ai-1798493145000",
       "region": "abroad",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "title": "Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services - Consumer Finance Monitor",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOSjlFQXA0c0xMZk9zOUZ1Q0RMS2tCV2JpWEYtTUV4R1RZWVJVU01wOVNEVVRhQnlpNHY1ZmVxMklCaDk1dlhhT1Z5d2R3SjdOUjlJNlRFejBnVnJKaUFubDhKc0N6LXNFYllsMW9IU1ozdV9ROC1RS3I4UW1CYXdKNldrdzNITzVKNUF2cXVqVXBEUnl6amRLdHVBdWRDbTRKU1lnbUU0UVVQSmpjbkdvTEs1TUs5a0JlN1VaODJhWnREbVZXdk9zYkR1SnhIdkZBWURveUJFWUlqblBCSWhMMlUzY2FFamNjSkczV1NwRUg3S0hsaVlfS1pJN1h5c0hhT2lsZGc2ampwbldqcHdPRFduMHZSVWxkazBCNXJTWHA1UQ?oc=5",
+      "source": "Google News AI",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogJBVV95cUxOSjlFQXA0c0xMZk9zOUZ1Q0RMS2tCV2JpWEYtTUV4R1RZWVJVU01wOVNEVVRhQnlpNHY1ZmVxMklCaDk1dlhhT1Z5d2R3SjdOUjlJNlRFejBnVnJKaUFubD…",
+      "pubDate": "2026-12-28T21:25:45.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "google-news-ai-1798492560000",
+      "region": "abroad",
+      "title": "Read Travis Kalanick's proposed AI Bill of Rights that's 'designed to protect us against the major AI labs' - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVHlycHRqQ1B4elVqRThTLUlWWkhNUWJBakZ0SDI0UkFfQWVDQ05PN0Z2RjdVM1hvb3FPbmcyOE8yZkRxUEp5OXVaV3lUUEEzSDVkUXAzTGR4VnFpQjV4YTNNamNPRzNwR0Y3ZXdtM0xpRGRUelhuX0xGeVNCRjNNYVotN0J2NHJ5Y0hWektqN1Y0OEVfbFhHWjhqcURSMlBkOEtRNDZB?oc=5",
+      "source": "Google News AI",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQVHlycHRqQ1B4elVqRThTLUlWWkhNUWJBakZ0SDI0UkFfQWVDQ05PN0Z2RjdVM1hvb3FPbmcyOE8yZkRxUEp5OXVaV3lUUEEzSDVkUXAzTGR4VnFpQjV4YT…",
+      "pubDate": "2026-12-28T21:16:00.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "techcrunch-ai-1798489981000",
+      "region": "abroad",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-27T19:32:22.000Z",
+      "pubDate": "2026-12-28T20:33:01.000Z",
       "isFallback": false
     },
     {
-      "id": "wired-ai-1798369200000",
+      "id": "wired-ai-1798455600000",
       "region": "abroad",
-      "title": "Vibe Printing Is the Future of Manufacturing",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "title": "Math Drama Is Officially the Sexiest Drama",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
       "source": "Wired AI",
-      "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
-      "pubDate": "2026-12-27T11:00:00.000Z",
+      "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+      "pubDate": "2026-12-28T11:00:00.000Z",
       "isFallback": false
     }
   ]
