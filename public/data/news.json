@@ -1,28 +1,28 @@
 {
   "meta": {
     "date": "2026-12-30",
-    "updatedAt": "2026-12-29T18:55:32.627Z",
+    "updatedAt": "2026-12-30T03:34:11.359Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1798559982000",
+      "id": "it之家-1798600188000",
       "region": "domestic",
-      "title": "华为 MatePad Pro 13.2 2023 等平板获 HarmonyOS 7.0.0.130 升级，实装 AI 快捷栏等功能",
-      "url": "https://www.ithome.com/1/049/437.htm",
+      "title": "Gemini 代码被盗和 AI 监管加码致美股科技股承压，标普 500 现“死亡交叉”",
+      "url": "https://www.ithome.com/1/049/568.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"af18\">IT之家 12 月 29 日消息，华为 MatePad Pro 13.2 2023 等旧款平板现已开启鸿蒙 <strong>HarmonyOS 7.0.0.130 SP6</strong> 版本升级，带来了 AI 快捷栏，同时还新增小艺帮记跨端同步、笔记胶带、文件标签、轮班制闹钟等功能。</p><p style=\"t…",
-      "pubDate": "2026-12-29T15:59:42.000Z",
+      "summary": "<p data-vmark=\"3728\">IT之家 12 月 30 日消息，彭博社昨日（12 月 29 日）发布博文，<strong><a href=\"https://www.ithome.com/1/049/450.htm\" target=\"_blank\">受谷歌 Gemini 两款模型代码遭窃影响</a>，叠加美国可能加强 AI 监管等消息，美股周二下跌…",
+      "pubDate": "2026-12-30T03:09:48.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1798555383000",
+      "id": "it之家-1798598193000",
       "region": "domestic",
-      "title": "韩国警方破获利用 AI 参与美国大学入学考试作弊案，30 人被移送检方",
-      "url": "https://www.ithome.com/1/049/427.htm",
+      "title": "25 年苹果资深开发者哀叹：GPT-6 等 AI 正瓦解传统软件护城河，明年恐不再手敲代码",
+      "url": "https://www.ithome.com/1/049/498.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"d8be\">IT之家 12 月 29 日消息，据韩国《朝鲜日报》（Chosun Ilbo）当地时间 12 月 29 日报道，韩国警方已逮捕并将 30 名涉嫌在美国大学入学考试中进行有组织作弊的人员移送检方，涉案人员包括留学机构院长、中间人、考生及家长。</p><p style=\"text-align: center;\" data…",
-      "pubDate": "2026-12-29T14:43:03.000Z",
+      "summary": "<p data-vmark=\"1dca\">IT之家 12 月 30 日消息，苹果开发者史蒂文 · 特劳顿-史密斯（Steve Troughton-Smith）于 12 月 24 日发布《一个时代的终结》文章，<strong>称 AI 冲击传统软件行业，“软件时代”正走向终结。</strong></p><p data-vmark=\"d19c\">IT之家查询公开…",
+      "pubDate": "2026-12-30T02:36:33.000Z",
       "isFallback": false
     },
     {
@@ -31,7 +31,7 @@
       "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
       "url": "https://sspai.com/post/121846",
       "source": "少数派",
-      "summary": "除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhon<a href=\"https://sspai.com/post/121846\" target=\"_blank\">查看全文…",
+      "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href=\"https://sspai.com/post/121846\" target=\"_blank\">查看全文</a>",
       "pubDate": "2026-12-29T09:03:00.000Z",
       "isFallback": false
     },
@@ -58,43 +58,43 @@
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1798570315000",
+      "id": "google-news-ai-1798600785000",
       "region": "abroad",
-      "title": "What Universities Must Teach Students in the AI Era - Time Magazine",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONGNWOHZMbjZWMmRjTWNod3A1NWQ5V1d4VlpQM1V4eUpNUHZZcmVwSjAzenhULTFWb2dhOEZXb0tIZW4yU3dBaXRIS3BUMFVJa1drYUVGaF9xWWxRRlEwVHZidmpjTWN2VGY0S0VabUhqdmlSUTNkeFhtN0QzcV9fYnpQSmxpc0Y1aXBoZEU2SkNJQQ?oc=5",
+      "title": "Meta AI chief disparages human beings, says they will be made obsolete, according to new report - San Francisco Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc0lWcW9Kc0J1aGpCYXV6YUd4RzJtclN5WUdMNHBpSE1kY2xjdGxJV2Y4bXlHY0djSU11V3JsS3RGRk82Ym9uendxcGhxZHNrWnlfTDNqb25lYVRpMXROTkM2NEZMc1BNUVluLV96T0s3SVVnZnJIdVBCZUcwNUVUYw?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxONGNWOHZMbjZWMmRjTWNod3A1NWQ5V1d4VlpQM1V4eUpNUHZZcmVwSjAzenhULTFWb2dhOEZXb0tIZW4yU3dBaXRIS3BUMFVJa1drYUVGaF9xWWxRRlEwVH…",
-      "pubDate": "2026-12-29T18:51:55.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPc0lWcW9Kc0J1aGpCYXV6YUd4RzJtclN5WUdMNHBpSE1kY2xjdGxJV2Y4bXlHY0djSU11V3JsS3RGRk82Ym9uendxcGhxZHNrWnlfTDNqb25lYVRpMXROTk…",
+      "pubDate": "2026-12-30T03:19:45.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1798569844000",
+      "id": "google-news-ai-1798599745000",
       "region": "abroad",
-      "title": "Google says hacker stole code from two Gemini AI models - The Journal Record",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWEtSMVFUYk9QdXhxLXNCaDN1RUYyVnFQOFNoSlNWTGxFRC1vR1JmTF9JTXdORk4xek9oajlOXzV4U2NPSXdacDRTT0NzRXB3WFVLcTZnbWdDdmZ1MlVYZVVQdE5tdWlXYU5CU2lSa0U0YUFMQnNodFV6UzRPeHhqblRjOGZSdVNJNkhpSWQwd0Y?oc=5",
+      "title": "Could AI make human entrepreneurs obsolete? NYT on Meta AI chief's 'unsparing' comments - fox42kptm.com",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQM3VxZndIRnBRNjgzNjFMbXVoTEVxajU0NjZST0ZOMXZZTnhWMFBUNmxtSWM4MHBBLWFkLVZKcDRHTUg5RF9fWXVyZUN4ZkZhZFVwZXdEeHNsWHEyTXJKYS1tVklSY3dRaG9aZUx6SnRCWjM5aDFGalkwTmlFSjJabklCQ0VmZnhLTWMwTmJhZGdXb0NfWDRkdmhQR25aRWZjNHdDNXRRc1RmSjNFYnVxNzhFaWNxb1pwSHNTNkROVm9EcDI4UXdJWTdPRDJ5eHRfT2FTRTAyRlNFOHhFR3c?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPWEtSMVFUYk9QdXhxLXNCaDN1RUYyVnFQOFNoSlNWTGxFRC1vR1JmTF9JTXdORk4xek9oajlOXzV4U2NPSXdacDRTT0NzRXB3WFVLcTZnbWdDdmZ1MlVYZV…",
-      "pubDate": "2026-12-29T18:44:04.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxQM3VxZndIRnBRNjgzNjFMbXVoTEVxajU0NjZST0ZOMXZZTnhWMFBUNmxtSWM4MHBBLWFkLVZKcDRHTUg5RF9fWXVyZUN4ZkZhZFVwZXdEeHNsWHEyTXJKYS…",
+      "pubDate": "2026-12-30T03:02:25.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1798560300000",
+      "id": "techcrunch-ai-1798588946000",
       "region": "abroad",
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-29T16:05:00.000Z",
+      "pubDate": "2026-12-30T00:02:26.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1798559100000",
+      "id": "techcrunch-ai-1798586636000",
       "region": "abroad",
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-29T15:45:00.000Z",
+      "pubDate": "2026-12-29T23:23:56.000Z",
       "isFallback": false
     },
     {
