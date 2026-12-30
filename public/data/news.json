@@ -1,28 +1,48 @@
 {
   "meta": {
-    "date": "2026-12-30",
-    "updatedAt": "2026-12-30T03:34:11.359Z",
+    "date": "2026-12-31",
+    "updatedAt": "2026-12-30T18:32:18.643Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1798600188000",
+      "id": "it之家-1798646321000",
       "region": "domestic",
-      "title": "Gemini 代码被盗和 AI 监管加码致美股科技股承压，标普 500 现“死亡交叉”",
-      "url": "https://www.ithome.com/1/049/568.htm",
+      "title": "马斯克被曝利用 Anthropic 模型训练 Grok 遭封禁，SpaceX 相关员工被永久切断访问权限",
+      "url": "https://www.ithome.com/1/050/061.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"3728\">IT之家 12 月 30 日消息，彭博社昨日（12 月 29 日）发布博文，<strong><a href=\"https://www.ithome.com/1/049/450.htm\" target=\"_blank\">受谷歌 Gemini 两款模型代码遭窃影响</a>，叠加美国可能加强 AI 监管等消息，美股周二下跌…",
-      "pubDate": "2026-12-30T03:09:48.000Z",
+      "summary": "<p data-vmark=\"6295\">IT之家 12 月 30 日消息，据《纽约时报》报道，马斯克旗下 SpaceX 工程师秘密利用 Anthropic 的人工智能模型训练自家 Grok 聊天机器人，被 Anthropic 发现后，相关访问权限遭到切断，<strong>涉及数百名参与数据标注和模型训练的员工</strong>。</p><p data-vm…",
+      "pubDate": "2026-12-30T15:58:41.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1798598193000",
+      "id": "it之家-1798645166000",
       "region": "domestic",
-      "title": "25 年苹果资深开发者哀叹：GPT-6 等 AI 正瓦解传统软件护城河，明年恐不再手敲代码",
-      "url": "https://www.ithome.com/1/049/498.htm",
+      "title": "AI 用 4 分钟破解马航 MH370 坠毁之谜？真相令人失望，模拟扫描被包装成真实发现",
+      "url": "https://www.ithome.com/1/050/058.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"1dca\">IT之家 12 月 30 日消息，苹果开发者史蒂文 · 特劳顿-史密斯（Steve Troughton-Smith）于 12 月 24 日发布《一个时代的终结》文章，<strong>称 AI 冲击传统软件行业，“软件时代”正走向终结。</strong></p><p data-vmark=\"d19c\">IT之家查询公开…",
-      "pubDate": "2026-12-30T02:36:33.000Z",
+      "summary": "<p data-vmark=\"969e\">IT之家 12 月 30 日消息，X 用户 @ayro0x 昨日发帖称，OpenAI 最新 GPT-6.3 Astra 模型仅用 3 分钟 51 秒就找到了 MH370。相比之下，人类耗时 12 年，花费约 2 亿美元<span class=\"exch-money-value \">（IT之家注：现汇率约合 13.36…",
+      "pubDate": "2026-12-30T15:39:26.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "量子位-1798637526000",
+      "region": "domestic",
+      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+      "url": "https://www.qbitai.com/2026/12/520243.html",
+      "source": "量子位",
+      "summary": "",
+      "pubDate": "2026-12-30T13:32:06.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "量子位-1798631516000",
+      "region": "domestic",
+      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+      "url": "https://www.qbitai.com/2026/12/520127.html",
+      "source": "量子位",
+      "summary": "",
+      "pubDate": "2026-12-30T11:51:56.000Z",
       "isFallback": false
     },
     {
@@ -34,47 +54,47 @@
       "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href=\"https://sspai.com/post/121846\" target=\"_blank\">查看全文</a>",
       "pubDate": "2026-12-29T09:03:00.000Z",
       "isFallback": false
-    },
-    {
-      "id": "量子位-1798526856000",
-      "region": "domestic",
-      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
-      "url": "https://www.qbitai.com/2026/12/520025.html",
-      "source": "量子位",
-      "summary": "",
-      "pubDate": "2026-12-29T06:47:36.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "量子位-1798520162000",
-      "region": "domestic",
-      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
-      "url": "https://www.qbitai.com/2026/12/520014.html",
-      "source": "量子位",
-      "summary": "",
-      "pubDate": "2026-12-29T04:56:02.000Z",
-      "isFallback": false
     }
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1798600785000",
+      "id": "google-news-ai-1798654707000",
       "region": "abroad",
-      "title": "Meta AI chief disparages human beings, says they will be made obsolete, according to new report - San Francisco Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc0lWcW9Kc0J1aGpCYXV6YUd4RzJtclN5WUdMNHBpSE1kY2xjdGxJV2Y4bXlHY0djSU11V3JsS3RGRk82Ym9uendxcGhxZHNrWnlfTDNqb25lYVRpMXROTkM2NEZMc1BNUVluLV96T0s3SVVnZnJIdVBCZUcwNUVUYw?oc=5",
+      "title": "AI data center projects likely to face a significant shortage of skilled labor - 10/12 Industry Report",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYV9CbzRHalZObFpsZ1dYMlBvMk50c0tFQUlLb1RjN2RZRHpXVmRWcHc5ZExHeEVoMnRZcXJvVzFNOWtxSkdSQzlVdkkzWVE2bE1mbUhlQ1M2WEVFM0NtUjBudk9VVVVWdERrbS1OOVR4ekthYnRZOG82bzhhR3lnUFZMbk1IcGVvWUN2TGtiTnNjOXBUNWtyY0JwLXBHYWpCRWlnZHJjallUcTJTZElVQmFFdS12eFlBVU5yRmJiNldOdw?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPc0lWcW9Kc0J1aGpCYXV6YUd4RzJtclN5WUdMNHBpSE1kY2xjdGxJV2Y4bXlHY0djSU11V3JsS3RGRk82Ym9uendxcGhxZHNrWnlfTDNqb25lYVRpMXROTk…",
-      "pubDate": "2026-12-30T03:19:45.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYV9CbzRHalZObFpsZ1dYMlBvMk50c0tFQUlLb1RjN2RZRHpXVmRWcHc5ZExHeEVoMnRZcXJvVzFNOWtxSkdSQzlVdkkzWVE2bE1mbUhlQ1M2WEVFM0NtUj…",
+      "pubDate": "2026-12-30T18:18:27.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1798599745000",
+      "id": "google-news-ai-1798654596000",
       "region": "abroad",
-      "title": "Could AI make human entrepreneurs obsolete? NYT on Meta AI chief's 'unsparing' comments - fox42kptm.com",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQM3VxZndIRnBRNjgzNjFMbXVoTEVxajU0NjZST0ZOMXZZTnhWMFBUNmxtSWM4MHBBLWFkLVZKcDRHTUg5RF9fWXVyZUN4ZkZhZFVwZXdEeHNsWHEyTXJKYS1tVklSY3dRaG9aZUx6SnRCWjM5aDFGalkwTmlFSjJabklCQ0VmZnhLTWMwTmJhZGdXb0NfWDRkdmhQR25aRWZjNHdDNXRRc1RmSjNFYnVxNzhFaWNxb1pwSHNTNkROVm9EcDI4UXdJWTdPRDJ5eHRfT2FTRTAyRlNFOHhFR3c?oc=5",
+      "title": "Is it art? UW researchers used AI to map Seattle’s murals, sculptures and tagged trash cans - GeekWire",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTkRjNmRSVnhjSTR4Y2NJUkpfekpnWm9hUHdPakdjYUJfWVg3Ymt3UXEyRy11dmZiVUNRRWNWam9oZzZqdEZod3B5cV9mc09XaWtRTm54OUE2SnZFN3dFT3BCcmxrZ055XzlJbkhHZkd4VHRRR29wM1N4RjFYSnBKX0J1Z0E1RkZFTzFJVTEySmM5dklZd19VNGFQSlhrRk91RUl1OVhjUHVuVVJzYTVKNVFIWXYwbmVCVzg4?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxQM3VxZndIRnBRNjgzNjFMbXVoTEVxajU0NjZST0ZOMXZZTnhWMFBUNmxtSWM4MHBBLWFkLVZKcDRHTUg5RF9fWXVyZUN4ZkZhZFVwZXdEeHNsWHEyTXJKYS…",
-      "pubDate": "2026-12-30T03:02:25.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTkRjNmRSVnhjSTR4Y2NJUkpfekpnWm9hUHdPakdjYUJfWVg3Ymt3UXEyRy11dmZiVUNRRWNWam9oZzZqdEZod3B5cV9mc09XaWtRTm54OUE2SnZFN3dFT3…",
+      "pubDate": "2026-12-30T18:16:36.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "techcrunch-ai-1798644420000",
+      "region": "abroad",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch AI",
+      "summary": "",
+      "pubDate": "2026-12-30T15:27:00.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "wired-ai-1798628400000",
+      "region": "abroad",
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "source": "Wired AI",
+      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "pubDate": "2026-12-30T11:00:00.000Z",
       "isFallback": false
     },
     {
@@ -85,26 +105,6 @@
       "source": "TechCrunch AI",
       "summary": "",
       "pubDate": "2026-12-30T00:02:26.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "techcrunch-ai-1798586636000",
-      "region": "abroad",
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "source": "TechCrunch AI",
-      "summary": "",
-      "pubDate": "2026-12-29T23:23:56.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "wired-ai-1798542000000",
-      "region": "abroad",
-      "title": "Get Ready for AI in Your Brain",
-      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-      "source": "Wired AI",
-      "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
-      "pubDate": "2026-12-29T11:00:00.000Z",
       "isFallback": false
     }
   ]
