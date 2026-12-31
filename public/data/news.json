@@ -1,48 +1,48 @@
 {
   "meta": {
-    "date": "2026-12-31",
-    "updatedAt": "2026-12-31T03:44:32.784Z",
+    "date": "2027-01-01",
+    "updatedAt": "2026-12-31T18:52:20.277Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1798688439000",
+      "id": "it之家-1798731214000",
       "region": "domestic",
-      "title": "腾讯 WorkBuddy 推出 DeepSeek-V4.1-Flash、GLM-5.3-Flash 大模型限免活动",
-      "url": "https://www.ithome.com/1/050/193.htm",
+      "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
+      "url": "https://www.ithome.com/1/050/668.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"3be2\">IT之家 12 月 31 日消息，腾讯 WorkBuddy 今日宣布，除 Hy4.1 flash 限时免费至 2027 年 1 月 31 日外，DeepSeek-V4.1-Flash、GLM-5.3-Flash 也同步开启两周限时免费<strong>至 2027 年 1 月 14 日</strong>。</p><p …",
-      "pubDate": "2026-12-31T03:40:39.000Z",
+      "summary": "<p data-vmark=\"715d\">IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 128K 上下文实测中，单卡纯解码吞吐突破 5000 tokens/s，平均单字时延低至 8.1 毫秒。</p><p dat…",
+      "pubDate": "2026-12-31T15:33:34.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1798687782000",
+      "id": "it之家-1798726971000",
       "region": "domestic",
-      "title": "2027 年人工智能十大趋势发布，总台与 9 大高校等联合研究",
-      "url": "https://www.ithome.com/1/050/180.htm",
+      "title": "眼尖才能发现：吉利银河 App 里藏着“豆包 AI 生成”水印",
+      "url": "https://www.ithome.com/1/050/660.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"cb5d\">IT之家 12 月 31 日消息，据央视科教今日报道，中央广播电视总台联合工信部中国电子信息产业发展研究院、工信部中国电子技术标准化研究院、北京大学、北京航空航天大学、北京理工大学、北京邮电大学、西安电子科技大学、复旦大学、上海交通大学、浙江大学、华中科技大学、武汉人工智能研究院、深圳市龙岗区人工智能（机器人）署研究…",
-      "pubDate": "2026-12-31T03:29:42.000Z",
+      "summary": "<p data-vmark=\"128a\">IT之家 12 月 31 日消息，近日有网友发帖称，<strong>吉利银河 App 的充电页面右下角出现了“豆包 AI 生成”字样</strong>，引发网友对该应用使用 AI 生成设计素材的讨论。</p><p data-vmark=\"2dc1\">IT之家注意到，相关截图至少在 12 月 29 日就已在社交平台流传…",
+      "pubDate": "2026-12-31T14:22:51.000Z",
       "isFallback": false
     },
     {
-      "id": "量子位-1798637526000",
+      "id": "量子位-1798688483000",
       "region": "domestic",
-      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
-      "url": "https://www.qbitai.com/2026/12/520243.html",
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "url": "https://www.qbitai.com/2026/12/520277.html",
       "source": "量子位",
       "summary": "",
-      "pubDate": "2026-12-30T13:32:06.000Z",
+      "pubDate": "2026-12-31T03:41:23.000Z",
       "isFallback": false
     },
     {
-      "id": "量子位-1798631516000",
+      "id": "量子位-1798687013000",
       "region": "domestic",
-      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
-      "url": "https://www.qbitai.com/2026/12/520127.html",
+      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+      "url": "https://www.qbitai.com/2026/12/520260.html",
       "source": "量子位",
       "summary": "",
-      "pubDate": "2026-12-30T11:51:56.000Z",
+      "pubDate": "2026-12-31T03:16:53.000Z",
       "isFallback": false
     },
     {
@@ -58,53 +58,53 @@
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1798686991000",
+      "id": "techcrunch-ai-1798741800000",
       "region": "abroad",
-      "title": "12 Predictions For 2027, The Year AI Has To Pay Its Bills - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcHp4aWNMc1pWTTY2cmNybzZaTkg4OXhPakVaZ3UyZWVSSHE0UG9HdW5oakFmdmtZTlhXT2ZMQjUwaW9zR3VTWjZ1dThubW1oTFNMeVRkeFpaVUtlUEFWck5pOWtzS1hRSncycThzbUQ1ZUNKaXM5Z1d0X2prblhNR1gtTmJlY2JIdmVMNVd3bnpsVk5Hd2laYU9GakNuS1RXSEk3NWF6aXZaNmRQcUMw?oc=5",
-      "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPcHp4aWNMc1pWTTY2cmNybzZaTkg4OXhPakVaZ3UyZWVSSHE0UG9HdW5oakFmdmtZTlhXT2ZMQjUwaW9zR3VTWjZ1dThubW1oTFNMeVRkeFpaVUtlUEFWck…",
-      "pubDate": "2026-12-31T03:16:31.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "google-news-ai-1798686932000",
-      "region": "abroad",
-      "title": "Stocks dip, dollar stands tall as AI worries loom over 2027 - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
-      "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUV…",
-      "pubDate": "2026-12-31T03:15:32.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "techcrunch-ai-1798644420000",
-      "region": "abroad",
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
       "source": "TechCrunch AI",
       "summary": "",
-      "pubDate": "2026-12-30T15:27:00.000Z",
+      "pubDate": "2026-12-31T18:30:00.000Z",
       "isFallback": false
     },
     {
-      "id": "wired-ai-1798628400000",
+      "id": "google-news-ai-1798741759000",
       "region": "abroad",
-      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "title": "AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion - Security Affairs",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQelEyTGhRZVRjbTlncllSQzFiWHc1TTducUxtdkM0MzUzUTI2aW1LMUI3ZXNwOERUcU1MbnJrS2RDdkRsYWxmTmFkWjNFMHAyQ2w1STZpaTAwTlFyT0l5X1Fnb3BIam5TMDdfSDVTOEtBRnBRNVEyT1I0X1drYTN2UUU5bURpVnhVQUJQZ19CQ090R1NoUGNsendDZlpVMWx5ckRIYjcyU0ozOVdLSjJrMGJJaDFJNUlk0gG-AUFVX3lxTE43bGRWcU9xX2ktM2RXTUVCemZiandoYVVFaWNyNzRmcVpaMGtqWU8xU1kxNjhqT2Z5a0lwSjdZOVk4ZmNrb0R0UzRyTkdwYVlYRW04bXdUYkg4ZFY0d25IaERubmt4Ui1XTnYwS1l0SmpESFJRMTFCUEZOWEJ2NjVZYmNnRjVoOThicVlORHJMNUp3aUJlRThsVHVTVmpRSkZnV3g2OWtERDlLdkg0VW9TWDc2bHFOcTdadUZFcGc?oc=5",
+      "source": "Google News AI",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQelEyTGhRZVRjbTlncllSQzFiWHc1TTducUxtdkM0MzUzUTI2aW1LMUI3ZXNwOERUcU1MbnJrS2RDdkRsYWxmTmFkWjNFMHAyQ2w1STZpaTAwTlFyT0l5X1…",
+      "pubDate": "2026-12-31T18:29:19.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "google-news-ai-1798741735000",
+      "region": "abroad",
+      "title": "PR News | Tell Your Clients About AI Before They Ask For a Discount - Thu., Dec. 31, 2026 - O'Dwyer's PR News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWGtFMXI1SlRkSXpZRWRYbTNhcFVYZExiTDZ4emwxdUJoNUpHenNONjBjbzVCNTdKUHE1aDJhN3ZIbGU2cVdYUXhlX3Rub3FhUUd0VTJKa0dCX1JUNzMwN2FxUlpweFZvSWhneERKekhCcklZNXozQktnU1kyMGlUamdRZWtJd3ZPVmRiV2ItZ0g0Ni1zLVp0aENrWU5vZGsxYTY4Mnc0Q1YwRHVsaVhTc1dfRHhOQQ?oc=5",
+      "source": "Google News AI",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPWGtFMXI1SlRkSXpZRWRYbTNhcFVYZExiTDZ4emwxdUJoNUpHenNONjBjbzVCNTdKUHE1aDJhN3ZIbGU2cVdYUXhlX3Rub3FhUUd0VTJKa0dCX1JUNzMwN2…",
+      "pubDate": "2026-12-31T18:28:55.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "wired-ai-1798714800000",
+      "region": "abroad",
+      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+      "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
       "source": "Wired AI",
-      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
-      "pubDate": "2026-12-30T11:00:00.000Z",
+      "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+      "pubDate": "2026-12-31T11:00:00.000Z",
       "isFallback": false
     },
     {
-      "id": "techcrunch-ai-1798588946000",
+      "id": "wired-ai-1798713000000",
       "region": "abroad",
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "source": "TechCrunch AI",
-      "summary": "",
-      "pubDate": "2026-12-30T00:02:26.000Z",
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "source": "Wired AI",
+      "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+      "pubDate": "2026-12-31T10:30:00.000Z",
       "isFallback": false
     }
   ]
