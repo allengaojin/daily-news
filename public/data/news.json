@@ -1,28 +1,28 @@
 {
   "meta": {
     "date": "2027-01-01",
-    "updatedAt": "2026-12-31T18:52:20.277Z",
+    "updatedAt": "2027-01-01T03:51:13.319Z",
     "mode": "live"
   },
   "domestic": [
     {
-      "id": "it之家-1798731214000",
+      "id": "it之家-1798774086000",
       "region": "domestic",
-      "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
-      "url": "https://www.ithome.com/1/050/668.htm",
+      "title": "马斯克不再独舞：美国批准第二座太空数据中心，英伟达押注、最多 8.8 万颗 AI 算力卫星",
+      "url": "https://www.ithome.com/1/050/721.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"715d\">IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 128K 上下文实测中，单卡纯解码吞吐突破 5000 tokens/s，平均单字时延低至 8.1 毫秒。</p><p dat…",
-      "pubDate": "2026-12-31T15:33:34.000Z",
+      "summary": "<p data-vmark=\"98ca\">IT之家 1 月 1 日消息，美国联邦通信委员会（FCC）昨日（2026 年 12 月 31 日）发布公告，批准英伟达投资的 Starcloud 公司建设太空数据中心，<strong>最多运营 8.8 万颗算力卫星。</strong></p><p data-vmark=\"4ea8\">IT之家查询公开资料，Starcl…",
+      "pubDate": "2027-01-01T03:28:06.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1798726971000",
+      "id": "it之家-1798772972000",
       "region": "domestic",
-      "title": "眼尖才能发现：吉利银河 App 里藏着“豆包 AI 生成”水印",
-      "url": "https://www.ithome.com/1/050/660.htm",
+      "title": "挑战爱因斯坦与诺奖得主：OpenAI 跨年夜“掀桌子”，开源 55 篇 AI 研究手稿",
+      "url": "https://www.ithome.com/1/050/719.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"128a\">IT之家 12 月 31 日消息，近日有网友发帖称，<strong>吉利银河 App 的充电页面右下角出现了“豆包 AI 生成”字样</strong>，引发网友对该应用使用 AI 生成设计素材的讨论。</p><p data-vmark=\"2dc1\">IT之家注意到，相关截图至少在 12 月 29 日就已在社交平台流传…",
-      "pubDate": "2026-12-31T14:22:51.000Z",
+      "summary": "<p data-vmark=\"077f\">IT之家 1 月 1 日消息，在 2026 年最后 1 天，OpenAI 更新其 GitHub 数学研究项目，一次性公布 55 篇由内部 AI 模型生成的研究手稿，涵盖广义相对论、流体力学、牛顿引力与数论四大领域。</p><p data-vmark=\"2495\">这批手稿分为四组：39 篇数论、6 篇广义相对论、5 …",
+      "pubDate": "2027-01-01T03:09:32.000Z",
       "isFallback": false
     },
     {
@@ -58,6 +58,36 @@
   ],
   "abroad": [
     {
+      "id": "google-news-ai-1798775231000",
+      "region": "abroad",
+      "title": "Sony told PlayStation users about its AI training policy months after it took effect - Buttondown",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTmFSeGlVOU4yR0VfZjQteG5GZnZLLUZ1NFQ0VWdqLWVKUlVXMUpocHMwa3cwTnhMenRWWHFWYm5ERTJCXzdHN2hlR1c5WTd0aUpzelF2NTZaUXdrZmtyS2lHQUJYcEZlWjFobHc4SHl2ZUowQmlTSFhxZ2FlaFZOT3pBV2JINGNNck1pMnlvRGFDOUU1RlE?oc=5",
+      "source": "Google News AI",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPTmFSeGlVOU4yR0VfZjQteG5GZnZLLUZ1NFQ0VWdqLWVKUlVXMUpocHMwa3cwTnhMenRWWHFWYm5ERTJCXzdHN2hlR1c5WTd0aUpzelF2NTZaUXdrZmtyS2…",
+      "pubDate": "2027-01-01T03:47:11.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "google-news-ai-1798772676000",
+      "region": "abroad",
+      "title": "Tingting Liu's LinkedIn Post is 100% AI - Reason Magazine",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONDFXcmQ3TjY3N2FCbDBrNHhVQ0QxdnBVMS1jZ1MwNnVIdWFwV1pCX09nMWYwbVo4cnFwOWVjWjlCU0tBX0Q4Z3dLMlFTVnJaQlotWXd0VXdqU2lzMnhsMzJEZ1h0eEFaYWozWUc0VTFhRmlzLUlJTjMtODNXMnNyXw?oc=5",
+      "source": "Google News AI",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxONDFXcmQ3TjY3N2FCbDBrNHhVQ0QxdnBVMS1jZ1MwNnVIdWFwV1pCX09nMWYwbVo4cnFwOWVjWjlCU0tBX0Q4Z3dLMlFTVnJaQlotWXd0VXdqU2lzMnhsMz…",
+      "pubDate": "2027-01-01T03:04:36.000Z",
+      "isFallback": false
+    },
+    {
+      "id": "techcrunch-ai-1798745278000",
+      "region": "abroad",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI",
+      "summary": "",
+      "pubDate": "2026-12-31T19:27:58.000Z",
+      "isFallback": false
+    },
+    {
       "id": "techcrunch-ai-1798741800000",
       "region": "abroad",
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -68,26 +98,6 @@
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1798741759000",
-      "region": "abroad",
-      "title": "AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion - Security Affairs",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQelEyTGhRZVRjbTlncllSQzFiWHc1TTducUxtdkM0MzUzUTI2aW1LMUI3ZXNwOERUcU1MbnJrS2RDdkRsYWxmTmFkWjNFMHAyQ2w1STZpaTAwTlFyT0l5X1Fnb3BIam5TMDdfSDVTOEtBRnBRNVEyT1I0X1drYTN2UUU5bURpVnhVQUJQZ19CQ090R1NoUGNsendDZlpVMWx5ckRIYjcyU0ozOVdLSjJrMGJJaDFJNUlk0gG-AUFVX3lxTE43bGRWcU9xX2ktM2RXTUVCemZiandoYVVFaWNyNzRmcVpaMGtqWU8xU1kxNjhqT2Z5a0lwSjdZOVk4ZmNrb0R0UzRyTkdwYVlYRW04bXdUYkg4ZFY0d25IaERubmt4Ui1XTnYwS1l0SmpESFJRMTFCUEZOWEJ2NjVZYmNnRjVoOThicVlORHJMNUp3aUJlRThsVHVTVmpRSkZnV3g2OWtERDlLdkg0VW9TWDc2bHFOcTdadUZFcGc?oc=5",
-      "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQelEyTGhRZVRjbTlncllSQzFiWHc1TTducUxtdkM0MzUzUTI2aW1LMUI3ZXNwOERUcU1MbnJrS2RDdkRsYWxmTmFkWjNFMHAyQ2w1STZpaTAwTlFyT0l5X1…",
-      "pubDate": "2026-12-31T18:29:19.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "google-news-ai-1798741735000",
-      "region": "abroad",
-      "title": "PR News | Tell Your Clients About AI Before They Ask For a Discount - Thu., Dec. 31, 2026 - O'Dwyer's PR News",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWGtFMXI1SlRkSXpZRWRYbTNhcFVYZExiTDZ4emwxdUJoNUpHenNONjBjbzVCNTdKUHE1aDJhN3ZIbGU2cVdYUXhlX3Rub3FhUUd0VTJKa0dCX1JUNzMwN2FxUlpweFZvSWhneERKekhCcklZNXozQktnU1kyMGlUamdRZWtJd3ZPVmRiV2ItZ0g0Ni1zLVp0aENrWU5vZGsxYTY4Mnc0Q1YwRHVsaVhTc1dfRHhOQQ?oc=5",
-      "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPWGtFMXI1SlRkSXpZRWRYbTNhcFVYZExiTDZ4emwxdUJoNUpHenNONjBjbzVCNTdKUHE1aDJhN3ZIbGU2cVdYUXhlX3Rub3FhUUd0VTJKa0dCX1JUNzMwN2…",
-      "pubDate": "2026-12-31T18:28:55.000Z",
-      "isFallback": false
-    },
-    {
       "id": "wired-ai-1798714800000",
       "region": "abroad",
       "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
@@ -95,16 +105,6 @@
       "source": "Wired AI",
       "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
       "pubDate": "2026-12-31T11:00:00.000Z",
-      "isFallback": false
-    },
-    {
-      "id": "wired-ai-1798713000000",
-      "region": "abroad",
-      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
-      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
-      "source": "Wired AI",
-      "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
-      "pubDate": "2026-12-31T10:30:00.000Z",
       "isFallback": false
     }
   ]
