@@ -1,28 +1,28 @@
 {
   "meta": {
     "date": "2027-01-02",
-    "updatedAt": "2027-01-01T18:54:25.360Z",
+    "updatedAt": "2027-01-02T03:32:42.345Z",
     "mode": "partial"
   },
   "domestic": [
     {
-      "id": "it之家-1798816551000",
+      "id": "it之家-1798856018000",
       "region": "domestic",
-      "title": "AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人",
-      "url": "https://www.ithome.com/1/050/840.htm",
+      "title": "魅族 AI 小方块搭载 5000 万像素手机级主摄三星 JN1，纯平背板镜头无突起",
+      "url": "https://www.ithome.com/1/050/877.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"e454\">IT之家 1 月 1 日消息，据 CBS News 于 2026 年 12 月 31 日报道，AI 辅助的网络攻击激增，使网络安全事件响应团队长期处于满负荷状态，部分公司已开始拒接新的委托。</p><p data-vmark=\"a8e9\">据该媒体报道，网络安全公司 Counter Hack 创始人 Ed Skoud…",
-      "pubDate": "2027-01-01T15:15:51.000Z",
+      "summary": "<p data-vmark=\"f47f\">IT之家 1 月 2 日消息，魅族 AI 小方块将于 1 月 6 日 14:30 发布，官方今日进行预热，宣布新品搭载 5000 万像素手机级主摄三星 JN1（IT之家注：1/2.76 英寸）。</p><p data-vmark=\"c6f9\">此外，这款产品采用<strong>纯平背板，镜头无突起</strong>，…",
+      "pubDate": "2027-01-02T02:13:38.000Z",
       "isFallback": false
     },
     {
-      "id": "it之家-1798813026000",
+      "id": "it之家-1798854644000",
       "region": "domestic",
-      "title": "华硕 ROG 幻 Air 2027 轻薄游戏本规格泄露：16\" 款支持 185W 最大性能释放",
-      "url": "https://www.ithome.com/1/050/831.htm",
+      "title": "从氛围编程到人肉代理：英国《卫报》教你读懂 AI 时代 40 个英文“流行语”",
+      "url": "https://www.ithome.com/1/050/871.htm",
       "source": "IT之家",
-      "summary": "<p data-vmark=\"a800\">IT之家 1 月 1 日消息，外媒 Videocardz 刚刚曝光了华硕 (ASUS) 玩家国度 (ROG) 2027 款幻 Air (Zephyrus G) 轻薄游戏笔记本电脑的规格。</p><p data-vmark=\"5919\">此次爆料涉及英特尔处理器的 16\" 机型、AMD 处理器的 14\" 机型，尚不清楚…",
-      "pubDate": "2027-01-01T14:17:06.000Z",
+      "summary": "<p data-vmark=\"8534\">IT之家 1 月 2 日消息，当地时间 1 月 1 日，英国《卫报》整理了一份术语表，收录了势力日益壮大的 AI 寡头们向公众灌输的“行话”，详细解释了 AI 时代流行的 40 个英语词汇的背后含义。</p><p data-vmark=\"a132\">IT之家汇总如下：</p><h2 data-vmark=\"a29e\"…",
+      "pubDate": "2027-01-02T01:50:44.000Z",
       "isFallback": false
     },
     {
@@ -58,23 +58,23 @@
   ],
   "abroad": [
     {
-      "id": "google-news-ai-1798828680000",
+      "id": "google-news-ai-1798860265000",
       "region": "abroad",
-      "title": "Opinion | 2027 Is the Year of the Drone and AI - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDV28wTjlNNlFtMkEzVWZ4YlhjSXc1b1c3djdKYTEzTHgyUzNDakw1U010UjlMLXhBQUtMQzlrVlpuTVlweU0zekktWHk0OUd4M2NyZnh4QmNqa19hbUFrWFVJMGs2VU1JVHAxMHdVUjRPejN2M1Q3dmt0NDh2Zw?oc=5",
+      "title": "New York's new AI safety law is now in force, with fines of up to $3 million for repeat violations - Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GbGpJZ29YbW1DTUxCY2FYanN5Y19zamUtUHdWU1B5X1BhRHl6SFRHSjM1STBMcHBYSnBFR18zbXpOaXZqamJDSHp6eTJVUGkzS1pKUVFzdmM4THdNNnZ6d1dZTlVld1lYQ0ZndFB3eE56b3N4YTM4SmRlaVNWNnM?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBDV28wTjlNNlFtMkEzVWZ4YlhjSXc1b1c3djdKYTEzTHgyUzNDakw1U010UjlMLXhBQUtMQzlrVlpuTVlweU0zekktWHk0OUd4M2NyZnh4QmNqa19hbUFrWF…",
-      "pubDate": "2027-01-01T18:38:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9GbGpJZ29YbW1DTUxCY2FYanN5Y19zamUtUHdWU1B5X1BhRHl6SFRHSjM1STBMcHBYSnBFR18zbXpOaXZqamJDSHp6eTJVUGkzS1pKUVFzdmM4THdNNnZ6d1…",
+      "pubDate": "2027-01-02T03:24:25.000Z",
       "isFallback": false
     },
     {
-      "id": "google-news-ai-1798828492000",
+      "id": "google-news-ai-1798858193000",
       "region": "abroad",
-      "title": "Incoming US House speaker Jeffries urges AI pause, FT reports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnc5SEFuTGxvRHZYVlNPMHdicVp0VDAyN0Fnek5fR1ZSeGZ6RVd6ZjJTSkRBWEpGN3pzN1I2cHVPTGxkVHJTR2hkcVNoZnVlay0zZC1aVjZjclNyb1dndW5tRTh4RFRBU0JqVlY4STFRZnpSNmVGRkxpei1tYmRNNlNRbnJGeGlPWW5fOTc2ODh3RUEtQlJrWkhRaHV0WDNvYkt2Wm9aQS05c1RuLWFPWGZ0dw?oc=5",
+      "title": "Jason Allen’s AI Art Won First Prize. It Lost in Federal Court. - Copyright Lately",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5RdE9scDZzMlZnMzRkRzNMeHZrb1hxeTk0S0ZLb25QZGI3WU1CYnJEQ1lZNmswWnNOY2U4cFdMTXFoWnZveVdoRUFHb1JoMVd5OEUwRHI5NjJLVEJHMUR5Y1lFYnU5ZXNvc2l6a2ViWUJRNVI4YzVfbU9nbw?oc=5",
       "source": "Google News AI",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnc5SEFuTGxvRHZYVlNPMHdicVp0VDAyN0Fnek5fR1ZSeGZ6RVd6ZjJTSkRBWEpGN3pzN1I2cHVPTGxkVHJTR2hkcVNoZnVlay0zZC1aVjZjclNyb1dndW…",
-      "pubDate": "2027-01-01T18:34:52.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5RdE9scDZzMlZnMzRkRzNMeHZrb1hxeTk0S0ZLb25QZGI3WU1CYnJEQ1lZNmswWnNOY2U4cFdMTXFoWnZveVdoRUFHb1JoMVd5OEUwRHI5NjJLVEJHMUR5Y1…",
+      "pubDate": "2027-01-02T02:49:53.000Z",
       "isFallback": false
     },
     {
